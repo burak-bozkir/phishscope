@@ -1,0 +1,6546 @@
+{
+ "urls": [
+  {
+   "url": "https://www.google.com",
+   "features": {
+    "url_uzunluk": 22,
+    "nokta_sayisi": 2,
+    "https_var": 1,
+    "ip_iceriyor": 0,
+    "at_isareti": 0,
+    "tire_sayisi": 0,
+    "supheli_kelime": 0,
+    "alan_uzunluk": 14,
+    "alan_rakam": 0,
+    "alan_tire": 0,
+    "ucretsiz_host": 0,
+    "ucuz_uzanti": 0
+   },
+   "proba": 0.106557,
+   "leaf": 5
+  },
+  {
+   "url": "https://www.wikipedia.org",
+   "features": {
+    "url_uzunluk": 25,
+    "nokta_sayisi": 2,
+    "https_var": 1,
+    "ip_iceriyor": 0,
+    "at_isareti": 0,
+    "tire_sayisi": 0,
+    "supheli_kelime": 0,
+    "alan_uzunluk": 17,
+    "alan_rakam": 0,
+    "alan_tire": 0,
+    "ucretsiz_host": 0,
+    "ucuz_uzanti": 0
+   },
+   "proba": 0.106557,
+   "leaf": 5
+  },
+  {
+   "url": "https://tr.wikipedia.org/wiki/Kimlik_av%C4%B1",
+   "features": {
+    "url_uzunluk": 45,
+    "nokta_sayisi": 2,
+    "https_var": 1,
+    "ip_iceriyor": 0,
+    "at_isareti": 0,
+    "tire_sayisi": 0,
+    "supheli_kelime": 0,
+    "alan_uzunluk": 16,
+    "alan_rakam": 0,
+    "alan_tire": 0,
+    "ucretsiz_host": 0,
+    "ucuz_uzanti": 0
+   },
+   "proba": 0.106557,
+   "leaf": 5
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Phishing",
+   "features": {
+    "url_uzunluk": 38,
+    "nokta_sayisi": 2,
+    "https_var": 1,
+    "ip_iceriyor": 0,
+    "at_isareti": 0,
+    "tire_sayisi": 0,
+    "supheli_kelime": 0,
+    "alan_uzunluk": 16,
+    "alan_rakam": 0,
+    "alan_tire": 0,
+    "ucretsiz_host": 0,
+    "ucuz_uzanti": 0
+   },
+   "proba": 0.106557,
+   "leaf": 5
+  },
+  {
+   "url": "https://www.python.org/downloads/",
+   "features": {
+    "url_uzunluk": 33,
+    "nokta_sayisi": 2,
+    "https_var": 1,
+    "ip_iceriyor": 0,
+    "at_isareti": 0,
+    "tire_sayisi": 0,
+    "supheli_kelime": 0,
+    "alan_uzunluk": 14,
+    "alan_rakam": 0,
+    "alan_tire": 0,
+    "ucretsiz_host": 0,
+    "ucuz_uzanti": 0
+   },
+   "proba": 0.106557,
+   "leaf": 5
+  },
+  {
+   "url": "https://docs.python.org/3/tutorial/index.html",
+   "features": {
+    "url_uzunluk": 45,
+    "nokta_sayisi": 3,
+    "https_var": 1,
+    "ip_iceriyor": 0,
+    "at_isareti": 0,
+    "tire_sayisi": 0,
+    "supheli_kelime": 0,
+    "alan_uzunluk": 15,
+    "alan_rakam": 0,
+    "alan_tire": 0,
+    "ucretsiz_host": 0,
+    "ucuz_uzanti": 0
+   },
+   "proba": 0.106557,
+   "leaf": 5
+  },
+  {
+   "url": "https://pandas.pydata.org/docs/user_guide/index.html",
+   "features": {
+    "url_uzunluk": 52,
+    "nokta_sayisi": 3,
+    "https_var": 1,
+    "ip_iceriyor": 0,
+    "at_isareti": 0,
+    "tire_sayisi": 0,
+    "supheli_kelime": 0,
+    "alan_uzunluk": 17,
+    "alan_rakam": 0,
+    "alan_tire": 0,
+    "ucretsiz_host": 0,
+    "ucuz_uzanti": 0
+   },
+   "proba": 0.75,
+   "leaf": 9
+  },
+  {
+   "url": "https://scikit-learn.org/stable/modules/tree.html",
+   "features": {
+    "url_uzunluk": 49,
+    "nokta_sayisi": 2,
+    "https_var": 1,
+    "ip_iceriyor": 0,
+    "at_isareti": 0,
+    "tire_sayisi": 1,
+    "supheli_kelime": 0,
+    "alan_uzunluk": 16,
+    "alan_rakam": 0,
+    "alan_tire": 1,
+    "ucretsiz_host": 0,
+    "ucuz_uzanti": 0
+   },
+   "proba": 0.3,
+   "leaf": 10
+  },
+  {
+   "url": "https://matplotlib.org/stable/gallery/index.html",
+   "features": {
+    "url_uzunluk": 48,
+    "nokta_sayisi": 2,
+    "https_var": 1,
+    "ip_iceriyor": 0,
+    "at_isareti": 0,
+    "tire_sayisi": 0,
+    "supheli_kelime": 0,
+    "alan_uzunluk": 14,
+    "alan_rakam": 0,
+    "alan_tire": 0,
+    "ucretsiz_host": 0,
+    "ucuz_uzanti": 0
+   },
+   "proba": 0.75,
+   "leaf": 9
+  },
+  {
+   "url": "https://numpy.org/doc/stable/user/absolute_beginners.html",
+   "features": {
+    "url_uzunluk": 57,
+    "nokta_sayisi": 2,
+    "https_var": 1,
+    "ip_iceriyor": 0,
+    "at_isareti": 0,
+    "tire_sayisi": 0,
+    "supheli_kelime": 0,
+    "alan_uzunluk": 9,
+    "alan_rakam": 0,
+    "alan_tire": 0,
+    "ucretsiz_host": 0,
+    "ucuz_uzanti": 0
+   },
+   "proba": 0.75,
+   "leaf": 9
+  },
+  {
+   "url": "https://colab.research.google.com/",
+   "features": {
+    "url_uzunluk": 34,
+    "nokta_sayisi": 3,
+    "https_var": 1,
+    "ip_iceriyor": 0,
+    "at_isareti": 0,
+    "tire_sayisi": 0,
+    "supheli_kelime": 0,
+    "alan_uzunluk": 25,
+    "alan_rakam": 0,
+    "alan_tire": 0,
+    "ucretsiz_host": 0,
+    "ucuz_uzanti": 0
+   },
+   "proba": 0.0,
+   "leaf": 18
+  },
+  {
+   "url": "https://github.com/login",
+   "features": {
+    "url_uzunluk": 24,
+    "nokta_sayisi": 1,
+    "https_var": 1,
+    "ip_iceriyor": 0,
+    "at_isareti": 0,
+    "tire_sayisi": 0,
+    "supheli_kelime": 1,
+    "alan_uzunluk": 10,
+    "alan_rakam": 0,
+    "alan_tire": 0,
+    "ucretsiz_host": 0,
+    "ucuz_uzanti": 0
+   },
+   "proba": 0.106557,
+   "leaf": 5
+  },
+  {
+   "url": "https://github.com/scikit-learn/scikit-learn",
+   "features": {
+    "url_uzunluk": 44,
+    "nokta_sayisi": 1,
+    "https_var": 1,
+    "ip_iceriyor": 0,
+    "at_isareti": 0,
+    "tire_sayisi": 2,
+    "supheli_kelime": 0,
+    "alan_uzunluk": 10,
+    "alan_rakam": 0,
+    "alan_tire": 0,
+    "ucretsiz_host": 0,
+    "ucuz_uzanti": 0
+   },
+   "proba": 0.106557,
+   "leaf": 5
+  },
+  {
+   "url": "https://stackoverflow.com/questions/tagged/python",
+   "features": {
+    "url_uzunluk": 49,
+    "nokta_sayisi": 1,
+    "https_var": 1,
+    "ip_iceriyor": 0,
+    "at_isareti": 0,
+    "tire_sayisi": 0,
+    "supheli_kelime": 0,
+    "alan_uzunluk": 17,
+    "alan_rakam": 0,
+    "alan_tire": 0,
+    "ucretsiz_host": 0,
+    "ucuz_uzanti": 0
+   },
+   "proba": 0.75,
+   "leaf": 9
+  },
+  {
+   "url": "https://www.kaggle.com/datasets",
+   "features": {
+    "url_uzunluk": 31,
+    "nokta_sayisi": 2,
+    "https_var": 1,
+    "ip_iceriyor": 0,
+    "at_isareti": 0,
+    "tire_sayisi": 0,
+    "supheli_kelime": 0,
+    "alan_uzunluk": 14,
+    "alan_rakam": 0,
+    "alan_tire": 0,
+    "ucretsiz_host": 0,
+    "ucuz_uzanti": 0
+   },
+   "proba": 0.106557,
+   "leaf": 5
+  },
+  {
+   "url": "https://accounts.google.com/signin",
+   "features": {
+    "url_uzunluk": 34,
+    "nokta_sayisi": 2,
+    "https_var": 1,
+    "ip_iceriyor": 0,
+    "at_isareti": 0,
+    "tire_sayisi": 0,
+    "supheli_kelime": 1,
+    "alan_uzunluk": 19,
+    "alan_rakam": 0,
+    "alan_tire": 0,
+    "ucretsiz_host": 0,
+    "ucuz_uzanti": 0
+   },
+   "proba": 0.106557,
+   "leaf": 5
+  },
+  {
+   "url": "https://mail.google.com/mail/u/0/#inbox",
+   "features": {
+    "url_uzunluk": 39,
+    "nokta_sayisi": 2,
+    "https_var": 1,
+    "ip_iceriyor": 0,
+    "at_isareti": 0,
+    "tire_sayisi": 0,
+    "supheli_kelime": 0,
+    "alan_uzunluk": 15,
+    "alan_rakam": 0,
+    "alan_tire": 0,
+    "ucretsiz_host": 0,
+    "ucuz_uzanti": 0
+   },
+   "proba": 0.106557,
+   "leaf": 5
+  },
+  {
+   "url": "https://drive.google.com/drive/my-drive",
+   "features": {
+    "url_uzunluk": 39,
+    "nokta_sayisi": 2,
+    "https_var": 1,
+    "ip_iceriyor": 0,
+    "at_isareti": 0,
+    "tire_sayisi": 1,
+    "supheli_kelime": 0,
+    "alan_uzunluk": 16,
+    "alan_rakam": 0,
+    "alan_tire": 0,
+    "ucretsiz_host": 0,
+    "ucuz_uzanti": 0
+   },
+   "proba": 0.106557,
+   "leaf": 5
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=dQw4w9WgXcQ",
+   "features": {
+    "url_uzunluk": 43,
+    "nokta_sayisi": 2,
+    "https_var": 1,
+    "ip_iceriyor": 0,
+    "at_isareti": 0,
+    "tire_sayisi": 0,
+    "supheli_kelime": 0,
+    "alan_uzunluk": 15,
+    "alan_rakam": 0,
+    "alan_tire": 0,
+    "ucretsiz_host": 0,
+    "ucuz_uzanti": 0
+   },
+   "proba": 0.106557,
+   "leaf": 5
+  },
+  {
+   "url": "https://www.instagram.com/accounts/login/",
+   "features": {
+    "url_uzunluk": 41,
+    "nokta_sayisi": 2,
+    "https_var": 1,
+    "ip_iceriyor": 0,
+    "at_isareti": 0,
+    "tire_sayisi": 0,
+    "supheli_kelime": 1,
+    "alan_uzunluk": 17,
+    "alan_rakam": 0,
+    "alan_tire": 0,
+    "ucretsiz_host": 0,
+    "ucuz_uzanti": 0
+   },
+   "proba": 0.106557,
+   "leaf": 5
+  },
+  {
+   "url": "https://www.linkedin.com/login",
+   "features": {
+    "url_uzunluk": 30,
+    "nokta_sayisi": 2,
+    "https_var": 1,
+    "ip_iceriyor": 0,
+    "at_isareti": 0,
+    "tire_sayisi": 0,
+    "supheli_kelime": 1,
+    "alan_uzunluk": 16,
+    "alan_rakam": 0,
+    "alan_tire": 0,
+    "ucretsiz_host": 0,
+    "ucuz_uzanti": 0
+   },
+   "proba": 0.106557,
+   "leaf": 5
+  },
+  {
+   "url": "https://www.linkedin.com/jobs/",
+   "features": {
+    "url_uzunluk": 30,
+    "nokta_sayisi": 2,
+    "https_var": 1,
+    "ip_iceriyor": 0,
+    "at_isareti": 0,
+    "tire_sayisi": 0,
+    "supheli_kelime": 0,
+    "alan_uzunluk": 16,
+    "alan_rakam": 0,
+    "alan_tire": 0,
+    "ucretsiz_host": 0,
+    "ucuz_uzanti": 0
+   },
+   "proba": 0.106557,
+   "leaf": 5
+  },
+  {
+   "url": "https://x.com/home",
+   "features": {
+    "url_uzunluk": 18,
+    "nokta_sayisi": 1,
+    "https_var": 1,
+    "ip_iceriyor": 0,
+    "at_isareti": 0,
+    "tire_sayisi": 0,
+    "supheli_kelime": 0,
+    "alan_uzunluk": 5,
+    "alan_rakam": 0,
+    "alan_tire": 0,
+    "ucretsiz_host": 0,
+    "ucuz_uzanti": 0
+   },
+   "proba": 0.106557,
+   "leaf": 5
+  },
+  {
+   "url": "https://www.reddit.com/r/cybersecurity/",
+   "features": {
+    "url_uzunluk": 39,
+    "nokta_sayisi": 2,
+    "https_var": 1,
+    "ip_iceriyor": 0,
+    "at_isareti": 0,
+    "tire_sayisi": 0,
+    "supheli_kelime": 0,
+    "alan_uzunluk": 14,
+    "alan_rakam": 0,
+    "alan_tire": 0,
+    "ucretsiz_host": 0,
+    "ucuz_uzanti": 0
+   },
+   "proba": 0.106557,
+   "leaf": 5
+  },
+  {
+   "url": "https://www.microsoft.com/tr-tr/windows",
+   "features": {
+    "url_uzunluk": 39,
+    "nokta_sayisi": 2,
+    "https_var": 1,
+    "ip_iceriyor": 0,
+    "at_isareti": 0,
+    "tire_sayisi": 1,
+    "supheli_kelime": 0,
+    "alan_uzunluk": 17,
+    "alan_rakam": 0,
+    "alan_tire": 0,
+    "ucretsiz_host": 0,
+    "ucuz_uzanti": 0
+   },
+   "proba": 0.106557,
+   "leaf": 5
+  },
+  {
+   "url": "https://login.microsoftonline.com/",
+   "features": {
+    "url_uzunluk": 34,
+    "nokta_sayisi": 2,
+    "https_var": 1,
+    "ip_iceriyor": 0,
+    "at_isareti": 0,
+    "tire_sayisi": 0,
+    "supheli_kelime": 1,
+    "alan_uzunluk": 25,
+    "alan_rakam": 0,
+    "alan_tire": 0,
+    "ucretsiz_host": 0,
+    "ucuz_uzanti": 0
+   },
+   "proba": 0.0,
+   "leaf": 16
+  },
+  {
+   "url": "https://outlook.live.com/mail/0/",
+   "features": {
+    "url_uzunluk": 32,
+    "nokta_sayisi": 2,
+    "https_var": 1,
+    "ip_iceriyor": 0,
+    "at_isareti": 0,
+    "tire_sayisi": 0,
+    "supheli_kelime": 0,
+    "alan_uzunluk": 16,
+    "alan_rakam": 0,
+    "alan_tire": 0,
+    "ucretsiz_host": 0,
+    "ucuz_uzanti": 0
+   },
+   "proba": 0.106557,
+   "leaf": 5
+  },
+  {
+   "url": "https://www.apple.com/tr/iphone/",
+   "features": {
+    "url_uzunluk": 32,
+    "nokta_sayisi": 2,
+    "https_var": 1,
+    "ip_iceriyor": 0,
+    "at_isareti": 0,
+    "tire_sayisi": 0,
+    "supheli_kelime": 0,
+    "alan_uzunluk": 13,
+    "alan_rakam": 0,
+    "alan_tire": 0,
+    "ucretsiz_host": 0,
+    "ucuz_uzanti": 0
+   },
+   "proba": 0.106557,
+   "leaf": 5
+  },
+  {
+   "url": "https://support.apple.com/tr-tr/102568",
+   "features": {
+    "url_uzunluk": 38,
+    "nokta_sayisi": 2,
+    "https_var": 1,
+    "ip_iceriyor": 0,
+    "at_isareti": 0,
+    "tire_sayisi": 1,
+    "supheli_kelime": 0,
+    "alan_uzunluk": 17,
+    "alan_rakam": 0,
+    "alan_tire": 0,
+    "ucretsiz_host": 0,
+    "ucuz_uzanti": 0
+   },
+   "proba": 0.106557,
+   "leaf": 5
+  },
+  {
+   "url": "https://www.amazon.com.tr/",
+   "features": {
+    "url_uzunluk": 26,
+    "nokta_sayisi": 3,
+    "https_var": 1,
+    "ip_iceriyor": 0,
+    "at_isareti": 0,
+    "tire_sayisi": 0,
+    "supheli_kelime": 0,
+    "alan_uzunluk": 17,
+    "alan_rakam": 0,
+    "alan_tire": 0,
+    "ucretsiz_host": 0,
+    "ucuz_uzanti": 0
+   },
+   "proba": 0.106557,
+   "leaf": 5
+  },
+  {
+   "url": "https://www.paypal.com/tr/signin",
+   "features": {
+    "url_uzunluk": 32,
+    "nokta_sayisi": 2,
+    "https_var": 1,
+    "ip_iceriyor": 0,
+    "at_isareti": 0,
+    "tire_sayisi": 0,
+    "supheli_kelime": 0,
+    "alan_uzunluk": 14,
+    "alan_rakam": 0,
+    "alan_tire": 0,
+    "ucretsiz_host": 0,
+    "ucuz_uzanti": 0
+   },
+   "proba": 0.106557,
+   "leaf": 5
+  },
+  {
+   "url": "https://www.netflix.com/tr/login",
+   "features": {
+    "url_uzunluk": 32,
+    "nokta_sayisi": 2,
+    "https_var": 1,
+    "ip_iceriyor": 0,
+    "at_isareti": 0,
+    "tire_sayisi": 0,
+    "supheli_kelime": 1,
+    "alan_uzunluk": 15,
+    "alan_rakam": 0,
+    "alan_tire": 0,
+    "ucretsiz_host": 0,
+    "ucuz_uzanti": 0
+   },
+   "proba": 0.106557,
+   "leaf": 5
+  },
+  {
+   "url": "https://open.spotify.com/",
+   "features": {
+    "url_uzunluk": 25,
+    "nokta_sayisi": 2,
+    "https_var": 1,
+    "ip_iceriyor": 0,
+    "at_isareti": 0,
+    "tire_sayisi": 0,
+    "supheli_kelime": 0,
+    "alan_uzunluk": 16,
+    "alan_rakam": 0,
+    "alan_tire": 0,
+    "ucretsiz_host": 0,
+    "ucuz_uzanti": 0
+   },
+   "proba": 0.106557,
+   "leaf": 5
+  },
+  {
+   "url": "https://www.turkiye.gov.tr/",
+   "features": {
+    "url_uzunluk": 27,
+    "nokta_sayisi": 3,
+    "https_var": 1,
+    "ip_iceriyor": 0,
+    "at_isareti": 0,
+    "tire_sayisi": 0,
+    "supheli_kelime": 0,
+    "alan_uzunluk": 18,
+    "alan_rakam": 0,
+    "alan_tire": 0,
+    "ucretsiz_host": 0,
+    "ucuz_uzanti": 0
+   },
+   "proba": 0.106557,
+   "leaf": 5
+  },
+  {
+   "url": "https://giris.turkiye.gov.tr/Giris/",
+   "features": {
+    "url_uzunluk": 35,
+    "nokta_sayisi": 3,
+    "https_var": 1,
+    "ip_iceriyor": 0,
+    "at_isareti": 0,
+    "tire_sayisi": 0,
+    "supheli_kelime": 0,
+    "alan_uzunluk": 20,
+    "alan_rakam": 0,
+    "alan_tire": 0,
+    "ucretsiz_host": 0,
+    "ucuz_uzanti": 0
+   },
+   "proba": 0.106557,
+   "leaf": 5
+  },
+  {
+   "url": "https://www.trendyol.com/",
+   "features": {
+    "url_uzunluk": 25,
+    "nokta_sayisi": 2,
+    "https_var": 1,
+    "ip_iceriyor": 0,
+    "at_isareti": 0,
+    "tire_sayisi": 0,
+    "supheli_kelime": 0,
+    "alan_uzunluk": 16,
+    "alan_rakam": 0,
+    "alan_tire": 0,
+    "ucretsiz_host": 0,
+    "ucuz_uzanti": 0
+   },
+   "proba": 0.106557,
+   "leaf": 5
+  },
+  {
+   "url": "https://www.hepsiburada.com/",
+   "features": {
+    "url_uzunluk": 28,
+    "nokta_sayisi": 2,
+    "https_var": 1,
+    "ip_iceriyor": 0,
+    "at_isareti": 0,
+    "tire_sayisi": 0,
+    "supheli_kelime": 0,
+    "alan_uzunluk": 19,
+    "alan_rakam": 0,
+    "alan_tire": 0,
+    "ucretsiz_host": 0,
+    "ucuz_uzanti": 0
+   },
+   "proba": 0.106557,
+   "leaf": 5
+  },
+  {
+   "url": "https://www.sahibinden.com/",
+   "features": {
+    "url_uzunluk": 27,
+    "nokta_sayisi": 2,
+    "https_var": 1,
+    "ip_iceriyor": 0,
+    "at_isareti": 0,
+    "tire_sayisi": 0,
+    "supheli_kelime": 0,
+    "alan_uzunluk": 18,
+    "alan_rakam": 0,
+    "alan_tire": 0,
+    "ucretsiz_host": 0,
+    "ucuz_uzanti": 0
+   },
+   "proba": 0.106557,
+   "leaf": 5
+  },
+  {
+   "url": "https://www.n11.com/",
+   "features": {
+    "url_uzunluk": 20,
+    "nokta_sayisi": 2,
+    "https_var": 1,
+    "ip_iceriyor": 0,
+    "at_isareti": 0,
+    "tire_sayisi": 0,
+    "supheli_kelime": 0,
+    "alan_uzunluk": 11,
+    "alan_rakam": 2,
+    "alan_tire": 0,
+    "ucretsiz_host": 0,
+    "ucuz_uzanti": 0
+   },
+   "proba": 0.106557,
+   "leaf": 5
+  },
+  {
+   "url": "https://www.ntv.com.tr/teknoloji",
+   "features": {
+    "url_uzunluk": 32,
+    "nokta_sayisi": 3,
+    "https_var": 1,
+    "ip_iceriyor": 0,
+    "at_isareti": 0,
+    "tire_sayisi": 0,
+    "supheli_kelime": 0,
+    "alan_uzunluk": 14,
+    "alan_rakam": 0,
+    "alan_tire": 0,
+    "ucretsiz_host": 0,
+    "ucuz_uzanti": 0
+   },
+   "proba": 0.106557,
+   "leaf": 5
+  },
+  {
+   "url": "https://www.aa.com.tr/tr/bilim-teknoloji",
+   "features": {
+    "url_uzunluk": 40,
+    "nokta_sayisi": 3,
+    "https_var": 1,
+    "ip_iceriyor": 0,
+    "at_isareti": 0,
+    "tire_sayisi": 1,
+    "supheli_kelime": 0,
+    "alan_uzunluk": 13,
+    "alan_rakam": 0,
+    "alan_tire": 0,
+    "ucretsiz_host": 0,
+    "ucuz_uzanti": 0
+   },
+   "proba": 0.106557,
+   "leaf": 5
+  },
+  {
+   "url": "https://www.metu.edu.tr/",
+   "features": {
+    "url_uzunluk": 24,
+    "nokta_sayisi": 3,
+    "https_var": 1,
+    "ip_iceriyor": 0,
+    "at_isareti": 0,
+    "tire_sayisi": 0,
+    "supheli_kelime": 0,
+    "alan_uzunluk": 15,
+    "alan_rakam": 0,
+    "alan_tire": 0,
+    "ucretsiz_host": 0,
+    "ucuz_uzanti": 0
+   },
+   "proba": 0.106557,
+   "leaf": 5
+  },
+  {
+   "url": "https://www.itu.edu.tr/",
+   "features": {
+    "url_uzunluk": 23,
+    "nokta_sayisi": 3,
+    "https_var": 1,
+    "ip_iceriyor": 0,
+    "at_isareti": 0,
+    "tire_sayisi": 0,
+    "supheli_kelime": 0,
+    "alan_uzunluk": 14,
+    "alan_rakam": 0,
+    "alan_tire": 0,
+    "ucretsiz_host": 0,
+    "ucuz_uzanti": 0
+   },
+   "proba": 0.106557,
+   "leaf": 5
+  },
+  {
+   "url": "https://www.btk.gov.tr/",
+   "features": {
+    "url_uzunluk": 23,
+    "nokta_sayisi": 3,
+    "https_var": 1,
+    "ip_iceriyor": 0,
+    "at_isareti": 0,
+    "tire_sayisi": 0,
+    "supheli_kelime": 0,
+    "alan_uzunluk": 14,
+    "alan_rakam": 0,
+    "alan_tire": 0,
+    "ucretsiz_host": 0,
+    "ucuz_uzanti": 0
+   },
+   "proba": 0.106557,
+   "leaf": 5
+  },
+  {
+   "url": "https://www.usom.gov.tr/",
+   "features": {
+    "url_uzunluk": 24,
+    "nokta_sayisi": 3,
+    "https_var": 1,
+    "ip_iceriyor": 0,
+    "at_isareti": 0,
+    "tire_sayisi": 0,
+    "supheli_kelime": 0,
+    "alan_uzunluk": 15,
+    "alan_rakam": 0,
+    "alan_tire": 0,
+    "ucretsiz_host": 0,
+    "ucuz_uzanti": 0
+   },
+   "proba": 0.106557,
+   "leaf": 5
+  },
+  {
+   "url": "https://owasp.org/www-project-top-ten/",
+   "features": {
+    "url_uzunluk": 38,
+    "nokta_sayisi": 1,
+    "https_var": 1,
+    "ip_iceriyor": 0,
+    "at_isareti": 0,
+    "tire_sayisi": 3,
+    "supheli_kelime": 0,
+    "alan_uzunluk": 9,
+    "alan_rakam": 0,
+    "alan_tire": 0,
+    "ucretsiz_host": 0,
+    "ucuz_uzanti": 0
+   },
+   "proba": 0.106557,
+   "leaf": 5
+  },
+  {
+   "url": "https://www.cloudflare.com/learning/",
+   "features": {
+    "url_uzunluk": 36,
+    "nokta_sayisi": 2,
+    "https_var": 1,
+    "ip_iceriyor": 0,
+    "at_isareti": 0,
+    "tire_sayisi": 0,
+    "supheli_kelime": 0,
+    "alan_uzunluk": 18,
+    "alan_rakam": 0,
+    "alan_tire": 0,
+    "ucretsiz_host": 0,
+    "ucuz_uzanti": 0
+   },
+   "proba": 0.106557,
+   "leaf": 5
+  },
+  {
+   "url": "https://developer.mozilla.org/en-US/docs/Web/HTTP",
+   "features": {
+    "url_uzunluk": 49,
+    "nokta_sayisi": 2,
+    "https_var": 1,
+    "ip_iceriyor": 0,
+    "at_isareti": 0,
+    "tire_sayisi": 1,
+    "supheli_kelime": 0,
+    "alan_uzunluk": 21,
+    "alan_rakam": 0,
+    "alan_tire": 0,
+    "ucretsiz_host": 0,
+    "ucuz_uzanti": 0
+   },
+   "proba": 0.3,
+   "leaf": 10
+  },
+  {
+   "url": "https://www.w3schools.com/python/python_strings.asp",
+   "features": {
+    "url_uzunluk": 51,
+    "nokta_sayisi": 3,
+    "https_var": 1,
+    "ip_iceriyor": 0,
+    "at_isareti": 0,
+    "tire_sayisi": 0,
+    "supheli_kelime": 0,
+    "alan_uzunluk": 17,
+    "alan_rakam": 1,
+    "alan_tire": 0,
+    "ucretsiz_host": 0,
+    "ucuz_uzanti": 0
+   },
+   "proba": 0.75,
+   "leaf": 9
+  },
+  {
+   "url": "https://www.coursera.org/learn/machine-learning",
+   "features": {
+    "url_uzunluk": 47,
+    "nokta_sayisi": 2,
+    "https_var": 1,
+    "ip_iceriyor": 0,
+    "at_isareti": 0,
+    "tire_sayisi": 1,
+    "supheli_kelime": 0,
+    "alan_uzunluk": 16,
+    "alan_rakam": 0,
+    "alan_tire": 0,
+    "ucretsiz_host": 0,
+    "ucuz_uzanti": 0
+   },
+   "proba": 0.3,
+   "leaf": 10
+  },
+  {
+   "url": "https://medium.com/tag/machine-learning",
+   "features": {
+    "url_uzunluk": 39,
+    "nokta_sayisi": 1,
+    "https_var": 1,
+    "ip_iceriyor": 0,
+    "at_isareti": 0,
+    "tire_sayisi": 1,
+    "supheli_kelime": 0,
+    "alan_uzunluk": 10,
+    "alan_rakam": 0,
+    "alan_tire": 0,
+    "ucretsiz_host": 0,
+    "ucuz_uzanti": 0
+   },
+   "proba": 0.106557,
+   "leaf": 5
+  },
+  {
+   "url": "https://www.nist.gov/cyberframework",
+   "features": {
+    "url_uzunluk": 35,
+    "nokta_sayisi": 2,
+    "https_var": 1,
+    "ip_iceriyor": 0,
+    "at_isareti": 0,
+    "tire_sayisi": 0,
+    "supheli_kelime": 0,
+    "alan_uzunluk": 12,
+    "alan_rakam": 0,
+    "alan_tire": 0,
+    "ucretsiz_host": 0,
+    "ucuz_uzanti": 0
+   },
+   "proba": 0.106557,
+   "leaf": 5
+  },
+  {
+   "url": "https://www.cisa.gov/news-events/news",
+   "features": {
+    "url_uzunluk": 37,
+    "nokta_sayisi": 2,
+    "https_var": 1,
+    "ip_iceriyor": 0,
+    "at_isareti": 0,
+    "tire_sayisi": 1,
+    "supheli_kelime": 0,
+    "alan_uzunluk": 12,
+    "alan_rakam": 0,
+    "alan_tire": 0,
+    "ucretsiz_host": 0,
+    "ucuz_uzanti": 0
+   },
+   "proba": 0.106557,
+   "leaf": 5
+  },
+  {
+   "url": "https://news.ycombinator.com/",
+   "features": {
+    "url_uzunluk": 29,
+    "nokta_sayisi": 2,
+    "https_var": 1,
+    "ip_iceriyor": 0,
+    "at_isareti": 0,
+    "tire_sayisi": 0,
+    "supheli_kelime": 0,
+    "alan_uzunluk": 20,
+    "alan_rakam": 0,
+    "alan_tire": 0,
+    "ucretsiz_host": 0,
+    "ucuz_uzanti": 0
+   },
+   "proba": 0.106557,
+   "leaf": 5
+  },
+  {
+   "url": "https://www.isbank.com.tr/",
+   "features": {
+    "url_uzunluk": 26,
+    "nokta_sayisi": 3,
+    "https_var": 1,
+    "ip_iceriyor": 0,
+    "at_isareti": 0,
+    "tire_sayisi": 0,
+    "supheli_kelime": 0,
+    "alan_uzunluk": 17,
+    "alan_rakam": 0,
+    "alan_tire": 0,
+    "ucretsiz_host": 0,
+    "ucuz_uzanti": 0
+   },
+   "proba": 0.106557,
+   "leaf": 5
+  },
+  {
+   "url": "https://www.garantibbva.com.tr/",
+   "features": {
+    "url_uzunluk": 31,
+    "nokta_sayisi": 3,
+    "https_var": 1,
+    "ip_iceriyor": 0,
+    "at_isareti": 0,
+    "tire_sayisi": 0,
+    "supheli_kelime": 0,
+    "alan_uzunluk": 22,
+    "alan_rakam": 0,
+    "alan_tire": 0,
+    "ucretsiz_host": 0,
+    "ucuz_uzanti": 0
+   },
+   "proba": 0.106557,
+   "leaf": 5
+  },
+  {
+   "url": "https://www.yapikredi.com.tr/",
+   "features": {
+    "url_uzunluk": 29,
+    "nokta_sayisi": 3,
+    "https_var": 1,
+    "ip_iceriyor": 0,
+    "at_isareti": 0,
+    "tire_sayisi": 0,
+    "supheli_kelime": 0,
+    "alan_uzunluk": 20,
+    "alan_rakam": 0,
+    "alan_tire": 0,
+    "ucretsiz_host": 0,
+    "ucuz_uzanti": 0
+   },
+   "proba": 0.106557,
+   "leaf": 5
+  },
+  {
+   "url": "https://www.akbank.com/",
+   "features": {
+    "url_uzunluk": 23,
+    "nokta_sayisi": 2,
+    "https_var": 1,
+    "ip_iceriyor": 0,
+    "at_isareti": 0,
+    "tire_sayisi": 0,
+    "supheli_kelime": 0,
+    "alan_uzunluk": 14,
+    "alan_rakam": 0,
+    "alan_tire": 0,
+    "ucretsiz_host": 0,
+    "ucuz_uzanti": 0
+   },
+   "proba": 0.106557,
+   "leaf": 5
+  },
+  {
+   "url": "https://www.ziraatbank.com.tr/tr",
+   "features": {
+    "url_uzunluk": 32,
+    "nokta_sayisi": 3,
+    "https_var": 1,
+    "ip_iceriyor": 0,
+    "at_isareti": 0,
+    "tire_sayisi": 0,
+    "supheli_kelime": 0,
+    "alan_uzunluk": 21,
+    "alan_rakam": 0,
+    "alan_tire": 0,
+    "ucretsiz_host": 0,
+    "ucuz_uzanti": 0
+   },
+   "proba": 0.106557,
+   "leaf": 5
+  },
+  {
+   "url": "https://www.vakifbank.com.tr/",
+   "features": {
+    "url_uzunluk": 29,
+    "nokta_sayisi": 3,
+    "https_var": 1,
+    "ip_iceriyor": 0,
+    "at_isareti": 0,
+    "tire_sayisi": 0,
+    "supheli_kelime": 0,
+    "alan_uzunluk": 20,
+    "alan_rakam": 0,
+    "alan_tire": 0,
+    "ucretsiz_host": 0,
+    "ucuz_uzanti": 0
+   },
+   "proba": 0.106557,
+   "leaf": 5
+  },
+  {
+   "url": "https://www.halkbank.com.tr/",
+   "features": {
+    "url_uzunluk": 28,
+    "nokta_sayisi": 3,
+    "https_var": 1,
+    "ip_iceriyor": 0,
+    "at_isareti": 0,
+    "tire_sayisi": 0,
+    "supheli_kelime": 0,
+    "alan_uzunluk": 19,
+    "alan_rakam": 0,
+    "alan_tire": 0,
+    "ucretsiz_host": 0,
+    "ucuz_uzanti": 0
+   },
+   "proba": 0.106557,
+   "leaf": 5
+  },
+  {
+   "url": "https://www.qnb.com.tr/",
+   "features": {
+    "url_uzunluk": 23,
+    "nokta_sayisi": 3,
+    "https_var": 1,
+    "ip_iceriyor": 0,
+    "at_isareti": 0,
+    "tire_sayisi": 0,
+    "supheli_kelime": 0,
+    "alan_uzunluk": 14,
+    "alan_rakam": 0,
+    "alan_tire": 0,
+    "ucretsiz_host": 0,
+    "ucuz_uzanti": 0
+   },
+   "proba": 0.106557,
+   "leaf": 5
+  },
+  {
+   "url": "https://www.denizbank.com/",
+   "features": {
+    "url_uzunluk": 26,
+    "nokta_sayisi": 2,
+    "https_var": 1,
+    "ip_iceriyor": 0,
+    "at_isareti": 0,
+    "tire_sayisi": 0,
+    "supheli_kelime": 0,
+    "alan_uzunluk": 17,
+    "alan_rakam": 0,
+    "alan_tire": 0,
+    "ucretsiz_host": 0,
+    "ucuz_uzanti": 0
+   },
+   "proba": 0.106557,
+   "leaf": 5
+  },
+  {
+   "url": "https://www.enpara.com/",
+   "features": {
+    "url_uzunluk": 23,
+    "nokta_sayisi": 2,
+    "https_var": 1,
+    "ip_iceriyor": 0,
+    "at_isareti": 0,
+    "tire_sayisi": 0,
+    "supheli_kelime": 0,
+    "alan_uzunluk": 14,
+    "alan_rakam": 0,
+    "alan_tire": 0,
+    "ucretsiz_host": 0,
+    "ucuz_uzanti": 0
+   },
+   "proba": 0.106557,
+   "leaf": 5
+  },
+  {
+   "url": "https://www.tcmb.gov.tr/",
+   "features": {
+    "url_uzunluk": 24,
+    "nokta_sayisi": 3,
+    "https_var": 1,
+    "ip_iceriyor": 0,
+    "at_isareti": 0,
+    "tire_sayisi": 0,
+    "supheli_kelime": 0,
+    "alan_uzunluk": 15,
+    "alan_rakam": 0,
+    "alan_tire": 0,
+    "ucretsiz_host": 0,
+    "ucuz_uzanti": 0
+   },
+   "proba": 0.106557,
+   "leaf": 5
+  },
+  {
+   "url": "https://www.borsaistanbul.com/tr/",
+   "features": {
+    "url_uzunluk": 33,
+    "nokta_sayisi": 2,
+    "https_var": 1,
+    "ip_iceriyor": 0,
+    "at_isareti": 0,
+    "tire_sayisi": 0,
+    "supheli_kelime": 0,
+    "alan_uzunluk": 21,
+    "alan_rakam": 0,
+    "alan_tire": 0,
+    "ucretsiz_host": 0,
+    "ucuz_uzanti": 0
+   },
+   "proba": 0.106557,
+   "leaf": 5
+  },
+  {
+   "url": "https://www.ptt.gov.tr/",
+   "features": {
+    "url_uzunluk": 23,
+    "nokta_sayisi": 3,
+    "https_var": 1,
+    "ip_iceriyor": 0,
+    "at_isareti": 0,
+    "tire_sayisi": 0,
+    "supheli_kelime": 0,
+    "alan_uzunluk": 14,
+    "alan_rakam": 0,
+    "alan_tire": 0,
+    "ucretsiz_host": 0,
+    "ucuz_uzanti": 0
+   },
+   "proba": 0.106557,
+   "leaf": 5
+  },
+  {
+   "url": "https://www.yurticikargo.com/",
+   "features": {
+    "url_uzunluk": 29,
+    "nokta_sayisi": 2,
+    "https_var": 1,
+    "ip_iceriyor": 0,
+    "at_isareti": 0,
+    "tire_sayisi": 0,
+    "supheli_kelime": 0,
+    "alan_uzunluk": 20,
+    "alan_rakam": 0,
+    "alan_tire": 0,
+    "ucretsiz_host": 0,
+    "ucuz_uzanti": 0
+   },
+   "proba": 0.106557,
+   "leaf": 5
+  },
+  {
+   "url": "https://www.araskargo.com.tr/",
+   "features": {
+    "url_uzunluk": 29,
+    "nokta_sayisi": 3,
+    "https_var": 1,
+    "ip_iceriyor": 0,
+    "at_isareti": 0,
+    "tire_sayisi": 0,
+    "supheli_kelime": 0,
+    "alan_uzunluk": 20,
+    "alan_rakam": 0,
+    "alan_tire": 0,
+    "ucretsiz_host": 0,
+    "ucuz_uzanti": 0
+   },
+   "proba": 0.106557,
+   "leaf": 5
+  },
+  {
+   "url": "https://www.mngkargo.com.tr/",
+   "features": {
+    "url_uzunluk": 28,
+    "nokta_sayisi": 3,
+    "https_var": 1,
+    "ip_iceriyor": 0,
+    "at_isareti": 0,
+    "tire_sayisi": 0,
+    "supheli_kelime": 0,
+    "alan_uzunluk": 19,
+    "alan_rakam": 0,
+    "alan_tire": 0,
+    "ucretsiz_host": 0,
+    "ucuz_uzanti": 0
+   },
+   "proba": 0.106557,
+   "leaf": 5
+  },
+  {
+   "url": "https://www.turkcell.com.tr/",
+   "features": {
+    "url_uzunluk": 28,
+    "nokta_sayisi": 3,
+    "https_var": 1,
+    "ip_iceriyor": 0,
+    "at_isareti": 0,
+    "tire_sayisi": 0,
+    "supheli_kelime": 0,
+    "alan_uzunluk": 19,
+    "alan_rakam": 0,
+    "alan_tire": 0,
+    "ucretsiz_host": 0,
+    "ucuz_uzanti": 0
+   },
+   "proba": 0.106557,
+   "leaf": 5
+  },
+  {
+   "url": "https://www.vodafone.com.tr/",
+   "features": {
+    "url_uzunluk": 28,
+    "nokta_sayisi": 3,
+    "https_var": 1,
+    "ip_iceriyor": 0,
+    "at_isareti": 0,
+    "tire_sayisi": 0,
+    "supheli_kelime": 0,
+    "alan_uzunluk": 19,
+    "alan_rakam": 0,
+    "alan_tire": 0,
+    "ucretsiz_host": 0,
+    "ucuz_uzanti": 0
+   },
+   "proba": 0.106557,
+   "leaf": 5
+  },
+  {
+   "url": "https://www.turktelekom.com.tr/",
+   "features": {
+    "url_uzunluk": 31,
+    "nokta_sayisi": 3,
+    "https_var": 1,
+    "ip_iceriyor": 0,
+    "at_isareti": 0,
+    "tire_sayisi": 0,
+    "supheli_kelime": 0,
+    "alan_uzunluk": 22,
+    "alan_rakam": 0,
+    "alan_tire": 0,
+    "ucretsiz_host": 0,
+    "ucuz_uzanti": 0
+   },
+   "proba": 0.106557,
+   "leaf": 5
+  },
+  {
+   "url": "https://www.turkishairlines.com/tr-tr/",
+   "features": {
+    "url_uzunluk": 38,
+    "nokta_sayisi": 2,
+    "https_var": 1,
+    "ip_iceriyor": 0,
+    "at_isareti": 0,
+    "tire_sayisi": 1,
+    "supheli_kelime": 0,
+    "alan_uzunluk": 23,
+    "alan_rakam": 0,
+    "alan_tire": 0,
+    "ucretsiz_host": 0,
+    "ucuz_uzanti": 0
+   },
+   "proba": 0.833333,
+   "leaf": 15
+  },
+  {
+   "url": "https://www.flypgs.com/",
+   "features": {
+    "url_uzunluk": 23,
+    "nokta_sayisi": 2,
+    "https_var": 1,
+    "ip_iceriyor": 0,
+    "at_isareti": 0,
+    "tire_sayisi": 0,
+    "supheli_kelime": 0,
+    "alan_uzunluk": 14,
+    "alan_rakam": 0,
+    "alan_tire": 0,
+    "ucretsiz_host": 0,
+    "ucuz_uzanti": 0
+   },
+   "proba": 0.106557,
+   "leaf": 5
+  },
+  {
+   "url": "https://www.ajet.com/tr",
+   "features": {
+    "url_uzunluk": 23,
+    "nokta_sayisi": 2,
+    "https_var": 1,
+    "ip_iceriyor": 0,
+    "at_isareti": 0,
+    "tire_sayisi": 0,
+    "supheli_kelime": 0,
+    "alan_uzunluk": 12,
+    "alan_rakam": 0,
+    "alan_tire": 0,
+    "ucretsiz_host": 0,
+    "ucuz_uzanti": 0
+   },
+   "proba": 0.106557,
+   "leaf": 5
+  },
+  {
+   "url": "https://www.tcddtasimacilik.gov.tr/",
+   "features": {
+    "url_uzunluk": 35,
+    "nokta_sayisi": 3,
+    "https_var": 1,
+    "ip_iceriyor": 0,
+    "at_isareti": 0,
+    "tire_sayisi": 0,
+    "supheli_kelime": 0,
+    "alan_uzunluk": 26,
+    "alan_rakam": 0,
+    "alan_tire": 0,
+    "ucretsiz_host": 0,
+    "ucuz_uzanti": 0
+   },
+   "proba": 0.0,
+   "leaf": 18
+  },
+  {
+   "url": "https://www.obilet.com/",
+   "features": {
+    "url_uzunluk": 23,
+    "nokta_sayisi": 2,
+    "https_var": 1,
+    "ip_iceriyor": 0,
+    "at_isareti": 0,
+    "tire_sayisi": 0,
+    "supheli_kelime": 0,
+    "alan_uzunluk": 14,
+    "alan_rakam": 0,
+    "alan_tire": 0,
+    "ucretsiz_host": 0,
+    "ucuz_uzanti": 0
+   },
+   "proba": 0.106557,
+   "leaf": 5
+  },
+  {
+   "url": "https://www.mhrs.gov.tr/",
+   "features": {
+    "url_uzunluk": 24,
+    "nokta_sayisi": 3,
+    "https_var": 1,
+    "ip_iceriyor": 0,
+    "at_isareti": 0,
+    "tire_sayisi": 0,
+    "supheli_kelime": 0,
+    "alan_uzunluk": 15,
+    "alan_rakam": 0,
+    "alan_tire": 0,
+    "ucretsiz_host": 0,
+    "ucuz_uzanti": 0
+   },
+   "proba": 0.106557,
+   "leaf": 5
+  },
+  {
+   "url": "https://www.enabiz.gov.tr/",
+   "features": {
+    "url_uzunluk": 26,
+    "nokta_sayisi": 3,
+    "https_var": 1,
+    "ip_iceriyor": 0,
+    "at_isareti": 0,
+    "tire_sayisi": 0,
+    "supheli_kelime": 0,
+    "alan_uzunluk": 17,
+    "alan_rakam": 0,
+    "alan_tire": 0,
+    "ucretsiz_host": 0,
+    "ucuz_uzanti": 0
+   },
+   "proba": 0.106557,
+   "leaf": 5
+  },
+  {
+   "url": "https://www.sgk.gov.tr/",
+   "features": {
+    "url_uzunluk": 23,
+    "nokta_sayisi": 3,
+    "https_var": 1,
+    "ip_iceriyor": 0,
+    "at_isareti": 0,
+    "tire_sayisi": 0,
+    "supheli_kelime": 0,
+    "alan_uzunluk": 14,
+    "alan_rakam": 0,
+    "alan_tire": 0,
+    "ucretsiz_host": 0,
+    "ucuz_uzanti": 0
+   },
+   "proba": 0.106557,
+   "leaf": 5
+  },
+  {
+   "url": "https://www.gib.gov.tr/",
+   "features": {
+    "url_uzunluk": 23,
+    "nokta_sayisi": 3,
+    "https_var": 1,
+    "ip_iceriyor": 0,
+    "at_isareti": 0,
+    "tire_sayisi": 0,
+    "supheli_kelime": 0,
+    "alan_uzunluk": 14,
+    "alan_rakam": 0,
+    "alan_tire": 0,
+    "ucretsiz_host": 0,
+    "ucuz_uzanti": 0
+   },
+   "proba": 0.106557,
+   "leaf": 5
+  },
+  {
+   "url": "https://www.meb.gov.tr/",
+   "features": {
+    "url_uzunluk": 23,
+    "nokta_sayisi": 3,
+    "https_var": 1,
+    "ip_iceriyor": 0,
+    "at_isareti": 0,
+    "tire_sayisi": 0,
+    "supheli_kelime": 0,
+    "alan_uzunluk": 14,
+    "alan_rakam": 0,
+    "alan_tire": 0,
+    "ucretsiz_host": 0,
+    "ucuz_uzanti": 0
+   },
+   "proba": 0.106557,
+   "leaf": 5
+  },
+  {
+   "url": "https://www.osym.gov.tr/",
+   "features": {
+    "url_uzunluk": 24,
+    "nokta_sayisi": 3,
+    "https_var": 1,
+    "ip_iceriyor": 0,
+    "at_isareti": 0,
+    "tire_sayisi": 0,
+    "supheli_kelime": 0,
+    "alan_uzunluk": 15,
+    "alan_rakam": 0,
+    "alan_tire": 0,
+    "ucretsiz_host": 0,
+    "ucuz_uzanti": 0
+   },
+   "proba": 0.106557,
+   "leaf": 5
+  },
+  {
+   "url": "https://www.yok.gov.tr/",
+   "features": {
+    "url_uzunluk": 23,
+    "nokta_sayisi": 3,
+    "https_var": 1,
+    "ip_iceriyor": 0,
+    "at_isareti": 0,
+    "tire_sayisi": 0,
+    "supheli_kelime": 0,
+    "alan_uzunluk": 14,
+    "alan_rakam": 0,
+    "alan_tire": 0,
+    "ucretsiz_host": 0,
+    "ucuz_uzanti": 0
+   },
+   "proba": 0.106557,
+   "leaf": 5
+  },
+  {
+   "url": "https://www.tubitak.gov.tr/",
+   "features": {
+    "url_uzunluk": 27,
+    "nokta_sayisi": 3,
+    "https_var": 1,
+    "ip_iceriyor": 0,
+    "at_isareti": 0,
+    "tire_sayisi": 0,
+    "supheli_kelime": 0,
+    "alan_uzunluk": 18,
+    "alan_rakam": 0,
+    "alan_tire": 0,
+    "ucretsiz_host": 0,
+    "ucuz_uzanti": 0
+   },
+   "proba": 0.106557,
+   "leaf": 5
+  },
+  {
+   "url": "https://www.boun.edu.tr/",
+   "features": {
+    "url_uzunluk": 24,
+    "nokta_sayisi": 3,
+    "https_var": 1,
+    "ip_iceriyor": 0,
+    "at_isareti": 0,
+    "tire_sayisi": 0,
+    "supheli_kelime": 0,
+    "alan_uzunluk": 15,
+    "alan_rakam": 0,
+    "alan_tire": 0,
+    "ucretsiz_host": 0,
+    "ucuz_uzanti": 0
+   },
+   "proba": 0.106557,
+   "leaf": 5
+  },
+  {
+   "url": "https://www.hacettepe.edu.tr/",
+   "features": {
+    "url_uzunluk": 29,
+    "nokta_sayisi": 3,
+    "https_var": 1,
+    "ip_iceriyor": 0,
+    "at_isareti": 0,
+    "tire_sayisi": 0,
+    "supheli_kelime": 0,
+    "alan_uzunluk": 20,
+    "alan_rakam": 0,
+    "alan_tire": 0,
+    "ucretsiz_host": 0,
+    "ucuz_uzanti": 0
+   },
+   "proba": 0.106557,
+   "leaf": 5
+  },
+  {
+   "url": "https://www.ankara.edu.tr/",
+   "features": {
+    "url_uzunluk": 26,
+    "nokta_sayisi": 3,
+    "https_var": 1,
+    "ip_iceriyor": 0,
+    "at_isareti": 0,
+    "tire_sayisi": 0,
+    "supheli_kelime": 0,
+    "alan_uzunluk": 17,
+    "alan_rakam": 0,
+    "alan_tire": 0,
+    "ucretsiz_host": 0,
+    "ucuz_uzanti": 0
+   },
+   "proba": 0.106557,
+   "leaf": 5
+  },
+  {
+   "url": "https://www.ytu.edu.tr/",
+   "features": {
+    "url_uzunluk": 23,
+    "nokta_sayisi": 3,
+    "https_var": 1,
+    "ip_iceriyor": 0,
+    "at_isareti": 0,
+    "tire_sayisi": 0,
+    "supheli_kelime": 0,
+    "alan_uzunluk": 14,
+    "alan_rakam": 0,
+    "alan_tire": 0,
+    "ucretsiz_host": 0,
+    "ucuz_uzanti": 0
+   },
+   "proba": 0.106557,
+   "leaf": 5
+  },
+  {
+   "url": "https://www.bilkent.edu.tr/",
+   "features": {
+    "url_uzunluk": 27,
+    "nokta_sayisi": 3,
+    "https_var": 1,
+    "ip_iceriyor": 0,
+    "at_isareti": 0,
+    "tire_sayisi": 0,
+    "supheli_kelime": 0,
+    "alan_uzunluk": 18,
+    "alan_rakam": 0,
+    "alan_tire": 0,
+    "ucretsiz_host": 0,
+    "ucuz_uzanti": 0
+   },
+   "proba": 0.106557,
+   "leaf": 5
+  },
+  {
+   "url": "https://www.sabanciuniv.edu/tr",
+   "features": {
+    "url_uzunluk": 30,
+    "nokta_sayisi": 2,
+    "https_var": 1,
+    "ip_iceriyor": 0,
+    "at_isareti": 0,
+    "tire_sayisi": 0,
+    "supheli_kelime": 0,
+    "alan_uzunluk": 19,
+    "alan_rakam": 0,
+    "alan_tire": 0,
+    "ucretsiz_host": 0,
+    "ucuz_uzanti": 0
+   },
+   "proba": 0.106557,
+   "leaf": 5
+  },
+  {
+   "url": "https://www.koc.com.tr/",
+   "features": {
+    "url_uzunluk": 23,
+    "nokta_sayisi": 3,
+    "https_var": 1,
+    "ip_iceriyor": 0,
+    "at_isareti": 0,
+    "tire_sayisi": 0,
+    "supheli_kelime": 0,
+    "alan_uzunluk": 14,
+    "alan_rakam": 0,
+    "alan_tire": 0,
+    "ucretsiz_host": 0,
+    "ucuz_uzanti": 0
+   },
+   "proba": 0.106557,
+   "leaf": 5
+  },
+  {
+   "url": "https://www.migros.com.tr/",
+   "features": {
+    "url_uzunluk": 26,
+    "nokta_sayisi": 3,
+    "https_var": 1,
+    "ip_iceriyor": 0,
+    "at_isareti": 0,
+    "tire_sayisi": 0,
+    "supheli_kelime": 0,
+    "alan_uzunluk": 17,
+    "alan_rakam": 0,
+    "alan_tire": 0,
+    "ucretsiz_host": 0,
+    "ucuz_uzanti": 0
+   },
+   "proba": 0.106557,
+   "leaf": 5
+  },
+  {
+   "url": "https://www.a101.com.tr/",
+   "features": {
+    "url_uzunluk": 24,
+    "nokta_sayisi": 3,
+    "https_var": 1,
+    "ip_iceriyor": 0,
+    "at_isareti": 0,
+    "tire_sayisi": 0,
+    "supheli_kelime": 0,
+    "alan_uzunluk": 15,
+    "alan_rakam": 3,
+    "alan_tire": 0,
+    "ucretsiz_host": 0,
+    "ucuz_uzanti": 0
+   },
+   "proba": 0.106557,
+   "leaf": 5
+  },
+  {
+   "url": "https://www.bim.com.tr/",
+   "features": {
+    "url_uzunluk": 23,
+    "nokta_sayisi": 3,
+    "https_var": 1,
+    "ip_iceriyor": 0,
+    "at_isareti": 0,
+    "tire_sayisi": 0,
+    "supheli_kelime": 0,
+    "alan_uzunluk": 14,
+    "alan_rakam": 0,
+    "alan_tire": 0,
+    "ucretsiz_host": 0,
+    "ucuz_uzanti": 0
+   },
+   "proba": 0.106557,
+   "leaf": 5
+  },
+  {
+   "url": "https://www.getir.com/",
+   "features": {
+    "url_uzunluk": 22,
+    "nokta_sayisi": 2,
+    "https_var": 1,
+    "ip_iceriyor": 0,
+    "at_isareti": 0,
+    "tire_sayisi": 0,
+    "supheli_kelime": 0,
+    "alan_uzunluk": 13,
+    "alan_rakam": 0,
+    "alan_tire": 0,
+    "ucretsiz_host": 0,
+    "ucuz_uzanti": 0
+   },
+   "proba": 0.106557,
+   "leaf": 5
+  },
+  {
+   "url": "https://www.yemeksepeti.com/",
+   "features": {
+    "url_uzunluk": 28,
+    "nokta_sayisi": 2,
+    "https_var": 1,
+    "ip_iceriyor": 0,
+    "at_isareti": 0,
+    "tire_sayisi": 0,
+    "supheli_kelime": 0,
+    "alan_uzunluk": 19,
+    "alan_rakam": 0,
+    "alan_tire": 0,
+    "ucretsiz_host": 0,
+    "ucuz_uzanti": 0
+   },
+   "proba": 0.106557,
+   "leaf": 5
+  },
+  {
+   "url": "https://www.mediamarkt.com.tr/",
+   "features": {
+    "url_uzunluk": 30,
+    "nokta_sayisi": 3,
+    "https_var": 1,
+    "ip_iceriyor": 0,
+    "at_isareti": 0,
+    "tire_sayisi": 0,
+    "supheli_kelime": 0,
+    "alan_uzunluk": 21,
+    "alan_rakam": 0,
+    "alan_tire": 0,
+    "ucretsiz_host": 0,
+    "ucuz_uzanti": 0
+   },
+   "proba": 0.106557,
+   "leaf": 5
+  },
+  {
+   "url": "https://www.teknosa.com/",
+   "features": {
+    "url_uzunluk": 24,
+    "nokta_sayisi": 2,
+    "https_var": 1,
+    "ip_iceriyor": 0,
+    "at_isareti": 0,
+    "tire_sayisi": 0,
+    "supheli_kelime": 0,
+    "alan_uzunluk": 15,
+    "alan_rakam": 0,
+    "alan_tire": 0,
+    "ucretsiz_host": 0,
+    "ucuz_uzanti": 0
+   },
+   "proba": 0.106557,
+   "leaf": 5
+  },
+  {
+   "url": "https://www.vatanbilgisayar.com/",
+   "features": {
+    "url_uzunluk": 32,
+    "nokta_sayisi": 2,
+    "https_var": 1,
+    "ip_iceriyor": 0,
+    "at_isareti": 0,
+    "tire_sayisi": 0,
+    "supheli_kelime": 0,
+    "alan_uzunluk": 23,
+    "alan_rakam": 0,
+    "alan_tire": 0,
+    "ucretsiz_host": 0,
+    "ucuz_uzanti": 0
+   },
+   "proba": 0.833333,
+   "leaf": 15
+  },
+  {
+   "url": "https://www.ciceksepeti.com/",
+   "features": {
+    "url_uzunluk": 28,
+    "nokta_sayisi": 2,
+    "https_var": 1,
+    "ip_iceriyor": 0,
+    "at_isareti": 0,
+    "tire_sayisi": 0,
+    "supheli_kelime": 0,
+    "alan_uzunluk": 19,
+    "alan_rakam": 0,
+    "alan_tire": 0,
+    "ucretsiz_host": 0,
+    "ucuz_uzanti": 0
+   },
+   "proba": 0.106557,
+   "leaf": 5
+  },
+  {
+   "url": "https://www.lcwaikiki.com/tr-TR/TR",
+   "features": {
+    "url_uzunluk": 34,
+    "nokta_sayisi": 2,
+    "https_var": 1,
+    "ip_iceriyor": 0,
+    "at_isareti": 0,
+    "tire_sayisi": 1,
+    "supheli_kelime": 0,
+    "alan_uzunluk": 17,
+    "alan_rakam": 0,
+    "alan_tire": 0,
+    "ucretsiz_host": 0,
+    "ucuz_uzanti": 0
+   },
+   "proba": 0.106557,
+   "leaf": 5
+  },
+  {
+   "url": "https://www.defacto.com.tr/",
+   "features": {
+    "url_uzunluk": 27,
+    "nokta_sayisi": 3,
+    "https_var": 1,
+    "ip_iceriyor": 0,
+    "at_isareti": 0,
+    "tire_sayisi": 0,
+    "supheli_kelime": 0,
+    "alan_uzunluk": 18,
+    "alan_rakam": 0,
+    "alan_tire": 0,
+    "ucretsiz_host": 0,
+    "ucuz_uzanti": 0
+   },
+   "proba": 0.106557,
+   "leaf": 5
+  },
+  {
+   "url": "https://www.koton.com/",
+   "features": {
+    "url_uzunluk": 22,
+    "nokta_sayisi": 2,
+    "https_var": 1,
+    "ip_iceriyor": 0,
+    "at_isareti": 0,
+    "tire_sayisi": 0,
+    "supheli_kelime": 0,
+    "alan_uzunluk": 13,
+    "alan_rakam": 0,
+    "alan_tire": 0,
+    "ucretsiz_host": 0,
+    "ucuz_uzanti": 0
+   },
+   "proba": 0.106557,
+   "leaf": 5
+  },
+  {
+   "url": "https://www.mercedes-benz.com.tr/",
+   "features": {
+    "url_uzunluk": 33,
+    "nokta_sayisi": 3,
+    "https_var": 1,
+    "ip_iceriyor": 0,
+    "at_isareti": 0,
+    "tire_sayisi": 1,
+    "supheli_kelime": 0,
+    "alan_uzunluk": 24,
+    "alan_rakam": 0,
+    "alan_tire": 1,
+    "ucretsiz_host": 0,
+    "ucuz_uzanti": 0
+   },
+   "proba": 0.0,
+   "leaf": 18
+  },
+  {
+   "url": "https://www.coca-cola.com/tr/tr",
+   "features": {
+    "url_uzunluk": 31,
+    "nokta_sayisi": 2,
+    "https_var": 1,
+    "ip_iceriyor": 0,
+    "at_isareti": 0,
+    "tire_sayisi": 1,
+    "supheli_kelime": 0,
+    "alan_uzunluk": 17,
+    "alan_rakam": 0,
+    "alan_tire": 1,
+    "ucretsiz_host": 0,
+    "ucuz_uzanti": 0
+   },
+   "proba": 0.106557,
+   "leaf": 5
+  },
+  {
+   "url": "https://www.harley-davidson.com/",
+   "features": {
+    "url_uzunluk": 32,
+    "nokta_sayisi": 2,
+    "https_var": 1,
+    "ip_iceriyor": 0,
+    "at_isareti": 0,
+    "tire_sayisi": 1,
+    "supheli_kelime": 0,
+    "alan_uzunluk": 23,
+    "alan_rakam": 0,
+    "alan_tire": 1,
+    "ucretsiz_host": 0,
+    "ucuz_uzanti": 0
+   },
+   "proba": 0.833333,
+   "leaf": 15
+  },
+  {
+   "url": "https://www.rolls-roycemotorcars.com/",
+   "features": {
+    "url_uzunluk": 37,
+    "nokta_sayisi": 2,
+    "https_var": 1,
+    "ip_iceriyor": 0,
+    "at_isareti": 0,
+    "tire_sayisi": 1,
+    "supheli_kelime": 0,
+    "alan_uzunluk": 28,
+    "alan_rakam": 0,
+    "alan_tire": 1,
+    "ucretsiz_host": 0,
+    "ucuz_uzanti": 0
+   },
+   "proba": 0.833333,
+   "leaf": 15
+  },
+  {
+   "url": "https://www.t-mobile.com/",
+   "features": {
+    "url_uzunluk": 25,
+    "nokta_sayisi": 2,
+    "https_var": 1,
+    "ip_iceriyor": 0,
+    "at_isareti": 0,
+    "tire_sayisi": 1,
+    "supheli_kelime": 0,
+    "alan_uzunluk": 16,
+    "alan_rakam": 0,
+    "alan_tire": 1,
+    "ucretsiz_host": 0,
+    "ucuz_uzanti": 0
+   },
+   "proba": 0.106557,
+   "leaf": 5
+  },
+  {
+   "url": "https://www.hurriyet.com.tr/",
+   "features": {
+    "url_uzunluk": 28,
+    "nokta_sayisi": 3,
+    "https_var": 1,
+    "ip_iceriyor": 0,
+    "at_isareti": 0,
+    "tire_sayisi": 0,
+    "supheli_kelime": 0,
+    "alan_uzunluk": 19,
+    "alan_rakam": 0,
+    "alan_tire": 0,
+    "ucretsiz_host": 0,
+    "ucuz_uzanti": 0
+   },
+   "proba": 0.106557,
+   "leaf": 5
+  },
+  {
+   "url": "https://www.milliyet.com.tr/",
+   "features": {
+    "url_uzunluk": 28,
+    "nokta_sayisi": 3,
+    "https_var": 1,
+    "ip_iceriyor": 0,
+    "at_isareti": 0,
+    "tire_sayisi": 0,
+    "supheli_kelime": 0,
+    "alan_uzunluk": 19,
+    "alan_rakam": 0,
+    "alan_tire": 0,
+    "ucretsiz_host": 0,
+    "ucuz_uzanti": 0
+   },
+   "proba": 0.106557,
+   "leaf": 5
+  },
+  {
+   "url": "https://www.sozcu.com.tr/",
+   "features": {
+    "url_uzunluk": 25,
+    "nokta_sayisi": 3,
+    "https_var": 1,
+    "ip_iceriyor": 0,
+    "at_isareti": 0,
+    "tire_sayisi": 0,
+    "supheli_kelime": 0,
+    "alan_uzunluk": 16,
+    "alan_rakam": 0,
+    "alan_tire": 0,
+    "ucretsiz_host": 0,
+    "ucuz_uzanti": 0
+   },
+   "proba": 0.106557,
+   "leaf": 5
+  },
+  {
+   "url": "https://www.trthaber.com/",
+   "features": {
+    "url_uzunluk": 25,
+    "nokta_sayisi": 2,
+    "https_var": 1,
+    "ip_iceriyor": 0,
+    "at_isareti": 0,
+    "tire_sayisi": 0,
+    "supheli_kelime": 0,
+    "alan_uzunluk": 16,
+    "alan_rakam": 0,
+    "alan_tire": 0,
+    "ucretsiz_host": 0,
+    "ucuz_uzanti": 0
+   },
+   "proba": 0.106557,
+   "leaf": 5
+  },
+  {
+   "url": "https://www.bbc.com/turkce",
+   "features": {
+    "url_uzunluk": 26,
+    "nokta_sayisi": 2,
+    "https_var": 1,
+    "ip_iceriyor": 0,
+    "at_isareti": 0,
+    "tire_sayisi": 0,
+    "supheli_kelime": 0,
+    "alan_uzunluk": 11,
+    "alan_rakam": 0,
+    "alan_tire": 0,
+    "ucretsiz_host": 0,
+    "ucuz_uzanti": 0
+   },
+   "proba": 0.106557,
+   "leaf": 5
+  },
+  {
+   "url": "https://www.dw.com/tr/",
+   "features": {
+    "url_uzunluk": 22,
+    "nokta_sayisi": 2,
+    "https_var": 1,
+    "ip_iceriyor": 0,
+    "at_isareti": 0,
+    "tire_sayisi": 0,
+    "supheli_kelime": 0,
+    "alan_uzunluk": 10,
+    "alan_rakam": 0,
+    "alan_tire": 0,
+    "ucretsiz_host": 0,
+    "ucuz_uzanti": 0
+   },
+   "proba": 0.106557,
+   "leaf": 5
+  },
+  {
+   "url": "https://www.bloomberght.com/",
+   "features": {
+    "url_uzunluk": 28,
+    "nokta_sayisi": 2,
+    "https_var": 1,
+    "ip_iceriyor": 0,
+    "at_isareti": 0,
+    "tire_sayisi": 0,
+    "supheli_kelime": 0,
+    "alan_uzunluk": 19,
+    "alan_rakam": 0,
+    "alan_tire": 0,
+    "ucretsiz_host": 0,
+    "ucuz_uzanti": 0
+   },
+   "proba": 0.106557,
+   "leaf": 5
+  },
+  {
+   "url": "https://www.webtekno.com/",
+   "features": {
+    "url_uzunluk": 25,
+    "nokta_sayisi": 2,
+    "https_var": 1,
+    "ip_iceriyor": 0,
+    "at_isareti": 0,
+    "tire_sayisi": 0,
+    "supheli_kelime": 0,
+    "alan_uzunluk": 16,
+    "alan_rakam": 0,
+    "alan_tire": 0,
+    "ucretsiz_host": 0,
+    "ucuz_uzanti": 0
+   },
+   "proba": 0.106557,
+   "leaf": 5
+  },
+  {
+   "url": "https://shiftdelete.net/",
+   "features": {
+    "url_uzunluk": 24,
+    "nokta_sayisi": 1,
+    "https_var": 1,
+    "ip_iceriyor": 0,
+    "at_isareti": 0,
+    "tire_sayisi": 0,
+    "supheli_kelime": 0,
+    "alan_uzunluk": 15,
+    "alan_rakam": 0,
+    "alan_tire": 0,
+    "ucretsiz_host": 0,
+    "ucuz_uzanti": 0
+   },
+   "proba": 0.106557,
+   "leaf": 5
+  },
+  {
+   "url": "https://eksisozluk.com/",
+   "features": {
+    "url_uzunluk": 23,
+    "nokta_sayisi": 1,
+    "https_var": 1,
+    "ip_iceriyor": 0,
+    "at_isareti": 0,
+    "tire_sayisi": 0,
+    "supheli_kelime": 0,
+    "alan_uzunluk": 14,
+    "alan_rakam": 0,
+    "alan_tire": 0,
+    "ucretsiz_host": 0,
+    "ucuz_uzanti": 0
+   },
+   "proba": 0.106557,
+   "leaf": 5
+  },
+  {
+   "url": "https://www.donanimhaber.com/",
+   "features": {
+    "url_uzunluk": 29,
+    "nokta_sayisi": 2,
+    "https_var": 1,
+    "ip_iceriyor": 0,
+    "at_isareti": 0,
+    "tire_sayisi": 0,
+    "supheli_kelime": 0,
+    "alan_uzunluk": 20,
+    "alan_rakam": 0,
+    "alan_tire": 0,
+    "ucretsiz_host": 0,
+    "ucuz_uzanti": 0
+   },
+   "proba": 0.106557,
+   "leaf": 5
+  },
+  {
+   "url": "https://www.bing.com/",
+   "features": {
+    "url_uzunluk": 21,
+    "nokta_sayisi": 2,
+    "https_var": 1,
+    "ip_iceriyor": 0,
+    "at_isareti": 0,
+    "tire_sayisi": 0,
+    "supheli_kelime": 0,
+    "alan_uzunluk": 12,
+    "alan_rakam": 0,
+    "alan_tire": 0,
+    "ucretsiz_host": 0,
+    "ucuz_uzanti": 0
+   },
+   "proba": 0.106557,
+   "leaf": 5
+  },
+  {
+   "url": "https://duckduckgo.com/",
+   "features": {
+    "url_uzunluk": 23,
+    "nokta_sayisi": 1,
+    "https_var": 1,
+    "ip_iceriyor": 0,
+    "at_isareti": 0,
+    "tire_sayisi": 0,
+    "supheli_kelime": 0,
+    "alan_uzunluk": 14,
+    "alan_rakam": 0,
+    "alan_tire": 0,
+    "ucretsiz_host": 0,
+    "ucuz_uzanti": 0
+   },
+   "proba": 0.106557,
+   "leaf": 5
+  },
+  {
+   "url": "https://www.yandex.com.tr/",
+   "features": {
+    "url_uzunluk": 26,
+    "nokta_sayisi": 3,
+    "https_var": 1,
+    "ip_iceriyor": 0,
+    "at_isareti": 0,
+    "tire_sayisi": 0,
+    "supheli_kelime": 0,
+    "alan_uzunluk": 17,
+    "alan_rakam": 0,
+    "alan_tire": 0,
+    "ucretsiz_host": 0,
+    "ucuz_uzanti": 0
+   },
+   "proba": 0.106557,
+   "leaf": 5
+  },
+  {
+   "url": "https://www.facebook.com/login/",
+   "features": {
+    "url_uzunluk": 31,
+    "nokta_sayisi": 2,
+    "https_var": 1,
+    "ip_iceriyor": 0,
+    "at_isareti": 0,
+    "tire_sayisi": 0,
+    "supheli_kelime": 1,
+    "alan_uzunluk": 16,
+    "alan_rakam": 0,
+    "alan_tire": 0,
+    "ucretsiz_host": 0,
+    "ucuz_uzanti": 0
+   },
+   "proba": 0.106557,
+   "leaf": 5
+  },
+  {
+   "url": "https://web.whatsapp.com/",
+   "features": {
+    "url_uzunluk": 25,
+    "nokta_sayisi": 2,
+    "https_var": 1,
+    "ip_iceriyor": 0,
+    "at_isareti": 0,
+    "tire_sayisi": 0,
+    "supheli_kelime": 0,
+    "alan_uzunluk": 16,
+    "alan_rakam": 0,
+    "alan_tire": 0,
+    "ucretsiz_host": 0,
+    "ucuz_uzanti": 0
+   },
+   "proba": 0.106557,
+   "leaf": 5
+  },
+  {
+   "url": "https://web.telegram.org/",
+   "features": {
+    "url_uzunluk": 25,
+    "nokta_sayisi": 2,
+    "https_var": 1,
+    "ip_iceriyor": 0,
+    "at_isareti": 0,
+    "tire_sayisi": 0,
+    "supheli_kelime": 0,
+    "alan_uzunluk": 16,
+    "alan_rakam": 0,
+    "alan_tire": 0,
+    "ucretsiz_host": 0,
+    "ucuz_uzanti": 0
+   },
+   "proba": 0.106557,
+   "leaf": 5
+  },
+  {
+   "url": "https://discord.com/login",
+   "features": {
+    "url_uzunluk": 25,
+    "nokta_sayisi": 1,
+    "https_var": 1,
+    "ip_iceriyor": 0,
+    "at_isareti": 0,
+    "tire_sayisi": 0,
+    "supheli_kelime": 1,
+    "alan_uzunluk": 11,
+    "alan_rakam": 0,
+    "alan_tire": 0,
+    "ucretsiz_host": 0,
+    "ucuz_uzanti": 0
+   },
+   "proba": 0.106557,
+   "leaf": 5
+  },
+  {
+   "url": "https://zoom.us/signin",
+   "features": {
+    "url_uzunluk": 22,
+    "nokta_sayisi": 1,
+    "https_var": 1,
+    "ip_iceriyor": 0,
+    "at_isareti": 0,
+    "tire_sayisi": 0,
+    "supheli_kelime": 0,
+    "alan_uzunluk": 7,
+    "alan_rakam": 0,
+    "alan_tire": 0,
+    "ucretsiz_host": 0,
+    "ucuz_uzanti": 0
+   },
+   "proba": 0.106557,
+   "leaf": 5
+  },
+  {
+   "url": "https://teams.microsoft.com/",
+   "features": {
+    "url_uzunluk": 28,
+    "nokta_sayisi": 2,
+    "https_var": 1,
+    "ip_iceriyor": 0,
+    "at_isareti": 0,
+    "tire_sayisi": 0,
+    "supheli_kelime": 0,
+    "alan_uzunluk": 19,
+    "alan_rakam": 0,
+    "alan_tire": 0,
+    "ucretsiz_host": 0,
+    "ucuz_uzanti": 0
+   },
+   "proba": 0.106557,
+   "leaf": 5
+  },
+  {
+   "url": "https://www.office.com/",
+   "features": {
+    "url_uzunluk": 23,
+    "nokta_sayisi": 2,
+    "https_var": 1,
+    "ip_iceriyor": 0,
+    "at_isareti": 0,
+    "tire_sayisi": 0,
+    "supheli_kelime": 0,
+    "alan_uzunluk": 14,
+    "alan_rakam": 0,
+    "alan_tire": 0,
+    "ucretsiz_host": 0,
+    "ucuz_uzanti": 0
+   },
+   "proba": 0.106557,
+   "leaf": 5
+  },
+  {
+   "url": "https://onedrive.live.com/",
+   "features": {
+    "url_uzunluk": 26,
+    "nokta_sayisi": 2,
+    "https_var": 1,
+    "ip_iceriyor": 0,
+    "at_isareti": 0,
+    "tire_sayisi": 0,
+    "supheli_kelime": 0,
+    "alan_uzunluk": 17,
+    "alan_rakam": 0,
+    "alan_tire": 0,
+    "ucretsiz_host": 0,
+    "ucuz_uzanti": 0
+   },
+   "proba": 0.106557,
+   "leaf": 5
+  },
+  {
+   "url": "https://www.dropbox.com/login",
+   "features": {
+    "url_uzunluk": 29,
+    "nokta_sayisi": 2,
+    "https_var": 1,
+    "ip_iceriyor": 0,
+    "at_isareti": 0,
+    "tire_sayisi": 0,
+    "supheli_kelime": 1,
+    "alan_uzunluk": 15,
+    "alan_rakam": 0,
+    "alan_tire": 0,
+    "ucretsiz_host": 0,
+    "ucuz_uzanti": 0
+   },
+   "proba": 0.106557,
+   "leaf": 5
+  },
+  {
+   "url": "https://www.notion.so/login",
+   "features": {
+    "url_uzunluk": 27,
+    "nokta_sayisi": 2,
+    "https_var": 1,
+    "ip_iceriyor": 0,
+    "at_isareti": 0,
+    "tire_sayisi": 0,
+    "supheli_kelime": 1,
+    "alan_uzunluk": 13,
+    "alan_rakam": 0,
+    "alan_tire": 0,
+    "ucretsiz_host": 0,
+    "ucuz_uzanti": 0
+   },
+   "proba": 0.106557,
+   "leaf": 5
+  },
+  {
+   "url": "https://trello.com/login",
+   "features": {
+    "url_uzunluk": 24,
+    "nokta_sayisi": 1,
+    "https_var": 1,
+    "ip_iceriyor": 0,
+    "at_isareti": 0,
+    "tire_sayisi": 0,
+    "supheli_kelime": 1,
+    "alan_uzunluk": 10,
+    "alan_rakam": 0,
+    "alan_tire": 0,
+    "ucretsiz_host": 0,
+    "ucuz_uzanti": 0
+   },
+   "proba": 0.106557,
+   "leaf": 5
+  },
+  {
+   "url": "https://slack.com/signin",
+   "features": {
+    "url_uzunluk": 24,
+    "nokta_sayisi": 1,
+    "https_var": 1,
+    "ip_iceriyor": 0,
+    "at_isareti": 0,
+    "tire_sayisi": 0,
+    "supheli_kelime": 0,
+    "alan_uzunluk": 9,
+    "alan_rakam": 0,
+    "alan_tire": 0,
+    "ucretsiz_host": 0,
+    "ucuz_uzanti": 0
+   },
+   "proba": 0.106557,
+   "leaf": 5
+  },
+  {
+   "url": "https://store.steampowered.com/",
+   "features": {
+    "url_uzunluk": 31,
+    "nokta_sayisi": 2,
+    "https_var": 1,
+    "ip_iceriyor": 0,
+    "at_isareti": 0,
+    "tire_sayisi": 0,
+    "supheli_kelime": 0,
+    "alan_uzunluk": 22,
+    "alan_rakam": 0,
+    "alan_tire": 0,
+    "ucretsiz_host": 0,
+    "ucuz_uzanti": 0
+   },
+   "proba": 0.106557,
+   "leaf": 5
+  },
+  {
+   "url": "https://steamcommunity.com/login/home/",
+   "features": {
+    "url_uzunluk": 38,
+    "nokta_sayisi": 1,
+    "https_var": 1,
+    "ip_iceriyor": 0,
+    "at_isareti": 0,
+    "tire_sayisi": 0,
+    "supheli_kelime": 1,
+    "alan_uzunluk": 18,
+    "alan_rakam": 0,
+    "alan_tire": 0,
+    "ucretsiz_host": 0,
+    "ucuz_uzanti": 0
+   },
+   "proba": 0.106557,
+   "leaf": 5
+  },
+  {
+   "url": "https://www.epicgames.com/store/tr/",
+   "features": {
+    "url_uzunluk": 35,
+    "nokta_sayisi": 2,
+    "https_var": 1,
+    "ip_iceriyor": 0,
+    "at_isareti": 0,
+    "tire_sayisi": 0,
+    "supheli_kelime": 0,
+    "alan_uzunluk": 17,
+    "alan_rakam": 0,
+    "alan_tire": 0,
+    "ucretsiz_host": 0,
+    "ucuz_uzanti": 0
+   },
+   "proba": 0.106557,
+   "leaf": 5
+  },
+  {
+   "url": "https://www.roblox.com/login",
+   "features": {
+    "url_uzunluk": 28,
+    "nokta_sayisi": 2,
+    "https_var": 1,
+    "ip_iceriyor": 0,
+    "at_isareti": 0,
+    "tire_sayisi": 0,
+    "supheli_kelime": 1,
+    "alan_uzunluk": 14,
+    "alan_rakam": 0,
+    "alan_tire": 0,
+    "ucretsiz_host": 0,
+    "ucuz_uzanti": 0
+   },
+   "proba": 0.106557,
+   "leaf": 5
+  },
+  {
+   "url": "https://www.twitch.tv/",
+   "features": {
+    "url_uzunluk": 22,
+    "nokta_sayisi": 2,
+    "https_var": 1,
+    "ip_iceriyor": 0,
+    "at_isareti": 0,
+    "tire_sayisi": 0,
+    "supheli_kelime": 0,
+    "alan_uzunluk": 13,
+    "alan_rakam": 0,
+    "alan_tire": 0,
+    "ucretsiz_host": 0,
+    "ucuz_uzanti": 0
+   },
+   "proba": 0.106557,
+   "leaf": 5
+  },
+  {
+   "url": "https://www.ebay.com/",
+   "features": {
+    "url_uzunluk": 21,
+    "nokta_sayisi": 2,
+    "https_var": 1,
+    "ip_iceriyor": 0,
+    "at_isareti": 0,
+    "tire_sayisi": 0,
+    "supheli_kelime": 0,
+    "alan_uzunluk": 12,
+    "alan_rakam": 0,
+    "alan_tire": 0,
+    "ucretsiz_host": 0,
+    "ucuz_uzanti": 0
+   },
+   "proba": 0.106557,
+   "leaf": 5
+  },
+  {
+   "url": "https://www.aliexpress.com/",
+   "features": {
+    "url_uzunluk": 27,
+    "nokta_sayisi": 2,
+    "https_var": 1,
+    "ip_iceriyor": 0,
+    "at_isareti": 0,
+    "tire_sayisi": 0,
+    "supheli_kelime": 0,
+    "alan_uzunluk": 18,
+    "alan_rakam": 0,
+    "alan_tire": 0,
+    "ucretsiz_host": 0,
+    "ucuz_uzanti": 0
+   },
+   "proba": 0.106557,
+   "leaf": 5
+  },
+  {
+   "url": "https://www.etsy.com/",
+   "features": {
+    "url_uzunluk": 21,
+    "nokta_sayisi": 2,
+    "https_var": 1,
+    "ip_iceriyor": 0,
+    "at_isareti": 0,
+    "tire_sayisi": 0,
+    "supheli_kelime": 0,
+    "alan_uzunluk": 12,
+    "alan_rakam": 0,
+    "alan_tire": 0,
+    "ucretsiz_host": 0,
+    "ucuz_uzanti": 0
+   },
+   "proba": 0.106557,
+   "leaf": 5
+  },
+  {
+   "url": "https://www.booking.com/",
+   "features": {
+    "url_uzunluk": 24,
+    "nokta_sayisi": 2,
+    "https_var": 1,
+    "ip_iceriyor": 0,
+    "at_isareti": 0,
+    "tire_sayisi": 0,
+    "supheli_kelime": 0,
+    "alan_uzunluk": 15,
+    "alan_rakam": 0,
+    "alan_tire": 0,
+    "ucretsiz_host": 0,
+    "ucuz_uzanti": 0
+   },
+   "proba": 0.106557,
+   "leaf": 5
+  },
+  {
+   "url": "https://www.airbnb.com.tr/",
+   "features": {
+    "url_uzunluk": 26,
+    "nokta_sayisi": 3,
+    "https_var": 1,
+    "ip_iceriyor": 0,
+    "at_isareti": 0,
+    "tire_sayisi": 0,
+    "supheli_kelime": 0,
+    "alan_uzunluk": 17,
+    "alan_rakam": 0,
+    "alan_tire": 0,
+    "ucretsiz_host": 0,
+    "ucuz_uzanti": 0
+   },
+   "proba": 0.106557,
+   "leaf": 5
+  },
+  {
+   "url": "https://www.udemy.com/courses/development/",
+   "features": {
+    "url_uzunluk": 42,
+    "nokta_sayisi": 2,
+    "https_var": 1,
+    "ip_iceriyor": 0,
+    "at_isareti": 0,
+    "tire_sayisi": 0,
+    "supheli_kelime": 0,
+    "alan_uzunluk": 13,
+    "alan_rakam": 0,
+    "alan_tire": 0,
+    "ucretsiz_host": 0,
+    "ucuz_uzanti": 0
+   },
+   "proba": 0.106557,
+   "leaf": 5
+  },
+  {
+   "url": "https://www.edx.org/learn/computer-science",
+   "features": {
+    "url_uzunluk": 42,
+    "nokta_sayisi": 2,
+    "https_var": 1,
+    "ip_iceriyor": 0,
+    "at_isareti": 0,
+    "tire_sayisi": 1,
+    "supheli_kelime": 0,
+    "alan_uzunluk": 11,
+    "alan_rakam": 0,
+    "alan_tire": 0,
+    "ucretsiz_host": 0,
+    "ucuz_uzanti": 0
+   },
+   "proba": 0.106557,
+   "leaf": 5
+  },
+  {
+   "url": "https://www.khanacademy.org/computing",
+   "features": {
+    "url_uzunluk": 37,
+    "nokta_sayisi": 2,
+    "https_var": 1,
+    "ip_iceriyor": 0,
+    "at_isareti": 0,
+    "tire_sayisi": 0,
+    "supheli_kelime": 0,
+    "alan_uzunluk": 19,
+    "alan_rakam": 0,
+    "alan_tire": 0,
+    "ucretsiz_host": 0,
+    "ucuz_uzanti": 0
+   },
+   "proba": 0.106557,
+   "leaf": 5
+  },
+  {
+   "url": "https://www.btkakademi.gov.tr/",
+   "features": {
+    "url_uzunluk": 30,
+    "nokta_sayisi": 3,
+    "https_var": 1,
+    "ip_iceriyor": 0,
+    "at_isareti": 0,
+    "tire_sayisi": 0,
+    "supheli_kelime": 0,
+    "alan_uzunluk": 21,
+    "alan_rakam": 0,
+    "alan_tire": 0,
+    "ucretsiz_host": 0,
+    "ucuz_uzanti": 0
+   },
+   "proba": 0.106557,
+   "leaf": 5
+  },
+  {
+   "url": "https://www.tensorflow.org/tutorials",
+   "features": {
+    "url_uzunluk": 36,
+    "nokta_sayisi": 2,
+    "https_var": 1,
+    "ip_iceriyor": 0,
+    "at_isareti": 0,
+    "tire_sayisi": 0,
+    "supheli_kelime": 0,
+    "alan_uzunluk": 18,
+    "alan_rakam": 0,
+    "alan_tire": 0,
+    "ucretsiz_host": 0,
+    "ucuz_uzanti": 0
+   },
+   "proba": 0.106557,
+   "leaf": 5
+  },
+  {
+   "url": "https://pytorch.org/get-started/locally/",
+   "features": {
+    "url_uzunluk": 40,
+    "nokta_sayisi": 1,
+    "https_var": 1,
+    "ip_iceriyor": 0,
+    "at_isareti": 0,
+    "tire_sayisi": 1,
+    "supheli_kelime": 0,
+    "alan_uzunluk": 11,
+    "alan_rakam": 0,
+    "alan_tire": 0,
+    "ucretsiz_host": 0,
+    "ucuz_uzanti": 0
+   },
+   "proba": 0.106557,
+   "leaf": 5
+  },
+  {
+   "url": "https://huggingface.co/models",
+   "features": {
+    "url_uzunluk": 29,
+    "nokta_sayisi": 1,
+    "https_var": 1,
+    "ip_iceriyor": 0,
+    "at_isareti": 0,
+    "tire_sayisi": 0,
+    "supheli_kelime": 0,
+    "alan_uzunluk": 14,
+    "alan_rakam": 0,
+    "alan_tire": 0,
+    "ucretsiz_host": 0,
+    "ucuz_uzanti": 0
+   },
+   "proba": 0.106557,
+   "leaf": 5
+  },
+  {
+   "url": "https://jupyter.org/install",
+   "features": {
+    "url_uzunluk": 27,
+    "nokta_sayisi": 1,
+    "https_var": 1,
+    "ip_iceriyor": 0,
+    "at_isareti": 0,
+    "tire_sayisi": 0,
+    "supheli_kelime": 0,
+    "alan_uzunluk": 11,
+    "alan_rakam": 0,
+    "alan_tire": 0,
+    "ucretsiz_host": 0,
+    "ucuz_uzanti": 0
+   },
+   "proba": 0.106557,
+   "leaf": 5
+  },
+  {
+   "url": "https://code.visualstudio.com/docs/python/python-tutorial",
+   "features": {
+    "url_uzunluk": 57,
+    "nokta_sayisi": 2,
+    "https_var": 1,
+    "ip_iceriyor": 0,
+    "at_isareti": 0,
+    "tire_sayisi": 1,
+    "supheli_kelime": 0,
+    "alan_uzunluk": 21,
+    "alan_rakam": 0,
+    "alan_tire": 0,
+    "ucretsiz_host": 0,
+    "ucuz_uzanti": 0
+   },
+   "proba": 0.3,
+   "leaf": 10
+  },
+  {
+   "url": "https://learn.microsoft.com/en-us/training/",
+   "features": {
+    "url_uzunluk": 43,
+    "nokta_sayisi": 2,
+    "https_var": 1,
+    "ip_iceriyor": 0,
+    "at_isareti": 0,
+    "tire_sayisi": 1,
+    "supheli_kelime": 0,
+    "alan_uzunluk": 19,
+    "alan_rakam": 0,
+    "alan_tire": 0,
+    "ucretsiz_host": 0,
+    "ucuz_uzanti": 0
+   },
+   "proba": 0.106557,
+   "leaf": 5
+  },
+  {
+   "url": "https://cloud.google.com/learn/what-is-artificial-intelligence",
+   "features": {
+    "url_uzunluk": 62,
+    "nokta_sayisi": 2,
+    "https_var": 1,
+    "ip_iceriyor": 0,
+    "at_isareti": 0,
+    "tire_sayisi": 3,
+    "supheli_kelime": 0,
+    "alan_uzunluk": 16,
+    "alan_rakam": 0,
+    "alan_tire": 0,
+    "ucretsiz_host": 0,
+    "ucuz_uzanti": 0
+   },
+   "proba": 0.3,
+   "leaf": 10
+  },
+  {
+   "url": "https://aws.amazon.com/what-is/machine-learning/",
+   "features": {
+    "url_uzunluk": 48,
+    "nokta_sayisi": 2,
+    "https_var": 1,
+    "ip_iceriyor": 0,
+    "at_isareti": 0,
+    "tire_sayisi": 2,
+    "supheli_kelime": 0,
+    "alan_uzunluk": 14,
+    "alan_rakam": 0,
+    "alan_tire": 0,
+    "ucretsiz_host": 0,
+    "ucuz_uzanti": 0
+   },
+   "proba": 0.3,
+   "leaf": 10
+  },
+  {
+   "url": "https://www.ibm.com/think/topics/phishing",
+   "features": {
+    "url_uzunluk": 41,
+    "nokta_sayisi": 2,
+    "https_var": 1,
+    "ip_iceriyor": 0,
+    "at_isareti": 0,
+    "tire_sayisi": 0,
+    "supheli_kelime": 0,
+    "alan_uzunluk": 11,
+    "alan_rakam": 0,
+    "alan_tire": 0,
+    "ucretsiz_host": 0,
+    "ucuz_uzanti": 0
+   },
+   "proba": 0.106557,
+   "leaf": 5
+  },
+  {
+   "url": "https://www.kaspersky.com.tr/resource-center/definitions/what-is-phishing",
+   "features": {
+    "url_uzunluk": 73,
+    "nokta_sayisi": 3,
+    "https_var": 1,
+    "ip_iceriyor": 0,
+    "at_isareti": 0,
+    "tire_sayisi": 3,
+    "supheli_kelime": 0,
+    "alan_uzunluk": 20,
+    "alan_rakam": 0,
+    "alan_tire": 0,
+    "ucretsiz_host": 0,
+    "ucuz_uzanti": 0
+   },
+   "proba": 0.3,
+   "leaf": 10
+  },
+  {
+   "url": "https://www.virustotal.com/gui/home/upload",
+   "features": {
+    "url_uzunluk": 42,
+    "nokta_sayisi": 2,
+    "https_var": 1,
+    "ip_iceriyor": 0,
+    "at_isareti": 0,
+    "tire_sayisi": 0,
+    "supheli_kelime": 0,
+    "alan_uzunluk": 18,
+    "alan_rakam": 0,
+    "alan_tire": 0,
+    "ucretsiz_host": 0,
+    "ucuz_uzanti": 0
+   },
+   "proba": 0.106557,
+   "leaf": 5
+  },
+  {
+   "url": "https://haveibeenpwned.com/",
+   "features": {
+    "url_uzunluk": 27,
+    "nokta_sayisi": 1,
+    "https_var": 1,
+    "ip_iceriyor": 0,
+    "at_isareti": 0,
+    "tire_sayisi": 0,
+    "supheli_kelime": 0,
+    "alan_uzunluk": 18,
+    "alan_rakam": 0,
+    "alan_tire": 0,
+    "ucretsiz_host": 0,
+    "ucuz_uzanti": 0
+   },
+   "proba": 0.106557,
+   "leaf": 5
+  },
+  {
+   "url": "https://attack.mitre.org/techniques/T1566/",
+   "features": {
+    "url_uzunluk": 42,
+    "nokta_sayisi": 2,
+    "https_var": 1,
+    "ip_iceriyor": 0,
+    "at_isareti": 0,
+    "tire_sayisi": 0,
+    "supheli_kelime": 0,
+    "alan_uzunluk": 16,
+    "alan_rakam": 0,
+    "alan_tire": 0,
+    "ucretsiz_host": 0,
+    "ucuz_uzanti": 0
+   },
+   "proba": 0.106557,
+   "leaf": 5
+  },
+  {
+   "url": "https://cve.mitre.org/",
+   "features": {
+    "url_uzunluk": 22,
+    "nokta_sayisi": 2,
+    "https_var": 1,
+    "ip_iceriyor": 0,
+    "at_isareti": 0,
+    "tire_sayisi": 0,
+    "supheli_kelime": 0,
+    "alan_uzunluk": 13,
+    "alan_rakam": 0,
+    "alan_tire": 0,
+    "ucretsiz_host": 0,
+    "ucuz_uzanti": 0
+   },
+   "proba": 0.106557,
+   "leaf": 5
+  },
+  {
+   "url": "https://nvd.nist.gov/vuln/search",
+   "features": {
+    "url_uzunluk": 32,
+    "nokta_sayisi": 2,
+    "https_var": 1,
+    "ip_iceriyor": 0,
+    "at_isareti": 0,
+    "tire_sayisi": 0,
+    "supheli_kelime": 0,
+    "alan_uzunluk": 12,
+    "alan_rakam": 0,
+    "alan_tire": 0,
+    "ucretsiz_host": 0,
+    "ucuz_uzanti": 0
+   },
+   "proba": 0.106557,
+   "leaf": 5
+  },
+  {
+   "url": "https://www.sans.org/security-awareness-training/",
+   "features": {
+    "url_uzunluk": 49,
+    "nokta_sayisi": 2,
+    "https_var": 1,
+    "ip_iceriyor": 0,
+    "at_isareti": 0,
+    "tire_sayisi": 2,
+    "supheli_kelime": 0,
+    "alan_uzunluk": 12,
+    "alan_rakam": 0,
+    "alan_tire": 0,
+    "ucretsiz_host": 0,
+    "ucuz_uzanti": 0
+   },
+   "proba": 0.3,
+   "leaf": 10
+  },
+  {
+   "url": "https://www.phishtank.com/",
+   "features": {
+    "url_uzunluk": 26,
+    "nokta_sayisi": 2,
+    "https_var": 1,
+    "ip_iceriyor": 0,
+    "at_isareti": 0,
+    "tire_sayisi": 0,
+    "supheli_kelime": 0,
+    "alan_uzunluk": 17,
+    "alan_rakam": 0,
+    "alan_tire": 0,
+    "ucretsiz_host": 0,
+    "ucuz_uzanti": 0
+   },
+   "proba": 0.106557,
+   "leaf": 5
+  },
+  {
+   "url": "https://letsencrypt.org/how-it-works/",
+   "features": {
+    "url_uzunluk": 37,
+    "nokta_sayisi": 1,
+    "https_var": 1,
+    "ip_iceriyor": 0,
+    "at_isareti": 0,
+    "tire_sayisi": 2,
+    "supheli_kelime": 0,
+    "alan_uzunluk": 15,
+    "alan_rakam": 0,
+    "alan_tire": 0,
+    "ucretsiz_host": 0,
+    "ucuz_uzanti": 0
+   },
+   "proba": 0.106557,
+   "leaf": 5
+  },
+  {
+   "url": "https://clinicadeolhosuchoa.com.br/67770/redirecteng.php/",
+   "features": {
+    "url_uzunluk": 57,
+    "nokta_sayisi": 3,
+    "https_var": 1,
+    "ip_iceriyor": 0,
+    "at_isareti": 0,
+    "tire_sayisi": 0,
+    "supheli_kelime": 0,
+    "alan_uzunluk": 26,
+    "alan_rakam": 0,
+    "alan_tire": 0,
+    "ucretsiz_host": 0,
+    "ucuz_uzanti": 0
+   },
+   "proba": 1.0,
+   "leaf": 20
+  },
+  {
+   "url": "http://tokinexn-cdn7-hk2.lol/",
+   "features": {
+    "url_uzunluk": 29,
+    "nokta_sayisi": 1,
+    "https_var": 0,
+    "ip_iceriyor": 0,
+    "at_isareti": 0,
+    "tire_sayisi": 2,
+    "supheli_kelime": 0,
+    "alan_uzunluk": 21,
+    "alan_rakam": 2,
+    "alan_tire": 2,
+    "ucretsiz_host": 0,
+    "ucuz_uzanti": 1
+   },
+   "proba": 1.0,
+   "leaf": 3
+  },
+  {
+   "url": "http://easylowcost.eu/wp-content/xserv/",
+   "features": {
+    "url_uzunluk": 39,
+    "nokta_sayisi": 1,
+    "https_var": 0,
+    "ip_iceriyor": 0,
+    "at_isareti": 0,
+    "tire_sayisi": 1,
+    "supheli_kelime": 0,
+    "alan_uzunluk": 14,
+    "alan_rakam": 0,
+    "alan_tire": 0,
+    "ucretsiz_host": 0,
+    "ucuz_uzanti": 0
+   },
+   "proba": 1.0,
+   "leaf": 3
+  },
+  {
+   "url": "https://security-server-stat-p7p3.bolt.host/?naps",
+   "features": {
+    "url_uzunluk": 49,
+    "nokta_sayisi": 2,
+    "https_var": 1,
+    "ip_iceriyor": 0,
+    "at_isareti": 0,
+    "tire_sayisi": 3,
+    "supheli_kelime": 0,
+    "alan_uzunluk": 35,
+    "alan_rakam": 2,
+    "alan_tire": 3,
+    "ucretsiz_host": 0,
+    "ucuz_uzanti": 0
+   },
+   "proba": 1.0,
+   "leaf": 20
+  },
+  {
+   "url": "https://www.roblox.et/users/8857444560/profile",
+   "features": {
+    "url_uzunluk": 46,
+    "nokta_sayisi": 2,
+    "https_var": 1,
+    "ip_iceriyor": 0,
+    "at_isareti": 0,
+    "tire_sayisi": 0,
+    "supheli_kelime": 0,
+    "alan_uzunluk": 13,
+    "alan_rakam": 0,
+    "alan_tire": 0,
+    "ucretsiz_host": 0,
+    "ucuz_uzanti": 0
+   },
+   "proba": 0.75,
+   "leaf": 9
+  },
+  {
+   "url": "https://www.dsa.gdmaoka.com/",
+   "features": {
+    "url_uzunluk": 28,
+    "nokta_sayisi": 3,
+    "https_var": 1,
+    "ip_iceriyor": 0,
+    "at_isareti": 0,
+    "tire_sayisi": 0,
+    "supheli_kelime": 0,
+    "alan_uzunluk": 19,
+    "alan_rakam": 0,
+    "alan_tire": 0,
+    "ucretsiz_host": 0,
+    "ucuz_uzanti": 0
+   },
+   "proba": 0.106557,
+   "leaf": 5
+  },
+  {
+   "url": "http://1lyjc-0wt-g1dm-5qei3-12-09-2026-hh.pages.dev/",
+   "features": {
+    "url_uzunluk": 52,
+    "nokta_sayisi": 2,
+    "https_var": 0,
+    "ip_iceriyor": 0,
+    "at_isareti": 0,
+    "tire_sayisi": 7,
+    "supheli_kelime": 0,
+    "alan_uzunluk": 44,
+    "alan_rakam": 13,
+    "alan_tire": 7,
+    "ucretsiz_host": 1,
+    "ucuz_uzanti": 0
+   },
+   "proba": 1.0,
+   "leaf": 20
+  },
+  {
+   "url": "https://umn6cz8gd75t3exwq3wdzdk1k0.viewbase.store/search/top/",
+   "features": {
+    "url_uzunluk": 61,
+    "nokta_sayisi": 2,
+    "https_var": 1,
+    "ip_iceriyor": 0,
+    "at_isareti": 0,
+    "tire_sayisi": 0,
+    "supheli_kelime": 0,
+    "alan_uzunluk": 41,
+    "alan_rakam": 8,
+    "alan_tire": 0,
+    "ucretsiz_host": 0,
+    "ucuz_uzanti": 1
+   },
+   "proba": 1.0,
+   "leaf": 20
+  },
+  {
+   "url": "https://couriersplease.klmisaa.com/",
+   "features": {
+    "url_uzunluk": 35,
+    "nokta_sayisi": 2,
+    "https_var": 1,
+    "ip_iceriyor": 0,
+    "at_isareti": 0,
+    "tire_sayisi": 0,
+    "supheli_kelime": 0,
+    "alan_uzunluk": 26,
+    "alan_rakam": 0,
+    "alan_tire": 0,
+    "ucretsiz_host": 0,
+    "ucuz_uzanti": 0
+   },
+   "proba": 0.833333,
+   "leaf": 15
+  },
+  {
+   "url": "https://obibi-wih-3m4j-goog6-10-09-2026-aa.pages.dev/",
+   "features": {
+    "url_uzunluk": 53,
+    "nokta_sayisi": 2,
+    "https_var": 1,
+    "ip_iceriyor": 0,
+    "at_isareti": 0,
+    "tire_sayisi": 7,
+    "supheli_kelime": 0,
+    "alan_uzunluk": 44,
+    "alan_rakam": 11,
+    "alan_tire": 7,
+    "ucretsiz_host": 1,
+    "ucuz_uzanti": 0
+   },
+   "proba": 1.0,
+   "leaf": 20
+  },
+  {
+   "url": "https://www.roblox.ly/users/4536663053/profile",
+   "features": {
+    "url_uzunluk": 46,
+    "nokta_sayisi": 2,
+    "https_var": 1,
+    "ip_iceriyor": 0,
+    "at_isareti": 0,
+    "tire_sayisi": 0,
+    "supheli_kelime": 0,
+    "alan_uzunluk": 13,
+    "alan_rakam": 0,
+    "alan_tire": 0,
+    "ucretsiz_host": 0,
+    "ucuz_uzanti": 0
+   },
+   "proba": 0.75,
+   "leaf": 9
+  },
+  {
+   "url": "https://hkdiscord.antsoon.com/category/engineering",
+   "features": {
+    "url_uzunluk": 50,
+    "nokta_sayisi": 2,
+    "https_var": 1,
+    "ip_iceriyor": 0,
+    "at_isareti": 0,
+    "tire_sayisi": 0,
+    "supheli_kelime": 0,
+    "alan_uzunluk": 21,
+    "alan_rakam": 0,
+    "alan_tire": 0,
+    "ucretsiz_host": 0,
+    "ucuz_uzanti": 0
+   },
+   "proba": 0.75,
+   "leaf": 9
+  },
+  {
+   "url": "https://fnyaf-8l1-nb8l-4dhk8-12-09-2026-hh.pages.dev/",
+   "features": {
+    "url_uzunluk": 53,
+    "nokta_sayisi": 2,
+    "https_var": 1,
+    "ip_iceriyor": 0,
+    "at_isareti": 0,
+    "tire_sayisi": 7,
+    "supheli_kelime": 0,
+    "alan_uzunluk": 44,
+    "alan_rakam": 13,
+    "alan_tire": 7,
+    "ucretsiz_host": 1,
+    "ucuz_uzanti": 0
+   },
+   "proba": 1.0,
+   "leaf": 20
+  },
+  {
+   "url": "http://magazavitrintasarim.com.tr/",
+   "features": {
+    "url_uzunluk": 34,
+    "nokta_sayisi": 2,
+    "https_var": 0,
+    "ip_iceriyor": 0,
+    "at_isareti": 0,
+    "tire_sayisi": 0,
+    "supheli_kelime": 0,
+    "alan_uzunluk": 26,
+    "alan_rakam": 0,
+    "alan_tire": 0,
+    "ucretsiz_host": 0,
+    "ucuz_uzanti": 0
+   },
+   "proba": 0.833333,
+   "leaf": 15
+  },
+  {
+   "url": "https://talktalk.kalpa.adametline.com/",
+   "features": {
+    "url_uzunluk": 38,
+    "nokta_sayisi": 3,
+    "https_var": 1,
+    "ip_iceriyor": 0,
+    "at_isareti": 0,
+    "tire_sayisi": 0,
+    "supheli_kelime": 0,
+    "alan_uzunluk": 29,
+    "alan_rakam": 0,
+    "alan_tire": 0,
+    "ucretsiz_host": 0,
+    "ucuz_uzanti": 0
+   },
+   "proba": 1.0,
+   "leaf": 19
+  },
+  {
+   "url": "http://m6xc1-dqz-yzvv-pjv7f-11-09-2026-hh.pages.dev/",
+   "features": {
+    "url_uzunluk": 52,
+    "nokta_sayisi": 2,
+    "https_var": 0,
+    "ip_iceriyor": 0,
+    "at_isareti": 0,
+    "tire_sayisi": 7,
+    "supheli_kelime": 0,
+    "alan_uzunluk": 44,
+    "alan_rakam": 11,
+    "alan_tire": 7,
+    "ucretsiz_host": 1,
+    "ucuz_uzanti": 0
+   },
+   "proba": 1.0,
+   "leaf": 20
+  },
+  {
+   "url": "https://instagram-real.blogspot.com/",
+   "features": {
+    "url_uzunluk": 36,
+    "nokta_sayisi": 2,
+    "https_var": 1,
+    "ip_iceriyor": 0,
+    "at_isareti": 0,
+    "tire_sayisi": 1,
+    "supheli_kelime": 0,
+    "alan_uzunluk": 27,
+    "alan_rakam": 0,
+    "alan_tire": 1,
+    "ucretsiz_host": 1,
+    "ucuz_uzanti": 0
+   },
+   "proba": 0.833333,
+   "leaf": 15
+  },
+  {
+   "url": "https://complianceoperationshub.onrender.com/help",
+   "features": {
+    "url_uzunluk": 49,
+    "nokta_sayisi": 2,
+    "https_var": 1,
+    "ip_iceriyor": 0,
+    "at_isareti": 0,
+    "tire_sayisi": 0,
+    "supheli_kelime": 0,
+    "alan_uzunluk": 36,
+    "alan_rakam": 0,
+    "alan_tire": 0,
+    "ucretsiz_host": 0,
+    "ucuz_uzanti": 0
+   },
+   "proba": 1.0,
+   "leaf": 20
+  },
+  {
+   "url": "https://gstatic.xmas1225usa.com/",
+   "features": {
+    "url_uzunluk": 32,
+    "nokta_sayisi": 2,
+    "https_var": 1,
+    "ip_iceriyor": 0,
+    "at_isareti": 0,
+    "tire_sayisi": 0,
+    "supheli_kelime": 0,
+    "alan_uzunluk": 23,
+    "alan_rakam": 4,
+    "alan_tire": 0,
+    "ucretsiz_host": 0,
+    "ucuz_uzanti": 0
+   },
+   "proba": 0.833333,
+   "leaf": 15
+  },
+  {
+   "url": "http://vtqpl69hwu-zxcnh12fyn-9u2t4g-yl377c.pages.dev/",
+   "features": {
+    "url_uzunluk": 53,
+    "nokta_sayisi": 2,
+    "https_var": 0,
+    "ip_iceriyor": 0,
+    "at_isareti": 0,
+    "tire_sayisi": 3,
+    "supheli_kelime": 0,
+    "alan_uzunluk": 45,
+    "alan_rakam": 10,
+    "alan_tire": 3,
+    "ucretsiz_host": 1,
+    "ucuz_uzanti": 0
+   },
+   "proba": 1.0,
+   "leaf": 20
+  },
+  {
+   "url": "https://zygomorphic-ivory-eh24gspe.edgeone.dev/home",
+   "features": {
+    "url_uzunluk": 51,
+    "nokta_sayisi": 2,
+    "https_var": 1,
+    "ip_iceriyor": 0,
+    "at_isareti": 0,
+    "tire_sayisi": 2,
+    "supheli_kelime": 0,
+    "alan_uzunluk": 38,
+    "alan_rakam": 2,
+    "alan_tire": 2,
+    "ucretsiz_host": 0,
+    "ucuz_uzanti": 0
+   },
+   "proba": 1.0,
+   "leaf": 20
+  },
+  {
+   "url": "https://metamask-docs-ctqr7yuof-consensys-ddffed67.vercel.app/",
+   "features": {
+    "url_uzunluk": 62,
+    "nokta_sayisi": 2,
+    "https_var": 1,
+    "ip_iceriyor": 0,
+    "at_isareti": 0,
+    "tire_sayisi": 4,
+    "supheli_kelime": 0,
+    "alan_uzunluk": 53,
+    "alan_rakam": 3,
+    "alan_tire": 4,
+    "ucretsiz_host": 1,
+    "ucuz_uzanti": 0
+   },
+   "proba": 1.0,
+   "leaf": 20
+  },
+  {
+   "url": "https://smarto.agency/",
+   "features": {
+    "url_uzunluk": 22,
+    "nokta_sayisi": 1,
+    "https_var": 1,
+    "ip_iceriyor": 0,
+    "at_isareti": 0,
+    "tire_sayisi": 0,
+    "supheli_kelime": 0,
+    "alan_uzunluk": 13,
+    "alan_rakam": 0,
+    "alan_tire": 0,
+    "ucretsiz_host": 0,
+    "ucuz_uzanti": 0
+   },
+   "proba": 0.106557,
+   "leaf": 5
+  },
+  {
+   "url": "https://startq-trzr-bridge.pages.dev/appeals/submit-appeal-form/return",
+   "features": {
+    "url_uzunluk": 70,
+    "nokta_sayisi": 2,
+    "https_var": 1,
+    "ip_iceriyor": 0,
+    "at_isareti": 0,
+    "tire_sayisi": 4,
+    "supheli_kelime": 0,
+    "alan_uzunluk": 28,
+    "alan_rakam": 0,
+    "alan_tire": 2,
+    "ucretsiz_host": 1,
+    "ucuz_uzanti": 0
+   },
+   "proba": 1.0,
+   "leaf": 20
+  },
+  {
+   "url": "https://homeloans-wellsfargo-com.sbx.pgsdemo.com/es/mortgage/ny",
+   "features": {
+    "url_uzunluk": 63,
+    "nokta_sayisi": 3,
+    "https_var": 1,
+    "ip_iceriyor": 0,
+    "at_isareti": 0,
+    "tire_sayisi": 2,
+    "supheli_kelime": 0,
+    "alan_uzunluk": 40,
+    "alan_rakam": 0,
+    "alan_tire": 2,
+    "ucretsiz_host": 0,
+    "ucuz_uzanti": 0
+   },
+   "proba": 1.0,
+   "leaf": 20
+  },
+  {
+   "url": "https://buxsupply.org/",
+   "features": {
+    "url_uzunluk": 22,
+    "nokta_sayisi": 1,
+    "https_var": 1,
+    "ip_iceriyor": 0,
+    "at_isareti": 0,
+    "tire_sayisi": 0,
+    "supheli_kelime": 0,
+    "alan_uzunluk": 13,
+    "alan_rakam": 0,
+    "alan_tire": 0,
+    "ucretsiz_host": 0,
+    "ucuz_uzanti": 0
+   },
+   "proba": 0.106557,
+   "leaf": 5
+  },
+  {
+   "url": "http://qavzuni-mpt-berlaxo-h8d4ke57.pages.dev/",
+   "features": {
+    "url_uzunluk": 46,
+    "nokta_sayisi": 2,
+    "https_var": 0,
+    "ip_iceriyor": 0,
+    "at_isareti": 0,
+    "tire_sayisi": 3,
+    "supheli_kelime": 0,
+    "alan_uzunluk": 38,
+    "alan_rakam": 4,
+    "alan_tire": 3,
+    "ucretsiz_host": 1,
+    "ucuz_uzanti": 0
+   },
+   "proba": 1.0,
+   "leaf": 20
+  },
+  {
+   "url": "https://umn6cz8gd75t3exwq3wdzdk1k0.viewbase.store/",
+   "features": {
+    "url_uzunluk": 50,
+    "nokta_sayisi": 2,
+    "https_var": 1,
+    "ip_iceriyor": 0,
+    "at_isareti": 0,
+    "tire_sayisi": 0,
+    "supheli_kelime": 0,
+    "alan_uzunluk": 41,
+    "alan_rakam": 8,
+    "alan_tire": 0,
+    "ucretsiz_host": 0,
+    "ucuz_uzanti": 1
+   },
+   "proba": 1.0,
+   "leaf": 20
+  },
+  {
+   "url": "https://www.vorsorgeforum.ch/Alaiosmmeeioalsei/index.php",
+   "features": {
+    "url_uzunluk": 56,
+    "nokta_sayisi": 3,
+    "https_var": 1,
+    "ip_iceriyor": 0,
+    "at_isareti": 0,
+    "tire_sayisi": 0,
+    "supheli_kelime": 0,
+    "alan_uzunluk": 20,
+    "alan_rakam": 0,
+    "alan_tire": 0,
+    "ucretsiz_host": 0,
+    "ucuz_uzanti": 0
+   },
+   "proba": 0.75,
+   "leaf": 9
+  },
+  {
+   "url": "http://qynkj38sdfg-xlzgbwur-9m2m7b-qynk18p.pages.dev/",
+   "features": {
+    "url_uzunluk": 53,
+    "nokta_sayisi": 2,
+    "https_var": 0,
+    "ip_iceriyor": 0,
+    "at_isareti": 0,
+    "tire_sayisi": 3,
+    "supheli_kelime": 0,
+    "alan_uzunluk": 45,
+    "alan_rakam": 7,
+    "alan_tire": 3,
+    "ucretsiz_host": 1,
+    "ucuz_uzanti": 0
+   },
+   "proba": 1.0,
+   "leaf": 20
+  },
+  {
+   "url": "https://3r8p1e-qw888agreg-mbtz1k8p9m2-4m1p.pages.dev/",
+   "features": {
+    "url_uzunluk": 53,
+    "nokta_sayisi": 2,
+    "https_var": 1,
+    "ip_iceriyor": 0,
+    "at_isareti": 0,
+    "tire_sayisi": 3,
+    "supheli_kelime": 0,
+    "alan_uzunluk": 44,
+    "alan_rakam": 12,
+    "alan_tire": 3,
+    "ucretsiz_host": 1,
+    "ucuz_uzanti": 0
+   },
+   "proba": 1.0,
+   "leaf": 20
+  },
+  {
+   "url": "https://grecaptcha.xmas1225usa.com/",
+   "features": {
+    "url_uzunluk": 35,
+    "nokta_sayisi": 2,
+    "https_var": 1,
+    "ip_iceriyor": 0,
+    "at_isareti": 0,
+    "tire_sayisi": 0,
+    "supheli_kelime": 0,
+    "alan_uzunluk": 26,
+    "alan_rakam": 4,
+    "alan_tire": 0,
+    "ucretsiz_host": 0,
+    "ucuz_uzanti": 0
+   },
+   "proba": 0.833333,
+   "leaf": 15
+  },
+  {
+   "url": "https://facebookcustomersupportnumber25.blogspot.com/",
+   "features": {
+    "url_uzunluk": 53,
+    "nokta_sayisi": 2,
+    "https_var": 1,
+    "ip_iceriyor": 0,
+    "at_isareti": 0,
+    "tire_sayisi": 0,
+    "supheli_kelime": 0,
+    "alan_uzunluk": 44,
+    "alan_rakam": 2,
+    "alan_tire": 0,
+    "ucretsiz_host": 1,
+    "ucuz_uzanti": 0
+   },
+   "proba": 1.0,
+   "leaf": 20
+  },
+  {
+   "url": "https://hkdiscord.antsoon.com/safety-transparency",
+   "features": {
+    "url_uzunluk": 49,
+    "nokta_sayisi": 2,
+    "https_var": 1,
+    "ip_iceriyor": 0,
+    "at_isareti": 0,
+    "tire_sayisi": 1,
+    "supheli_kelime": 0,
+    "alan_uzunluk": 21,
+    "alan_rakam": 0,
+    "alan_tire": 0,
+    "ucretsiz_host": 0,
+    "ucuz_uzanti": 0
+   },
+   "proba": 0.3,
+   "leaf": 10
+  },
+  {
+   "url": "http://cj1b6-024-7ssp-53sdy-12-09-2026-hh.pages.dev/",
+   "features": {
+    "url_uzunluk": 52,
+    "nokta_sayisi": 2,
+    "https_var": 0,
+    "ip_iceriyor": 0,
+    "at_isareti": 0,
+    "tire_sayisi": 7,
+    "supheli_kelime": 0,
+    "alan_uzunluk": 44,
+    "alan_rakam": 16,
+    "alan_tire": 7,
+    "ucretsiz_host": 1,
+    "ucuz_uzanti": 0
+   },
+   "proba": 1.0,
+   "leaf": 20
+  },
+  {
+   "url": "https://krang-fles-zimp-685-zrel-splantor-vud-190.pages.dev/",
+   "features": {
+    "url_uzunluk": 60,
+    "nokta_sayisi": 2,
+    "https_var": 1,
+    "ip_iceriyor": 0,
+    "at_isareti": 0,
+    "tire_sayisi": 7,
+    "supheli_kelime": 0,
+    "alan_uzunluk": 51,
+    "alan_rakam": 6,
+    "alan_tire": 7,
+    "ucretsiz_host": 1,
+    "ucuz_uzanti": 0
+   },
+   "proba": 1.0,
+   "leaf": 20
+  },
+  {
+   "url": "http://bkstr47klnp-ktpmqskr-9m3h1g-jks71c405.pages.dev/",
+   "features": {
+    "url_uzunluk": 55,
+    "nokta_sayisi": 2,
+    "https_var": 0,
+    "ip_iceriyor": 0,
+    "at_isareti": 0,
+    "tire_sayisi": 3,
+    "supheli_kelime": 0,
+    "alan_uzunluk": 47,
+    "alan_rakam": 10,
+    "alan_tire": 3,
+    "ucretsiz_host": 1,
+    "ucuz_uzanti": 0
+   },
+   "proba": 1.0,
+   "leaf": 20
+  },
+  {
+   "url": "https://yt2mp3api.ofismall.az/ProcessValidation/view-pr-do/plugin-read-mail/d20xODcybTU3MA**/attach-viewer-main/",
+   "features": {
+    "url_uzunluk": 112,
+    "nokta_sayisi": 2,
+    "https_var": 1,
+    "ip_iceriyor": 0,
+    "at_isareti": 0,
+    "tire_sayisi": 6,
+    "supheli_kelime": 0,
+    "alan_uzunluk": 21,
+    "alan_rakam": 2,
+    "alan_tire": 0,
+    "ucretsiz_host": 0,
+    "ucuz_uzanti": 0
+   },
+   "proba": 1.0,
+   "leaf": 11
+  },
+  {
+   "url": "https://04678c98-4e51-4f45-a70b-d4593be987d1.random.87-106-236-104.plesk.page/",
+   "features": {
+    "url_uzunluk": 78,
+    "nokta_sayisi": 4,
+    "https_var": 1,
+    "ip_iceriyor": 0,
+    "at_isareti": 0,
+    "tire_sayisi": 7,
+    "supheli_kelime": 0,
+    "alan_uzunluk": 69,
+    "alan_rakam": 34,
+    "alan_tire": 7,
+    "ucretsiz_host": 0,
+    "ucuz_uzanti": 0
+   },
+   "proba": 1.0,
+   "leaf": 20
+  },
+  {
+   "url": "https://135461223.site/1784/f507e682-43fa-48fb-a8f7-e05e9c70288e/765403",
+   "features": {
+    "url_uzunluk": 71,
+    "nokta_sayisi": 1,
+    "https_var": 1,
+    "ip_iceriyor": 0,
+    "at_isareti": 0,
+    "tire_sayisi": 4,
+    "supheli_kelime": 0,
+    "alan_uzunluk": 14,
+    "alan_rakam": 9,
+    "alan_tire": 0,
+    "ucretsiz_host": 0,
+    "ucuz_uzanti": 1
+   },
+   "proba": 0.3,
+   "leaf": 10
+  },
+  {
+   "url": "http://tokeimxn-cdnnode-sg53.lol/",
+   "features": {
+    "url_uzunluk": 33,
+    "nokta_sayisi": 1,
+    "https_var": 0,
+    "ip_iceriyor": 0,
+    "at_isareti": 0,
+    "tire_sayisi": 2,
+    "supheli_kelime": 0,
+    "alan_uzunluk": 25,
+    "alan_rakam": 2,
+    "alan_tire": 2,
+    "ucretsiz_host": 0,
+    "ucuz_uzanti": 1
+   },
+   "proba": 0.833333,
+   "leaf": 15
+  },
+  {
+   "url": "https://j115f.vip/downappr/j115f.vip",
+   "features": {
+    "url_uzunluk": 36,
+    "nokta_sayisi": 2,
+    "https_var": 1,
+    "ip_iceriyor": 0,
+    "at_isareti": 0,
+    "tire_sayisi": 0,
+    "supheli_kelime": 0,
+    "alan_uzunluk": 9,
+    "alan_rakam": 3,
+    "alan_tire": 0,
+    "ucretsiz_host": 0,
+    "ucuz_uzanti": 1
+   },
+   "proba": 1.0,
+   "leaf": 6
+  },
+  {
+   "url": "http://tman-chi.vercel.app/",
+   "features": {
+    "url_uzunluk": 27,
+    "nokta_sayisi": 2,
+    "https_var": 0,
+    "ip_iceriyor": 0,
+    "at_isareti": 0,
+    "tire_sayisi": 1,
+    "supheli_kelime": 0,
+    "alan_uzunluk": 19,
+    "alan_rakam": 0,
+    "alan_tire": 1,
+    "ucretsiz_host": 1,
+    "ucuz_uzanti": 0
+   },
+   "proba": 1.0,
+   "leaf": 3
+  },
+  {
+   "url": "https://c07m.top/downappr/c07m.topr/c07m.topr/c07m.top/",
+   "features": {
+    "url_uzunluk": 55,
+    "nokta_sayisi": 4,
+    "https_var": 1,
+    "ip_iceriyor": 0,
+    "at_isareti": 0,
+    "tire_sayisi": 0,
+    "supheli_kelime": 0,
+    "alan_uzunluk": 8,
+    "alan_rakam": 2,
+    "alan_tire": 0,
+    "ucretsiz_host": 0,
+    "ucuz_uzanti": 1
+   },
+   "proba": 0.75,
+   "leaf": 9
+  },
+  {
+   "url": "http://website-development-y6qa.bolt.host/",
+   "features": {
+    "url_uzunluk": 42,
+    "nokta_sayisi": 2,
+    "https_var": 0,
+    "ip_iceriyor": 0,
+    "at_isareti": 0,
+    "tire_sayisi": 2,
+    "supheli_kelime": 0,
+    "alan_uzunluk": 34,
+    "alan_rakam": 1,
+    "alan_tire": 2,
+    "ucretsiz_host": 0,
+    "ucuz_uzanti": 0
+   },
+   "proba": 1.0,
+   "leaf": 20
+  },
+  {
+   "url": "https://instagram-tip.blogspot.com/",
+   "features": {
+    "url_uzunluk": 35,
+    "nokta_sayisi": 2,
+    "https_var": 1,
+    "ip_iceriyor": 0,
+    "at_isareti": 0,
+    "tire_sayisi": 1,
+    "supheli_kelime": 0,
+    "alan_uzunluk": 26,
+    "alan_rakam": 0,
+    "alan_tire": 1,
+    "ucretsiz_host": 1,
+    "ucuz_uzanti": 0
+   },
+   "proba": 0.833333,
+   "leaf": 15
+  },
+  {
+   "url": "https://www.sena-facebook.blogspot.com/",
+   "features": {
+    "url_uzunluk": 39,
+    "nokta_sayisi": 3,
+    "https_var": 1,
+    "ip_iceriyor": 0,
+    "at_isareti": 0,
+    "tire_sayisi": 1,
+    "supheli_kelime": 0,
+    "alan_uzunluk": 30,
+    "alan_rakam": 0,
+    "alan_tire": 1,
+    "ucretsiz_host": 1,
+    "ucuz_uzanti": 0
+   },
+   "proba": 1.0,
+   "leaf": 20
+  },
+  {
+   "url": "https://ipqmn29csdr-oypkt74nyp-8w1u5d-ccj83t.pages.dev/",
+   "features": {
+    "url_uzunluk": 55,
+    "nokta_sayisi": 2,
+    "https_var": 1,
+    "ip_iceriyor": 0,
+    "at_isareti": 0,
+    "tire_sayisi": 3,
+    "supheli_kelime": 0,
+    "alan_uzunluk": 46,
+    "alan_rakam": 9,
+    "alan_tire": 3,
+    "ucretsiz_host": 1,
+    "ucuz_uzanti": 0
+   },
+   "proba": 1.0,
+   "leaf": 20
+  },
+  {
+   "url": "https://huzaifafarooqq.github.io/spotify-clone/",
+   "features": {
+    "url_uzunluk": 47,
+    "nokta_sayisi": 2,
+    "https_var": 1,
+    "ip_iceriyor": 0,
+    "at_isareti": 0,
+    "tire_sayisi": 1,
+    "supheli_kelime": 0,
+    "alan_uzunluk": 24,
+    "alan_rakam": 0,
+    "alan_tire": 0,
+    "ucretsiz_host": 1,
+    "ucuz_uzanti": 0
+   },
+   "proba": 1.0,
+   "leaf": 20
+  },
+  {
+   "url": "https://steanmcomnnunituy.ru/id/765678242749728",
+   "features": {
+    "url_uzunluk": 47,
+    "nokta_sayisi": 1,
+    "https_var": 1,
+    "ip_iceriyor": 0,
+    "at_isareti": 0,
+    "tire_sayisi": 0,
+    "supheli_kelime": 0,
+    "alan_uzunluk": 20,
+    "alan_rakam": 0,
+    "alan_tire": 0,
+    "ucretsiz_host": 0,
+    "ucuz_uzanti": 0
+   },
+   "proba": 0.75,
+   "leaf": 9
+  },
+  {
+   "url": "http://www.vnh5j.cqjyhz.com/",
+   "features": {
+    "url_uzunluk": 28,
+    "nokta_sayisi": 3,
+    "https_var": 0,
+    "ip_iceriyor": 0,
+    "at_isareti": 0,
+    "tire_sayisi": 0,
+    "supheli_kelime": 0,
+    "alan_uzunluk": 20,
+    "alan_rakam": 1,
+    "alan_tire": 0,
+    "ucretsiz_host": 0,
+    "ucuz_uzanti": 0
+   },
+   "proba": 1.0,
+   "leaf": 3
+  },
+  {
+   "url": "http://christianbased.org/owa.auth.logo.aspx",
+   "features": {
+    "url_uzunluk": 44,
+    "nokta_sayisi": 4,
+    "https_var": 0,
+    "ip_iceriyor": 0,
+    "at_isareti": 0,
+    "tire_sayisi": 0,
+    "supheli_kelime": 0,
+    "alan_uzunluk": 18,
+    "alan_rakam": 0,
+    "alan_tire": 0,
+    "ucretsiz_host": 0,
+    "ucuz_uzanti": 0
+   },
+   "proba": 1.0,
+   "leaf": 3
+  },
+  {
+   "url": "http://azkpm21cxzv-vyktr84lpw-4k8i2d-nl914m.pages.dev/",
+   "features": {
+    "url_uzunluk": 54,
+    "nokta_sayisi": 2,
+    "https_var": 0,
+    "ip_iceriyor": 0,
+    "at_isareti": 0,
+    "tire_sayisi": 3,
+    "supheli_kelime": 0,
+    "alan_uzunluk": 46,
+    "alan_rakam": 10,
+    "alan_tire": 3,
+    "ucretsiz_host": 1,
+    "ucuz_uzanti": 0
+   },
+   "proba": 1.0,
+   "leaf": 20
+  },
+  {
+   "url": "https://spotify-ui.harshchaudhary.dev/",
+   "features": {
+    "url_uzunluk": 38,
+    "nokta_sayisi": 2,
+    "https_var": 1,
+    "ip_iceriyor": 0,
+    "at_isareti": 0,
+    "tire_sayisi": 1,
+    "supheli_kelime": 0,
+    "alan_uzunluk": 29,
+    "alan_rakam": 0,
+    "alan_tire": 1,
+    "ucretsiz_host": 0,
+    "ucuz_uzanti": 0
+   },
+   "proba": 0.833333,
+   "leaf": 15
+  },
+  {
+   "url": "https://8u2m9c-qw444c14y-mbtz1k8p9m2-qwxk.pages.dev/",
+   "features": {
+    "url_uzunluk": 52,
+    "nokta_sayisi": 2,
+    "https_var": 1,
+    "ip_iceriyor": 0,
+    "at_isareti": 0,
+    "tire_sayisi": 3,
+    "supheli_kelime": 0,
+    "alan_uzunluk": 43,
+    "alan_rakam": 12,
+    "alan_tire": 3,
+    "ucretsiz_host": 1,
+    "ucuz_uzanti": 0
+   },
+   "proba": 1.0,
+   "leaf": 20
+  },
+  {
+   "url": "https://raushan0777.github.io/amazon-clone/",
+   "features": {
+    "url_uzunluk": 43,
+    "nokta_sayisi": 2,
+    "https_var": 1,
+    "ip_iceriyor": 0,
+    "at_isareti": 0,
+    "tire_sayisi": 1,
+    "supheli_kelime": 0,
+    "alan_uzunluk": 21,
+    "alan_rakam": 4,
+    "alan_tire": 0,
+    "ucretsiz_host": 1,
+    "ucuz_uzanti": 0
+   },
+   "proba": 0.106557,
+   "leaf": 5
+  },
+  {
+   "url": "https://2uqwvn.top/",
+   "features": {
+    "url_uzunluk": 19,
+    "nokta_sayisi": 1,
+    "https_var": 1,
+    "ip_iceriyor": 0,
+    "at_isareti": 0,
+    "tire_sayisi": 0,
+    "supheli_kelime": 0,
+    "alan_uzunluk": 10,
+    "alan_rakam": 1,
+    "alan_tire": 0,
+    "ucretsiz_host": 0,
+    "ucuz_uzanti": 1
+   },
+   "proba": 1.0,
+   "leaf": 6
+  },
+  {
+   "url": "https://arkose.xmas1225usa.com/",
+   "features": {
+    "url_uzunluk": 31,
+    "nokta_sayisi": 2,
+    "https_var": 1,
+    "ip_iceriyor": 0,
+    "at_isareti": 0,
+    "tire_sayisi": 0,
+    "supheli_kelime": 0,
+    "alan_uzunluk": 22,
+    "alan_rakam": 4,
+    "alan_tire": 0,
+    "ucretsiz_host": 0,
+    "ucuz_uzanti": 0
+   },
+   "proba": 0.106557,
+   "leaf": 5
+  },
+  {
+   "url": "https://sp20ct10-melviro-biz-tunako.pages.dev/rtyu-iopj-qewr-thjm?welcome=151534624911469&idnp=151534624911469&name_idnp=Sachane",
+   "features": {
+    "url_uzunluk": 128,
+    "nokta_sayisi": 2,
+    "https_var": 1,
+    "ip_iceriyor": 0,
+    "at_isareti": 0,
+    "tire_sayisi": 6,
+    "supheli_kelime": 0,
+    "alan_uzunluk": 37,
+    "alan_rakam": 4,
+    "alan_tire": 3,
+    "ucretsiz_host": 1,
+    "ucuz_uzanti": 0
+   },
+   "proba": 1.0,
+   "leaf": 20
+  },
+  {
+   "url": "https://reserve.paymnt.0auth.page2.50-6-192-75.cpanel.site/secure-3/loginbaru?auth_max_open=0&ref=8k1W26vc6VMjTvykYXaLCCGU8bkiBqWo2jPC6EBGeSNMmrMVPCTdJV8UcZQXnh5u4Sc1DCP1cKkNEjsR3MuklglzbBBTWxuA7w7A",
+   "features": {
+    "url_uzunluk": 198,
+    "nokta_sayisi": 6,
+    "https_var": 1,
+    "ip_iceriyor": 0,
+    "at_isareti": 0,
+    "tire_sayisi": 4,
+    "supheli_kelime": 1,
+    "alan_uzunluk": 50,
+    "alan_rakam": 10,
+    "alan_tire": 3,
+    "ucretsiz_host": 0,
+    "ucuz_uzanti": 1
+   },
+   "proba": 1.0,
+   "leaf": 20
+  },
+  {
+   "url": "http://utf2kb-l03x-lzf-0co4-bh8n.pages.dev/",
+   "features": {
+    "url_uzunluk": 43,
+    "nokta_sayisi": 2,
+    "https_var": 0,
+    "ip_iceriyor": 0,
+    "at_isareti": 0,
+    "tire_sayisi": 4,
+    "supheli_kelime": 0,
+    "alan_uzunluk": 35,
+    "alan_rakam": 6,
+    "alan_tire": 4,
+    "ucretsiz_host": 1,
+    "ucuz_uzanti": 0
+   },
+   "proba": 1.0,
+   "leaf": 20
+  },
+  {
+   "url": "https://agiletechsolutionsinc.com/invoicex/",
+   "features": {
+    "url_uzunluk": 43,
+    "nokta_sayisi": 1,
+    "https_var": 1,
+    "ip_iceriyor": 0,
+    "at_isareti": 0,
+    "tire_sayisi": 0,
+    "supheli_kelime": 0,
+    "alan_uzunluk": 25,
+    "alan_rakam": 0,
+    "alan_tire": 0,
+    "ucretsiz_host": 0,
+    "ucuz_uzanti": 0
+   },
+   "proba": 1.0,
+   "leaf": 20
+  },
+  {
+   "url": "https://couriersplease.addliai.com/",
+   "features": {
+    "url_uzunluk": 35,
+    "nokta_sayisi": 2,
+    "https_var": 1,
+    "ip_iceriyor": 0,
+    "at_isareti": 0,
+    "tire_sayisi": 0,
+    "supheli_kelime": 0,
+    "alan_uzunluk": 26,
+    "alan_rakam": 0,
+    "alan_tire": 0,
+    "ucretsiz_host": 0,
+    "ucuz_uzanti": 0
+   },
+   "proba": 0.833333,
+   "leaf": 15
+  },
+  {
+   "url": "https://invoice.keyvaulti.com/",
+   "features": {
+    "url_uzunluk": 30,
+    "nokta_sayisi": 2,
+    "https_var": 1,
+    "ip_iceriyor": 0,
+    "at_isareti": 0,
+    "tire_sayisi": 0,
+    "supheli_kelime": 0,
+    "alan_uzunluk": 21,
+    "alan_rakam": 0,
+    "alan_tire": 0,
+    "ucretsiz_host": 0,
+    "ucuz_uzanti": 0
+   },
+   "proba": 0.106557,
+   "leaf": 5
+  },
+  {
+   "url": "https://facebook-q.blogspot.com/",
+   "features": {
+    "url_uzunluk": 32,
+    "nokta_sayisi": 2,
+    "https_var": 1,
+    "ip_iceriyor": 0,
+    "at_isareti": 0,
+    "tire_sayisi": 1,
+    "supheli_kelime": 0,
+    "alan_uzunluk": 23,
+    "alan_rakam": 0,
+    "alan_tire": 1,
+    "ucretsiz_host": 1,
+    "ucuz_uzanti": 0
+   },
+   "proba": 0.833333,
+   "leaf": 15
+  },
+  {
+   "url": "https://www.real-facebook.blogspot.com/",
+   "features": {
+    "url_uzunluk": 39,
+    "nokta_sayisi": 3,
+    "https_var": 1,
+    "ip_iceriyor": 0,
+    "at_isareti": 0,
+    "tire_sayisi": 1,
+    "supheli_kelime": 0,
+    "alan_uzunluk": 30,
+    "alan_rakam": 0,
+    "alan_tire": 1,
+    "ucretsiz_host": 1,
+    "ucuz_uzanti": 0
+   },
+   "proba": 1.0,
+   "leaf": 20
+  },
+  {
+   "url": "http://7s1q2g-2v9m1p8a-mbtz8p2m1z9-fsgc.pages.dev/",
+   "features": {
+    "url_uzunluk": 50,
+    "nokta_sayisi": 2,
+    "https_var": 0,
+    "ip_iceriyor": 0,
+    "at_isareti": 0,
+    "tire_sayisi": 3,
+    "supheli_kelime": 0,
+    "alan_uzunluk": 42,
+    "alan_rakam": 11,
+    "alan_tire": 3,
+    "ucretsiz_host": 1,
+    "ucuz_uzanti": 0
+   },
+   "proba": 1.0,
+   "leaf": 20
+  },
+  {
+   "url": "https://facebook-pt.blogspot.com/",
+   "features": {
+    "url_uzunluk": 33,
+    "nokta_sayisi": 2,
+    "https_var": 1,
+    "ip_iceriyor": 0,
+    "at_isareti": 0,
+    "tire_sayisi": 1,
+    "supheli_kelime": 0,
+    "alan_uzunluk": 24,
+    "alan_rakam": 0,
+    "alan_tire": 1,
+    "ucretsiz_host": 1,
+    "ucuz_uzanti": 0
+   },
+   "proba": 0.833333,
+   "leaf": 15
+  },
+  {
+   "url": "https://www.n01z.top/downapp",
+   "features": {
+    "url_uzunluk": 28,
+    "nokta_sayisi": 2,
+    "https_var": 1,
+    "ip_iceriyor": 0,
+    "at_isareti": 0,
+    "tire_sayisi": 0,
+    "supheli_kelime": 0,
+    "alan_uzunluk": 12,
+    "alan_rakam": 2,
+    "alan_tire": 0,
+    "ucretsiz_host": 0,
+    "ucuz_uzanti": 1
+   },
+   "proba": 1.0,
+   "leaf": 6
+  },
+  {
+   "url": "http://www.xfinityvoicemailwf.weebly.com/",
+   "features": {
+    "url_uzunluk": 41,
+    "nokta_sayisi": 3,
+    "https_var": 0,
+    "ip_iceriyor": 0,
+    "at_isareti": 0,
+    "tire_sayisi": 0,
+    "supheli_kelime": 0,
+    "alan_uzunluk": 33,
+    "alan_rakam": 0,
+    "alan_tire": 0,
+    "ucretsiz_host": 1,
+    "ucuz_uzanti": 0
+   },
+   "proba": 1.0,
+   "leaf": 20
+  },
+  {
+   "url": "https://ubu-two.vercel.app/#-Email",
+   "features": {
+    "url_uzunluk": 34,
+    "nokta_sayisi": 2,
+    "https_var": 1,
+    "ip_iceriyor": 0,
+    "at_isareti": 0,
+    "tire_sayisi": 2,
+    "supheli_kelime": 0,
+    "alan_uzunluk": 18,
+    "alan_rakam": 0,
+    "alan_tire": 1,
+    "ucretsiz_host": 1,
+    "ucuz_uzanti": 0
+   },
+   "proba": 0.106557,
+   "leaf": 5
+  },
+  {
+   "url": "http://www.roblox.com.kz/users/559211103/profile/",
+   "features": {
+    "url_uzunluk": 49,
+    "nokta_sayisi": 3,
+    "https_var": 0,
+    "ip_iceriyor": 0,
+    "at_isareti": 0,
+    "tire_sayisi": 0,
+    "supheli_kelime": 0,
+    "alan_uzunluk": 17,
+    "alan_rakam": 0,
+    "alan_tire": 0,
+    "ucretsiz_host": 0,
+    "ucuz_uzanti": 0
+   },
+   "proba": 0.75,
+   "leaf": 9
+  },
+  {
+   "url": "https://imaps-icloud.app/SSdIFGCR",
+   "features": {
+    "url_uzunluk": 33,
+    "nokta_sayisi": 1,
+    "https_var": 1,
+    "ip_iceriyor": 0,
+    "at_isareti": 0,
+    "tire_sayisi": 1,
+    "supheli_kelime": 0,
+    "alan_uzunluk": 16,
+    "alan_rakam": 0,
+    "alan_tire": 1,
+    "ucretsiz_host": 0,
+    "ucuz_uzanti": 0
+   },
+   "proba": 0.106557,
+   "leaf": 5
+  },
+  {
+   "url": "http://swnvd72ch3p-jkstr64jks-7n1k9d-bxz51t.pages.dev/",
+   "features": {
+    "url_uzunluk": 54,
+    "nokta_sayisi": 2,
+    "https_var": 0,
+    "ip_iceriyor": 0,
+    "at_isareti": 0,
+    "tire_sayisi": 3,
+    "supheli_kelime": 0,
+    "alan_uzunluk": 46,
+    "alan_rakam": 10,
+    "alan_tire": 3,
+    "ucretsiz_host": 1,
+    "ucuz_uzanti": 0
+   },
+   "proba": 1.0,
+   "leaf": 20
+  },
+  {
+   "url": "https://couriersplease.addliap.com/",
+   "features": {
+    "url_uzunluk": 35,
+    "nokta_sayisi": 2,
+    "https_var": 1,
+    "ip_iceriyor": 0,
+    "at_isareti": 0,
+    "tire_sayisi": 0,
+    "supheli_kelime": 0,
+    "alan_uzunluk": 26,
+    "alan_rakam": 0,
+    "alan_tire": 0,
+    "ucretsiz_host": 0,
+    "ucuz_uzanti": 0
+   },
+   "proba": 0.833333,
+   "leaf": 15
+  },
+  {
+   "url": "https://sp30ct-qavur-biz-zemol-narik.pages.dev/",
+   "features": {
+    "url_uzunluk": 47,
+    "nokta_sayisi": 2,
+    "https_var": 1,
+    "ip_iceriyor": 0,
+    "at_isareti": 0,
+    "tire_sayisi": 4,
+    "supheli_kelime": 0,
+    "alan_uzunluk": 38,
+    "alan_rakam": 2,
+    "alan_tire": 4,
+    "ucretsiz_host": 1,
+    "ucuz_uzanti": 0
+   },
+   "proba": 1.0,
+   "leaf": 20
+  },
+  {
+   "url": "https://135461223.site/et/1784/f507e682-43fa-48fb-a8f7-e05e9c70288e/765403/x",
+   "features": {
+    "url_uzunluk": 76,
+    "nokta_sayisi": 1,
+    "https_var": 1,
+    "ip_iceriyor": 0,
+    "at_isareti": 0,
+    "tire_sayisi": 4,
+    "supheli_kelime": 0,
+    "alan_uzunluk": 14,
+    "alan_rakam": 9,
+    "alan_tire": 0,
+    "ucretsiz_host": 0,
+    "ucuz_uzanti": 1
+   },
+   "proba": 1.0,
+   "leaf": 11
+  },
+  {
+   "url": "http://cont17ct-suremi-biz-vakol-penra.pages.dev/",
+   "features": {
+    "url_uzunluk": 49,
+    "nokta_sayisi": 2,
+    "https_var": 0,
+    "ip_iceriyor": 0,
+    "at_isareti": 0,
+    "tire_sayisi": 4,
+    "supheli_kelime": 0,
+    "alan_uzunluk": 41,
+    "alan_rakam": 2,
+    "alan_tire": 4,
+    "ucretsiz_host": 1,
+    "ucuz_uzanti": 0
+   },
+   "proba": 1.0,
+   "leaf": 20
+  },
+  {
+   "url": "https://www.roblox.com.ss/games/74033440460366/myhouserbxm?privateServerLinkCode=42655396138302694415881805421449",
+   "features": {
+    "url_uzunluk": 113,
+    "nokta_sayisi": 3,
+    "https_var": 1,
+    "ip_iceriyor": 0,
+    "at_isareti": 0,
+    "tire_sayisi": 0,
+    "supheli_kelime": 0,
+    "alan_uzunluk": 17,
+    "alan_rakam": 0,
+    "alan_tire": 0,
+    "ucretsiz_host": 0,
+    "ucuz_uzanti": 0
+   },
+   "proba": 1.0,
+   "leaf": 11
+  },
+  {
+   "url": "http://shamcash-mu.vercel.app/",
+   "features": {
+    "url_uzunluk": 30,
+    "nokta_sayisi": 2,
+    "https_var": 0,
+    "ip_iceriyor": 0,
+    "at_isareti": 0,
+    "tire_sayisi": 1,
+    "supheli_kelime": 0,
+    "alan_uzunluk": 22,
+    "alan_rakam": 0,
+    "alan_tire": 1,
+    "ucretsiz_host": 1,
+    "ucuz_uzanti": 0
+   },
+   "proba": 1.0,
+   "leaf": 3
+  },
+  {
+   "url": "https://ephem.vip/",
+   "features": {
+    "url_uzunluk": 18,
+    "nokta_sayisi": 1,
+    "https_var": 1,
+    "ip_iceriyor": 0,
+    "at_isareti": 0,
+    "tire_sayisi": 0,
+    "supheli_kelime": 0,
+    "alan_uzunluk": 9,
+    "alan_rakam": 0,
+    "alan_tire": 0,
+    "ucretsiz_host": 0,
+    "ucuz_uzanti": 1
+   },
+   "proba": 1.0,
+   "leaf": 6
+  },
+  {
+   "url": "https://kv-cont-blared.pages.dev/help/contact/317928204491396%252cn/a%252chttps%253a/openphis/appeals/submit-appeal-form/returnappeals/appeals/submit-appeal-form/return/",
+   "features": {
+    "url_uzunluk": 169,
+    "nokta_sayisi": 2,
+    "https_var": 1,
+    "ip_iceriyor": 0,
+    "at_isareti": 0,
+    "tire_sayisi": 6,
+    "supheli_kelime": 0,
+    "alan_uzunluk": 24,
+    "alan_rakam": 0,
+    "alan_tire": 2,
+    "ucretsiz_host": 1,
+    "ucuz_uzanti": 0
+   },
+   "proba": 1.0,
+   "leaf": 20
+  },
+  {
+   "url": "http://ui.gdmaoka.com/",
+   "features": {
+    "url_uzunluk": 22,
+    "nokta_sayisi": 2,
+    "https_var": 0,
+    "ip_iceriyor": 0,
+    "at_isareti": 0,
+    "tire_sayisi": 0,
+    "supheli_kelime": 0,
+    "alan_uzunluk": 14,
+    "alan_rakam": 0,
+    "alan_tire": 0,
+    "ucretsiz_host": 0,
+    "ucuz_uzanti": 0
+   },
+   "proba": 1.0,
+   "leaf": 3
+  },
+  {
+   "url": "https://h42l.top/downappr/h42l.topr/h42l.top",
+   "features": {
+    "url_uzunluk": 44,
+    "nokta_sayisi": 3,
+    "https_var": 1,
+    "ip_iceriyor": 0,
+    "at_isareti": 0,
+    "tire_sayisi": 0,
+    "supheli_kelime": 0,
+    "alan_uzunluk": 8,
+    "alan_rakam": 2,
+    "alan_tire": 0,
+    "ucretsiz_host": 0,
+    "ucuz_uzanti": 1
+   },
+   "proba": 1.0,
+   "leaf": 6
+  },
+  {
+   "url": "https://www.studiofailla.it/der/der/error.html",
+   "features": {
+    "url_uzunluk": 46,
+    "nokta_sayisi": 3,
+    "https_var": 1,
+    "ip_iceriyor": 0,
+    "at_isareti": 0,
+    "tire_sayisi": 0,
+    "supheli_kelime": 0,
+    "alan_uzunluk": 19,
+    "alan_rakam": 0,
+    "alan_tire": 0,
+    "ucretsiz_host": 0,
+    "ucuz_uzanti": 0
+   },
+   "proba": 0.75,
+   "leaf": 9
+  },
+  {
+   "url": "https://zfrip-klob-vrug-371-vrik-fravox-zob-842.pages.dev/",
+   "features": {
+    "url_uzunluk": 58,
+    "nokta_sayisi": 2,
+    "https_var": 1,
+    "ip_iceriyor": 0,
+    "at_isareti": 0,
+    "tire_sayisi": 7,
+    "supheli_kelime": 0,
+    "alan_uzunluk": 49,
+    "alan_rakam": 6,
+    "alan_tire": 7,
+    "ucretsiz_host": 1,
+    "ucuz_uzanti": 0
+   },
+   "proba": 1.0,
+   "leaf": 20
+  },
+  {
+   "url": "http://reward-midasbuy-pubgmoblie.cc.cd/",
+   "features": {
+    "url_uzunluk": 40,
+    "nokta_sayisi": 2,
+    "https_var": 0,
+    "ip_iceriyor": 0,
+    "at_isareti": 0,
+    "tire_sayisi": 2,
+    "supheli_kelime": 0,
+    "alan_uzunluk": 32,
+    "alan_rakam": 0,
+    "alan_tire": 2,
+    "ucretsiz_host": 0,
+    "ucuz_uzanti": 0
+   },
+   "proba": 1.0,
+   "leaf": 20
+  },
+  {
+   "url": "https://instanoreply11-sudo.github.io/instagramweb",
+   "features": {
+    "url_uzunluk": 50,
+    "nokta_sayisi": 2,
+    "https_var": 1,
+    "ip_iceriyor": 0,
+    "at_isareti": 0,
+    "tire_sayisi": 1,
+    "supheli_kelime": 0,
+    "alan_uzunluk": 29,
+    "alan_rakam": 2,
+    "alan_tire": 1,
+    "ucretsiz_host": 1,
+    "ucuz_uzanti": 0
+   },
+   "proba": 1.0,
+   "leaf": 20
+  },
+  {
+   "url": "https://is.gd/steamcommunity765678242749728",
+   "features": {
+    "url_uzunluk": 43,
+    "nokta_sayisi": 1,
+    "https_var": 1,
+    "ip_iceriyor": 0,
+    "at_isareti": 0,
+    "tire_sayisi": 0,
+    "supheli_kelime": 0,
+    "alan_uzunluk": 5,
+    "alan_rakam": 0,
+    "alan_tire": 0,
+    "ucretsiz_host": 0,
+    "ucuz_uzanti": 0
+   },
+   "proba": 0.106557,
+   "leaf": 5
+  },
+  {
+   "url": "https://walangforeve01.weebly.com/",
+   "features": {
+    "url_uzunluk": 34,
+    "nokta_sayisi": 2,
+    "https_var": 1,
+    "ip_iceriyor": 0,
+    "at_isareti": 0,
+    "tire_sayisi": 0,
+    "supheli_kelime": 0,
+    "alan_uzunluk": 25,
+    "alan_rakam": 2,
+    "alan_tire": 0,
+    "ucretsiz_host": 1,
+    "ucuz_uzanti": 0
+   },
+   "proba": 0.833333,
+   "leaf": 15
+  },
+  {
+   "url": "https://raeyhanwijaya77-ai.github.io/roblox/",
+   "features": {
+    "url_uzunluk": 44,
+    "nokta_sayisi": 2,
+    "https_var": 1,
+    "ip_iceriyor": 0,
+    "at_isareti": 0,
+    "tire_sayisi": 1,
+    "supheli_kelime": 0,
+    "alan_uzunluk": 28,
+    "alan_rakam": 2,
+    "alan_tire": 1,
+    "ucretsiz_host": 1,
+    "ucuz_uzanti": 0
+   },
+   "proba": 1.0,
+   "leaf": 20
+  },
+  {
+   "url": "https://sp10ct11-kavluni-biz-zermavo.pages.dev/",
+   "features": {
+    "url_uzunluk": 47,
+    "nokta_sayisi": 2,
+    "https_var": 1,
+    "ip_iceriyor": 0,
+    "at_isareti": 0,
+    "tire_sayisi": 3,
+    "supheli_kelime": 0,
+    "alan_uzunluk": 38,
+    "alan_rakam": 4,
+    "alan_tire": 3,
+    "ucretsiz_host": 1,
+    "ucuz_uzanti": 0
+   },
+   "proba": 1.0,
+   "leaf": 20
+  },
+  {
+   "url": "https://uspsportal.staging.stampsendicia.net/",
+   "features": {
+    "url_uzunluk": 45,
+    "nokta_sayisi": 3,
+    "https_var": 1,
+    "ip_iceriyor": 0,
+    "at_isareti": 0,
+    "tire_sayisi": 0,
+    "supheli_kelime": 0,
+    "alan_uzunluk": 36,
+    "alan_rakam": 0,
+    "alan_tire": 0,
+    "ucretsiz_host": 0,
+    "ucuz_uzanti": 0
+   },
+   "proba": 1.0,
+   "leaf": 20
+  },
+  {
+   "url": "https://www.facebooklogin333.blogspot.com/",
+   "features": {
+    "url_uzunluk": 42,
+    "nokta_sayisi": 3,
+    "https_var": 1,
+    "ip_iceriyor": 0,
+    "at_isareti": 0,
+    "tire_sayisi": 0,
+    "supheli_kelime": 1,
+    "alan_uzunluk": 33,
+    "alan_rakam": 3,
+    "alan_tire": 0,
+    "ucretsiz_host": 1,
+    "ucuz_uzanti": 0
+   },
+   "proba": 1.0,
+   "leaf": 20
+  },
+  {
+   "url": "https://un5pcz8gd75t3exwq3wdzdk1k0.viewbase.store/login/?next=https%3A%2F%2Fumn6cz8gd75t3exwq3wdzdk1k0.viewbase.store%2Fsearch%2Ftop%2F&refsrc=deprecated&_rdr",
+   "features": {
+    "url_uzunluk": 158,
+    "nokta_sayisi": 4,
+    "https_var": 1,
+    "ip_iceriyor": 0,
+    "at_isareti": 0,
+    "tire_sayisi": 0,
+    "supheli_kelime": 1,
+    "alan_uzunluk": 41,
+    "alan_rakam": 8,
+    "alan_tire": 0,
+    "ucretsiz_host": 0,
+    "ucuz_uzanti": 1
+   },
+   "proba": 1.0,
+   "leaf": 20
+  },
+  {
+   "url": "https://www.facebook.xmas1225usa.com/",
+   "features": {
+    "url_uzunluk": 37,
+    "nokta_sayisi": 3,
+    "https_var": 1,
+    "ip_iceriyor": 0,
+    "at_isareti": 0,
+    "tire_sayisi": 0,
+    "supheli_kelime": 0,
+    "alan_uzunluk": 28,
+    "alan_rakam": 4,
+    "alan_tire": 0,
+    "ucretsiz_host": 0,
+    "ucuz_uzanti": 0
+   },
+   "proba": 1.0,
+   "leaf": 19
+  },
+  {
+   "url": "https://www.facebooklogin1234.blogspot.com/",
+   "features": {
+    "url_uzunluk": 43,
+    "nokta_sayisi": 3,
+    "https_var": 1,
+    "ip_iceriyor": 0,
+    "at_isareti": 0,
+    "tire_sayisi": 0,
+    "supheli_kelime": 1,
+    "alan_uzunluk": 34,
+    "alan_rakam": 4,
+    "alan_tire": 0,
+    "ucretsiz_host": 1,
+    "ucuz_uzanti": 0
+   },
+   "proba": 1.0,
+   "leaf": 20
+  },
+  {
+   "url": "https://j115h.vip/downapp",
+   "features": {
+    "url_uzunluk": 25,
+    "nokta_sayisi": 1,
+    "https_var": 1,
+    "ip_iceriyor": 0,
+    "at_isareti": 0,
+    "tire_sayisi": 0,
+    "supheli_kelime": 0,
+    "alan_uzunluk": 9,
+    "alan_rakam": 3,
+    "alan_tire": 0,
+    "ucretsiz_host": 0,
+    "ucuz_uzanti": 1
+   },
+   "proba": 1.0,
+   "leaf": 6
+  },
+  {
+   "url": "http://dsa.gdmaoka.com/",
+   "features": {
+    "url_uzunluk": 23,
+    "nokta_sayisi": 2,
+    "https_var": 0,
+    "ip_iceriyor": 0,
+    "at_isareti": 0,
+    "tire_sayisi": 0,
+    "supheli_kelime": 0,
+    "alan_uzunluk": 15,
+    "alan_rakam": 0,
+    "alan_tire": 0,
+    "ucretsiz_host": 0,
+    "ucuz_uzanti": 0
+   },
+   "proba": 1.0,
+   "leaf": 3
+  },
+  {
+   "url": "https://tsxcfr.vtcgh.com/",
+   "features": {
+    "url_uzunluk": 25,
+    "nokta_sayisi": 2,
+    "https_var": 1,
+    "ip_iceriyor": 0,
+    "at_isareti": 0,
+    "tire_sayisi": 0,
+    "supheli_kelime": 0,
+    "alan_uzunluk": 16,
+    "alan_rakam": 0,
+    "alan_tire": 0,
+    "ucretsiz_host": 0,
+    "ucuz_uzanti": 0
+   },
+   "proba": 0.106557,
+   "leaf": 5
+  },
+  {
+   "url": "https://www.roblox.com.ml/users/237525484580/profile/",
+   "features": {
+    "url_uzunluk": 53,
+    "nokta_sayisi": 3,
+    "https_var": 1,
+    "ip_iceriyor": 0,
+    "at_isareti": 0,
+    "tire_sayisi": 0,
+    "supheli_kelime": 0,
+    "alan_uzunluk": 17,
+    "alan_rakam": 0,
+    "alan_tire": 0,
+    "ucretsiz_host": 0,
+    "ucuz_uzanti": 1
+   },
+   "proba": 0.75,
+   "leaf": 9
+  },
+  {
+   "url": "http://sp30ct-varek-biz-zumel-korad.pages.dev/",
+   "features": {
+    "url_uzunluk": 46,
+    "nokta_sayisi": 2,
+    "https_var": 0,
+    "ip_iceriyor": 0,
+    "at_isareti": 0,
+    "tire_sayisi": 4,
+    "supheli_kelime": 0,
+    "alan_uzunluk": 38,
+    "alan_rakam": 2,
+    "alan_tire": 4,
+    "ucretsiz_host": 1,
+    "ucuz_uzanti": 0
+   },
+   "proba": 1.0,
+   "leaf": 20
+  },
+  {
+   "url": "https://sharemyhtml.com/p/UEWYKCCv7Z",
+   "features": {
+    "url_uzunluk": 36,
+    "nokta_sayisi": 1,
+    "https_var": 1,
+    "ip_iceriyor": 0,
+    "at_isareti": 0,
+    "tire_sayisi": 0,
+    "supheli_kelime": 0,
+    "alan_uzunluk": 15,
+    "alan_rakam": 0,
+    "alan_tire": 0,
+    "ucretsiz_host": 0,
+    "ucuz_uzanti": 0
+   },
+   "proba": 0.106557,
+   "leaf": 5
+  },
+  {
+   "url": "https://sp18ct10-harnak-biz-vulero.pages.dev/",
+   "features": {
+    "url_uzunluk": 45,
+    "nokta_sayisi": 2,
+    "https_var": 1,
+    "ip_iceriyor": 0,
+    "at_isareti": 0,
+    "tire_sayisi": 3,
+    "supheli_kelime": 0,
+    "alan_uzunluk": 36,
+    "alan_rakam": 4,
+    "alan_tire": 3,
+    "ucretsiz_host": 1,
+    "ucuz_uzanti": 0
+   },
+   "proba": 1.0,
+   "leaf": 20
+  },
+  {
+   "url": "https://rameez-raja-1999.github.io/Spotify-UI-Clone/",
+   "features": {
+    "url_uzunluk": 52,
+    "nokta_sayisi": 2,
+    "https_var": 1,
+    "ip_iceriyor": 0,
+    "at_isareti": 0,
+    "tire_sayisi": 4,
+    "supheli_kelime": 0,
+    "alan_uzunluk": 26,
+    "alan_rakam": 4,
+    "alan_tire": 2,
+    "ucretsiz_host": 1,
+    "ucuz_uzanti": 0
+   },
+   "proba": 1.0,
+   "leaf": 20
+  },
+  {
+   "url": "http://server-security-guide--p-8z.replit.app/",
+   "features": {
+    "url_uzunluk": 46,
+    "nokta_sayisi": 2,
+    "https_var": 0,
+    "ip_iceriyor": 0,
+    "at_isareti": 0,
+    "tire_sayisi": 5,
+    "supheli_kelime": 0,
+    "alan_uzunluk": 38,
+    "alan_rakam": 1,
+    "alan_tire": 5,
+    "ucretsiz_host": 0,
+    "ucuz_uzanti": 0
+   },
+   "proba": 1.0,
+   "leaf": 20
+  },
+  {
+   "url": "http://ogs.binanceapi.bet/",
+   "features": {
+    "url_uzunluk": 26,
+    "nokta_sayisi": 2,
+    "https_var": 0,
+    "ip_iceriyor": 0,
+    "at_isareti": 0,
+    "tire_sayisi": 0,
+    "supheli_kelime": 0,
+    "alan_uzunluk": 18,
+    "alan_rakam": 0,
+    "alan_tire": 0,
+    "ucretsiz_host": 0,
+    "ucuz_uzanti": 0
+   },
+   "proba": 1.0,
+   "leaf": 3
+  },
+  {
+   "url": "https://rokenger.ch/Doaiellllmasiaosmeo/index.php",
+   "features": {
+    "url_uzunluk": 49,
+    "nokta_sayisi": 2,
+    "https_var": 1,
+    "ip_iceriyor": 0,
+    "at_isareti": 0,
+    "tire_sayisi": 0,
+    "supheli_kelime": 0,
+    "alan_uzunluk": 11,
+    "alan_rakam": 0,
+    "alan_tire": 0,
+    "ucretsiz_host": 0,
+    "ucuz_uzanti": 0
+   },
+   "proba": 0.75,
+   "leaf": 9
+  },
+  {
+   "url": "https://xl.binanceapi.bet/v3/signin/identifier?continue=https://xl.binanceapi.bet/&followup=https://xl.binanceapi.bet/&passive=1209600&flowName=GlifWebSignIn&flowEntry=ServiceLogin&dsh=S-248101775:1794218704500256",
+   "features": {
+    "url_uzunluk": 213,
+    "nokta_sayisi": 6,
+    "https_var": 1,
+    "ip_iceriyor": 0,
+    "at_isareti": 0,
+    "tire_sayisi": 1,
+    "supheli_kelime": 1,
+    "alan_uzunluk": 17,
+    "alan_rakam": 0,
+    "alan_tire": 0,
+    "ucretsiz_host": 0,
+    "ucuz_uzanti": 0
+   },
+   "proba": 1.0,
+   "leaf": 11
+  },
+  {
+   "url": "http://mthuc-e7o-vopm-pxv8v-10-09-2026-aa.pages.dev/",
+   "features": {
+    "url_uzunluk": 52,
+    "nokta_sayisi": 2,
+    "https_var": 0,
+    "ip_iceriyor": 0,
+    "at_isareti": 0,
+    "tire_sayisi": 7,
+    "supheli_kelime": 0,
+    "alan_uzunluk": 44,
+    "alan_rakam": 10,
+    "alan_tire": 7,
+    "ucretsiz_host": 1,
+    "ucuz_uzanti": 0
+   },
+   "proba": 1.0,
+   "leaf": 20
+  },
+  {
+   "url": "https://www.smartorange.site/",
+   "features": {
+    "url_uzunluk": 29,
+    "nokta_sayisi": 2,
+    "https_var": 1,
+    "ip_iceriyor": 0,
+    "at_isareti": 0,
+    "tire_sayisi": 0,
+    "supheli_kelime": 0,
+    "alan_uzunluk": 20,
+    "alan_rakam": 0,
+    "alan_tire": 0,
+    "ucretsiz_host": 0,
+    "ucuz_uzanti": 1
+   },
+   "proba": 1.0,
+   "leaf": 6
+  },
+  {
+   "url": "http://sp30ct-kemur-biz-zorik-vonad.pages.dev/",
+   "features": {
+    "url_uzunluk": 46,
+    "nokta_sayisi": 2,
+    "https_var": 0,
+    "ip_iceriyor": 0,
+    "at_isareti": 0,
+    "tire_sayisi": 4,
+    "supheli_kelime": 0,
+    "alan_uzunluk": 38,
+    "alan_rakam": 2,
+    "alan_tire": 4,
+    "ucretsiz_host": 1,
+    "ucuz_uzanti": 0
+   },
+   "proba": 1.0,
+   "leaf": 20
+  },
+  {
+   "url": "https://j115f.vip/downappr/j115f.vipr/j115f.vip",
+   "features": {
+    "url_uzunluk": 47,
+    "nokta_sayisi": 3,
+    "https_var": 1,
+    "ip_iceriyor": 0,
+    "at_isareti": 0,
+    "tire_sayisi": 0,
+    "supheli_kelime": 0,
+    "alan_uzunluk": 9,
+    "alan_rakam": 3,
+    "alan_tire": 0,
+    "ucretsiz_host": 0,
+    "ucuz_uzanti": 1
+   },
+   "proba": 0.75,
+   "leaf": 9
+  },
+  {
+   "url": "http://fez-k1pa-uuoo5z-ruu6-fb3t9l.pages.dev/",
+   "features": {
+    "url_uzunluk": 45,
+    "nokta_sayisi": 2,
+    "https_var": 0,
+    "ip_iceriyor": 0,
+    "at_isareti": 0,
+    "tire_sayisi": 4,
+    "supheli_kelime": 0,
+    "alan_uzunluk": 37,
+    "alan_rakam": 5,
+    "alan_tire": 4,
+    "ucretsiz_host": 1,
+    "ucuz_uzanti": 0
+   },
+   "proba": 1.0,
+   "leaf": 20
+  },
+  {
+   "url": "https://newbreedlifearts.org//.well-known/acme-challenge/content/korea.html",
+   "features": {
+    "url_uzunluk": 75,
+    "nokta_sayisi": 3,
+    "https_var": 1,
+    "ip_iceriyor": 0,
+    "at_isareti": 0,
+    "tire_sayisi": 2,
+    "supheli_kelime": 0,
+    "alan_uzunluk": 20,
+    "alan_rakam": 0,
+    "alan_tire": 0,
+    "ucretsiz_host": 0,
+    "ucuz_uzanti": 0
+   },
+   "proba": 1.0,
+   "leaf": 11
+  },
+  {
+   "url": "https://da2433510-prog.github.io/amazon-clone/",
+   "features": {
+    "url_uzunluk": 46,
+    "nokta_sayisi": 2,
+    "https_var": 1,
+    "ip_iceriyor": 0,
+    "at_isareti": 0,
+    "tire_sayisi": 2,
+    "supheli_kelime": 0,
+    "alan_uzunluk": 24,
+    "alan_rakam": 7,
+    "alan_tire": 1,
+    "ucretsiz_host": 1,
+    "ucuz_uzanti": 0
+   },
+   "proba": 1.0,
+   "leaf": 20
+  },
+  {
+   "url": "https://kv-cont-blared.pages.dev/help/contact/317928204491396%25252cn/a%25252chttps%25253a/openphis/appeals/submit-appeal-form/returnappeals/appeals/submit-appeal-form/return/",
+   "features": {
+    "url_uzunluk": 175,
+    "nokta_sayisi": 2,
+    "https_var": 1,
+    "ip_iceriyor": 0,
+    "at_isareti": 0,
+    "tire_sayisi": 6,
+    "supheli_kelime": 0,
+    "alan_uzunluk": 24,
+    "alan_rakam": 0,
+    "alan_tire": 2,
+    "ucretsiz_host": 1,
+    "ucuz_uzanti": 0
+   },
+   "proba": 1.0,
+   "leaf": 20
+  },
+  {
+   "url": "https://bkstr39hjkl-ktpmqskr-1m9h5g-jks48c293.pages.dev/",
+   "features": {
+    "url_uzunluk": 56,
+    "nokta_sayisi": 2,
+    "https_var": 1,
+    "ip_iceriyor": 0,
+    "at_isareti": 0,
+    "tire_sayisi": 3,
+    "supheli_kelime": 0,
+    "alan_uzunluk": 47,
+    "alan_rakam": 10,
+    "alan_tire": 3,
+    "ucretsiz_host": 1,
+    "ucuz_uzanti": 0
+   },
+   "proba": 1.0,
+   "leaf": 20
+  },
+  {
+   "url": "https://www.r.oblox.com.et/games/2753915549/Blox-Fruits?privateServerLinkCode=61098338493615464279413217443780",
+   "features": {
+    "url_uzunluk": 110,
+    "nokta_sayisi": 4,
+    "https_var": 1,
+    "ip_iceriyor": 0,
+    "at_isareti": 0,
+    "tire_sayisi": 1,
+    "supheli_kelime": 0,
+    "alan_uzunluk": 18,
+    "alan_rakam": 0,
+    "alan_tire": 0,
+    "ucretsiz_host": 0,
+    "ucuz_uzanti": 0
+   },
+   "proba": 1.0,
+   "leaf": 11
+  },
+  {
+   "url": "https://doer-min.alwaysdata.net/",
+   "features": {
+    "url_uzunluk": 32,
+    "nokta_sayisi": 2,
+    "https_var": 1,
+    "ip_iceriyor": 0,
+    "at_isareti": 0,
+    "tire_sayisi": 1,
+    "supheli_kelime": 0,
+    "alan_uzunluk": 23,
+    "alan_rakam": 0,
+    "alan_tire": 1,
+    "ucretsiz_host": 0,
+    "ucuz_uzanti": 0
+   },
+   "proba": 0.833333,
+   "leaf": 15
+  },
+  {
+   "url": "https://m.xmas1225usa.com/",
+   "features": {
+    "url_uzunluk": 26,
+    "nokta_sayisi": 2,
+    "https_var": 1,
+    "ip_iceriyor": 0,
+    "at_isareti": 0,
+    "tire_sayisi": 0,
+    "supheli_kelime": 0,
+    "alan_uzunluk": 17,
+    "alan_rakam": 4,
+    "alan_tire": 0,
+    "ucretsiz_host": 0,
+    "ucuz_uzanti": 0
+   },
+   "proba": 0.106557,
+   "leaf": 5
+  },
+  {
+   "url": "https://customer-sp-hernandespule.pages.dev/help/contact/5304963336725962606%3A4700%3A310c%3A%3Aac42%3A2edf/appeals/appealsappeals/appeals/submit-appeal-form/return/",
+   "features": {
+    "url_uzunluk": 165,
+    "nokta_sayisi": 2,
+    "https_var": 1,
+    "ip_iceriyor": 0,
+    "at_isareti": 0,
+    "tire_sayisi": 4,
+    "supheli_kelime": 0,
+    "alan_uzunluk": 35,
+    "alan_rakam": 0,
+    "alan_tire": 2,
+    "ucretsiz_host": 1,
+    "ucuz_uzanti": 0
+   },
+   "proba": 1.0,
+   "leaf": 20
+  },
+  {
+   "url": "https://facebook-new-security.blogspot.com/",
+   "features": {
+    "url_uzunluk": 43,
+    "nokta_sayisi": 2,
+    "https_var": 1,
+    "ip_iceriyor": 0,
+    "at_isareti": 0,
+    "tire_sayisi": 2,
+    "supheli_kelime": 0,
+    "alan_uzunluk": 34,
+    "alan_rakam": 0,
+    "alan_tire": 2,
+    "ucretsiz_host": 1,
+    "ucuz_uzanti": 0
+   },
+   "proba": 1.0,
+   "leaf": 20
+  },
+  {
+   "url": "https://9s1q8g-qw888agreg-mbtz8x2p1m9-fsgc.pages.dev/send_appeal_request",
+   "features": {
+    "url_uzunluk": 72,
+    "nokta_sayisi": 2,
+    "https_var": 1,
+    "ip_iceriyor": 0,
+    "at_isareti": 0,
+    "tire_sayisi": 3,
+    "supheli_kelime": 0,
+    "alan_uzunluk": 44,
+    "alan_rakam": 10,
+    "alan_tire": 3,
+    "ucretsiz_host": 1,
+    "ucuz_uzanti": 0
+   },
+   "proba": 1.0,
+   "leaf": 20
+  },
+  {
+   "url": "https://ghfcy33lkwg-pzxqnplx-5t6s0g-ghf99w.pages.dev/",
+   "features": {
+    "url_uzunluk": 53,
+    "nokta_sayisi": 2,
+    "https_var": 1,
+    "ip_iceriyor": 0,
+    "at_isareti": 0,
+    "tire_sayisi": 3,
+    "supheli_kelime": 0,
+    "alan_uzunluk": 44,
+    "alan_rakam": 7,
+    "alan_tire": 3,
+    "ucretsiz_host": 1,
+    "ucuz_uzanti": 0
+   },
+   "proba": 1.0,
+   "leaf": 20
+  },
+  {
+   "url": "https://pmxb1-k2u-x1cw-83ofq-10-09-2026-aa.pages.dev/",
+   "features": {
+    "url_uzunluk": 53,
+    "nokta_sayisi": 2,
+    "https_var": 1,
+    "ip_iceriyor": 0,
+    "at_isareti": 0,
+    "tire_sayisi": 7,
+    "supheli_kelime": 0,
+    "alan_uzunluk": 44,
+    "alan_rakam": 13,
+    "alan_tire": 7,
+    "ucretsiz_host": 1,
+    "ucuz_uzanti": 0
+   },
+   "proba": 1.0,
+   "leaf": 20
+  },
+  {
+   "url": "https://drbill.cc/8zj6s1?k=f839ef0221ca07e1",
+   "features": {
+    "url_uzunluk": 43,
+    "nokta_sayisi": 1,
+    "https_var": 1,
+    "ip_iceriyor": 0,
+    "at_isareti": 0,
+    "tire_sayisi": 0,
+    "supheli_kelime": 0,
+    "alan_uzunluk": 9,
+    "alan_rakam": 0,
+    "alan_tire": 0,
+    "ucretsiz_host": 0,
+    "ucuz_uzanti": 0
+   },
+   "proba": 0.106557,
+   "leaf": 5
+  },
+  {
+   "url": "https://www.j115f.vip/downapp",
+   "features": {
+    "url_uzunluk": 29,
+    "nokta_sayisi": 2,
+    "https_var": 1,
+    "ip_iceriyor": 0,
+    "at_isareti": 0,
+    "tire_sayisi": 0,
+    "supheli_kelime": 0,
+    "alan_uzunluk": 13,
+    "alan_rakam": 3,
+    "alan_tire": 0,
+    "ucretsiz_host": 0,
+    "ucuz_uzanti": 1
+   },
+   "proba": 1.0,
+   "leaf": 6
+  },
+  {
+   "url": "https://www.r.oblox.com.et/games/17625359962/RIVALS?privateServerLinkCode=18112515021674554460871117066612",
+   "features": {
+    "url_uzunluk": 106,
+    "nokta_sayisi": 4,
+    "https_var": 1,
+    "ip_iceriyor": 0,
+    "at_isareti": 0,
+    "tire_sayisi": 0,
+    "supheli_kelime": 0,
+    "alan_uzunluk": 18,
+    "alan_rakam": 0,
+    "alan_tire": 0,
+    "ucretsiz_host": 0,
+    "ucuz_uzanti": 0
+   },
+   "proba": 1.0,
+   "leaf": 11
+  },
+  {
+   "url": "https://pbbn2etv.mwyry.com/",
+   "features": {
+    "url_uzunluk": 27,
+    "nokta_sayisi": 2,
+    "https_var": 1,
+    "ip_iceriyor": 0,
+    "at_isareti": 0,
+    "tire_sayisi": 0,
+    "supheli_kelime": 0,
+    "alan_uzunluk": 18,
+    "alan_rakam": 1,
+    "alan_tire": 0,
+    "ucretsiz_host": 0,
+    "ucuz_uzanti": 0
+   },
+   "proba": 0.106557,
+   "leaf": 5
+  },
+  {
+   "url": "http://sp1ct10-morviko-biz-kelzavo.pages.dev/",
+   "features": {
+    "url_uzunluk": 45,
+    "nokta_sayisi": 2,
+    "https_var": 0,
+    "ip_iceriyor": 0,
+    "at_isareti": 0,
+    "tire_sayisi": 3,
+    "supheli_kelime": 0,
+    "alan_uzunluk": 37,
+    "alan_rakam": 3,
+    "alan_tire": 3,
+    "ucretsiz_host": 1,
+    "ucuz_uzanti": 0
+   },
+   "proba": 1.0,
+   "leaf": 20
+  },
+  {
+   "url": "http://vnh5j.cqjyhz.com/",
+   "features": {
+    "url_uzunluk": 24,
+    "nokta_sayisi": 2,
+    "https_var": 0,
+    "ip_iceriyor": 0,
+    "at_isareti": 0,
+    "tire_sayisi": 0,
+    "supheli_kelime": 0,
+    "alan_uzunluk": 16,
+    "alan_rakam": 1,
+    "alan_tire": 0,
+    "ucretsiz_host": 0,
+    "ucuz_uzanti": 0
+   },
+   "proba": 1.0,
+   "leaf": 3
+  },
+  {
+   "url": "http://opdl.gdmaoka.com/",
+   "features": {
+    "url_uzunluk": 24,
+    "nokta_sayisi": 2,
+    "https_var": 0,
+    "ip_iceriyor": 0,
+    "at_isareti": 0,
+    "tire_sayisi": 0,
+    "supheli_kelime": 0,
+    "alan_uzunluk": 16,
+    "alan_rakam": 0,
+    "alan_tire": 0,
+    "ucretsiz_host": 0,
+    "ucuz_uzanti": 0
+   },
+   "proba": 1.0,
+   "leaf": 3
+  },
+  {
+   "url": "https://logowanieipko.michaelumzugsservice.com/",
+   "features": {
+    "url_uzunluk": 47,
+    "nokta_sayisi": 2,
+    "https_var": 1,
+    "ip_iceriyor": 0,
+    "at_isareti": 0,
+    "tire_sayisi": 0,
+    "supheli_kelime": 0,
+    "alan_uzunluk": 38,
+    "alan_rakam": 0,
+    "alan_tire": 0,
+    "ucretsiz_host": 0,
+    "ucuz_uzanti": 0
+   },
+   "proba": 1.0,
+   "leaf": 20
+  },
+  {
+   "url": "https://cancelar-compra-47750.yzz.me/",
+   "features": {
+    "url_uzunluk": 37,
+    "nokta_sayisi": 2,
+    "https_var": 1,
+    "ip_iceriyor": 0,
+    "at_isareti": 0,
+    "tire_sayisi": 2,
+    "supheli_kelime": 0,
+    "alan_uzunluk": 28,
+    "alan_rakam": 5,
+    "alan_tire": 2,
+    "ucretsiz_host": 0,
+    "ucuz_uzanti": 0
+   },
+   "proba": 0.833333,
+   "leaf": 15
+  },
+  {
+   "url": "https://www.instagram-real.blogspot.com/",
+   "features": {
+    "url_uzunluk": 40,
+    "nokta_sayisi": 3,
+    "https_var": 1,
+    "ip_iceriyor": 0,
+    "at_isareti": 0,
+    "tire_sayisi": 1,
+    "supheli_kelime": 0,
+    "alan_uzunluk": 31,
+    "alan_rakam": 0,
+    "alan_tire": 1,
+    "ucretsiz_host": 1,
+    "ucuz_uzanti": 0
+   },
+   "proba": 1.0,
+   "leaf": 20
+  },
+  {
+   "url": "https://customer-sp-hernandespule.pages.dev/help/contact/5304963336725962606%3A4700%3A310c%3A%3Aac42%3A2edf/appeals/submit-appeal-formappeals/submit-appeal-formappeals/submit-appeal-form/return/",
+   "features": {
+    "url_uzunluk": 194,
+    "nokta_sayisi": 2,
+    "https_var": 1,
+    "ip_iceriyor": 0,
+    "at_isareti": 0,
+    "tire_sayisi": 8,
+    "supheli_kelime": 0,
+    "alan_uzunluk": 35,
+    "alan_rakam": 0,
+    "alan_tire": 2,
+    "ucretsiz_host": 1,
+    "ucuz_uzanti": 0
+   },
+   "proba": 1.0,
+   "leaf": 20
+  },
+  {
+   "url": "https://www.roblox.com.et/users/7295399954/profile",
+   "features": {
+    "url_uzunluk": 50,
+    "nokta_sayisi": 3,
+    "https_var": 1,
+    "ip_iceriyor": 0,
+    "at_isareti": 0,
+    "tire_sayisi": 0,
+    "supheli_kelime": 0,
+    "alan_uzunluk": 17,
+    "alan_rakam": 0,
+    "alan_tire": 0,
+    "ucretsiz_host": 0,
+    "ucuz_uzanti": 0
+   },
+   "proba": 0.75,
+   "leaf": 9
+  },
+  {
+   "url": "https://www.facebook-links.blogspot.com/",
+   "features": {
+    "url_uzunluk": 40,
+    "nokta_sayisi": 3,
+    "https_var": 1,
+    "ip_iceriyor": 0,
+    "at_isareti": 0,
+    "tire_sayisi": 1,
+    "supheli_kelime": 0,
+    "alan_uzunluk": 31,
+    "alan_rakam": 0,
+    "alan_tire": 1,
+    "ucretsiz_host": 1,
+    "ucuz_uzanti": 0
+   },
+   "proba": 1.0,
+   "leaf": 20
+  },
+  {
+   "url": "http://sp30ct-vadun-biz-zarek-kemix.pages.dev/",
+   "features": {
+    "url_uzunluk": 46,
+    "nokta_sayisi": 2,
+    "https_var": 0,
+    "ip_iceriyor": 0,
+    "at_isareti": 0,
+    "tire_sayisi": 4,
+    "supheli_kelime": 0,
+    "alan_uzunluk": 38,
+    "alan_rakam": 2,
+    "alan_tire": 4,
+    "ucretsiz_host": 1,
+    "ucuz_uzanti": 0
+   },
+   "proba": 1.0,
+   "leaf": 20
+  },
+  {
+   "url": "https://www.huag.gdmaoka.com/",
+   "features": {
+    "url_uzunluk": 29,
+    "nokta_sayisi": 3,
+    "https_var": 1,
+    "ip_iceriyor": 0,
+    "at_isareti": 0,
+    "tire_sayisi": 0,
+    "supheli_kelime": 0,
+    "alan_uzunluk": 20,
+    "alan_rakam": 0,
+    "alan_tire": 0,
+    "ucretsiz_host": 0,
+    "ucuz_uzanti": 0
+   },
+   "proba": 0.106557,
+   "leaf": 5
+  },
+  {
+   "url": "http://feexx10.putunesimbah.de/",
+   "features": {
+    "url_uzunluk": 31,
+    "nokta_sayisi": 2,
+    "https_var": 0,
+    "ip_iceriyor": 0,
+    "at_isareti": 0,
+    "tire_sayisi": 0,
+    "supheli_kelime": 0,
+    "alan_uzunluk": 23,
+    "alan_rakam": 2,
+    "alan_tire": 0,
+    "ucretsiz_host": 0,
+    "ucuz_uzanti": 0
+   },
+   "proba": 0.833333,
+   "leaf": 15
+  },
+  {
+   "url": "https://c14dd-02r-gz9e-ocsuj-10-09-2026-aa.pages.dev/",
+   "features": {
+    "url_uzunluk": 53,
+    "nokta_sayisi": 2,
+    "https_var": 1,
+    "ip_iceriyor": 0,
+    "at_isareti": 0,
+    "tire_sayisi": 7,
+    "supheli_kelime": 0,
+    "alan_uzunluk": 44,
+    "alan_rakam": 13,
+    "alan_tire": 7,
+    "ucretsiz_host": 1,
+    "ucuz_uzanti": 0
+   },
+   "proba": 1.0,
+   "leaf": 20
+  },
+  {
+   "url": "https://pesgsa.zoyrd.com/",
+   "features": {
+    "url_uzunluk": 25,
+    "nokta_sayisi": 2,
+    "https_var": 1,
+    "ip_iceriyor": 0,
+    "at_isareti": 0,
+    "tire_sayisi": 0,
+    "supheli_kelime": 0,
+    "alan_uzunluk": 16,
+    "alan_rakam": 0,
+    "alan_tire": 0,
+    "ucretsiz_host": 0,
+    "ucuz_uzanti": 0
+   },
+   "proba": 0.106557,
+   "leaf": 5
+  },
+  {
+   "url": "https://testlanigs.blogspot.com/",
+   "features": {
+    "url_uzunluk": 32,
+    "nokta_sayisi": 2,
+    "https_var": 1,
+    "ip_iceriyor": 0,
+    "at_isareti": 0,
+    "tire_sayisi": 0,
+    "supheli_kelime": 0,
+    "alan_uzunluk": 23,
+    "alan_rakam": 0,
+    "alan_tire": 0,
+    "ucretsiz_host": 1,
+    "ucuz_uzanti": 0
+   },
+   "proba": 0.833333,
+   "leaf": 15
+  },
+  {
+   "url": "https://www.roblox.com.am/users/468863223464/profile",
+   "features": {
+    "url_uzunluk": 52,
+    "nokta_sayisi": 3,
+    "https_var": 1,
+    "ip_iceriyor": 0,
+    "at_isareti": 0,
+    "tire_sayisi": 0,
+    "supheli_kelime": 0,
+    "alan_uzunluk": 17,
+    "alan_rakam": 0,
+    "alan_tire": 0,
+    "ucretsiz_host": 0,
+    "ucuz_uzanti": 0
+   },
+   "proba": 0.75,
+   "leaf": 9
+  },
+  {
+   "url": "http://01g82-iwk-l01b-xnha9-29-09-2026-hh.pages.dev/",
+   "features": {
+    "url_uzunluk": 52,
+    "nokta_sayisi": 2,
+    "https_var": 0,
+    "ip_iceriyor": 0,
+    "at_isareti": 0,
+    "tire_sayisi": 7,
+    "supheli_kelime": 0,
+    "alan_uzunluk": 44,
+    "alan_rakam": 15,
+    "alan_tire": 7,
+    "ucretsiz_host": 1,
+    "ucuz_uzanti": 0
+   },
+   "proba": 1.0,
+   "leaf": 20
+  },
+  {
+   "url": "http://3f2nl-z45mhq-nh8vbo-hmwc5z.pages.dev/",
+   "features": {
+    "url_uzunluk": 44,
+    "nokta_sayisi": 2,
+    "https_var": 0,
+    "ip_iceriyor": 0,
+    "at_isareti": 0,
+    "tire_sayisi": 3,
+    "supheli_kelime": 0,
+    "alan_uzunluk": 36,
+    "alan_rakam": 6,
+    "alan_tire": 3,
+    "ucretsiz_host": 1,
+    "ucuz_uzanti": 0
+   },
+   "proba": 1.0,
+   "leaf": 20
+  },
+  {
+   "url": "https://t7oti-7c7-zu6j-58uec-11-09-2026-hh.pages.dev/",
+   "features": {
+    "url_uzunluk": 53,
+    "nokta_sayisi": 2,
+    "https_var": 1,
+    "ip_iceriyor": 0,
+    "at_isareti": 0,
+    "tire_sayisi": 7,
+    "supheli_kelime": 0,
+    "alan_uzunluk": 44,
+    "alan_rakam": 14,
+    "alan_tire": 7,
+    "ucretsiz_host": 1,
+    "ucuz_uzanti": 0
+   },
+   "proba": 1.0,
+   "leaf": 20
+  },
+  {
+   "url": "https://sup-robertgaulin359.pages.dev/help/contact/855642290610015appeals/submit-appeal-form/return/",
+   "features": {
+    "url_uzunluk": 100,
+    "nokta_sayisi": 2,
+    "https_var": 1,
+    "ip_iceriyor": 0,
+    "at_isareti": 0,
+    "tire_sayisi": 3,
+    "supheli_kelime": 0,
+    "alan_uzunluk": 29,
+    "alan_rakam": 3,
+    "alan_tire": 1,
+    "ucretsiz_host": 1,
+    "ucuz_uzanti": 0
+   },
+   "proba": 1.0,
+   "leaf": 20
+  },
+  {
+   "url": "https://www.opdl.gdmaoka.com/",
+   "features": {
+    "url_uzunluk": 29,
+    "nokta_sayisi": 3,
+    "https_var": 1,
+    "ip_iceriyor": 0,
+    "at_isareti": 0,
+    "tire_sayisi": 0,
+    "supheli_kelime": 0,
+    "alan_uzunluk": 20,
+    "alan_rakam": 0,
+    "alan_tire": 0,
+    "ucretsiz_host": 0,
+    "ucuz_uzanti": 0
+   },
+   "proba": 0.106557,
+   "leaf": 5
+  },
+  {
+   "url": "http://8u9m2c-qw444a-mbtz2p1m8k9-qwxknnnx.pages.dev/",
+   "features": {
+    "url_uzunluk": 52,
+    "nokta_sayisi": 2,
+    "https_var": 0,
+    "ip_iceriyor": 0,
+    "at_isareti": 0,
+    "tire_sayisi": 3,
+    "supheli_kelime": 0,
+    "alan_uzunluk": 44,
+    "alan_rakam": 10,
+    "alan_tire": 3,
+    "ucretsiz_host": 1,
+    "ucuz_uzanti": 0
+   },
+   "proba": 1.0,
+   "leaf": 20
+  },
+  {
+   "url": "http://zd551-mtt-ole2-ost3y-12-09-2026-hh.pages.dev/",
+   "features": {
+    "url_uzunluk": 52,
+    "nokta_sayisi": 2,
+    "https_var": 0,
+    "ip_iceriyor": 0,
+    "at_isareti": 0,
+    "tire_sayisi": 7,
+    "supheli_kelime": 0,
+    "alan_uzunluk": 44,
+    "alan_rakam": 13,
+    "alan_tire": 7,
+    "ucretsiz_host": 1,
+    "ucuz_uzanti": 0
+   },
+   "proba": 1.0,
+   "leaf": 20
+  },
+  {
+   "url": "https://9p1k8v-2v8m1a9-m8p9z1k2-qw33c44y.pages.dev/",
+   "features": {
+    "url_uzunluk": 51,
+    "nokta_sayisi": 2,
+    "https_var": 1,
+    "ip_iceriyor": 0,
+    "at_isareti": 0,
+    "tire_sayisi": 3,
+    "supheli_kelime": 0,
+    "alan_uzunluk": 42,
+    "alan_rakam": 15,
+    "alan_tire": 3,
+    "ucretsiz_host": 1,
+    "ucuz_uzanti": 0
+   },
+   "proba": 1.0,
+   "leaf": 20
+  },
+  {
+   "url": "https://dw3841.craftum.io/",
+   "features": {
+    "url_uzunluk": 26,
+    "nokta_sayisi": 2,
+    "https_var": 1,
+    "ip_iceriyor": 0,
+    "at_isareti": 0,
+    "tire_sayisi": 0,
+    "supheli_kelime": 0,
+    "alan_uzunluk": 17,
+    "alan_rakam": 4,
+    "alan_tire": 0,
+    "ucretsiz_host": 0,
+    "ucuz_uzanti": 0
+   },
+   "proba": 0.106557,
+   "leaf": 5
+  },
+  {
+   "url": "https://www.roblox.ly/communities/3453437602/condo-community",
+   "features": {
+    "url_uzunluk": 60,
+    "nokta_sayisi": 2,
+    "https_var": 1,
+    "ip_iceriyor": 0,
+    "at_isareti": 0,
+    "tire_sayisi": 1,
+    "supheli_kelime": 0,
+    "alan_uzunluk": 13,
+    "alan_rakam": 0,
+    "alan_tire": 0,
+    "ucretsiz_host": 0,
+    "ucuz_uzanti": 0
+   },
+   "proba": 0.3,
+   "leaf": 10
+  },
+  {
+   "url": "https://www.roblox.com.ml/games/920587237/Adopt-Me?privateServerLinkCode=831067423043272598088645479088",
+   "features": {
+    "url_uzunluk": 103,
+    "nokta_sayisi": 3,
+    "https_var": 1,
+    "ip_iceriyor": 0,
+    "at_isareti": 0,
+    "tire_sayisi": 1,
+    "supheli_kelime": 0,
+    "alan_uzunluk": 17,
+    "alan_rakam": 0,
+    "alan_tire": 0,
+    "ucretsiz_host": 0,
+    "ucuz_uzanti": 1
+   },
+   "proba": 1.0,
+   "leaf": 11
+  },
+  {
+   "url": "https://www.roblox.com.ss/users/8641054518/profile",
+   "features": {
+    "url_uzunluk": 50,
+    "nokta_sayisi": 3,
+    "https_var": 1,
+    "ip_iceriyor": 0,
+    "at_isareti": 0,
+    "tire_sayisi": 0,
+    "supheli_kelime": 0,
+    "alan_uzunluk": 17,
+    "alan_rakam": 0,
+    "alan_tire": 0,
+    "ucretsiz_host": 0,
+    "ucuz_uzanti": 0
+   },
+   "proba": 0.75,
+   "leaf": 9
+  },
+  {
+   "url": "https://sup-robertgaulin359.pages.dev/help/contact/704808966153640appeals/submit-appeal-form/appeals/submit-appeal-form/return/",
+   "features": {
+    "url_uzunluk": 127,
+    "nokta_sayisi": 2,
+    "https_var": 1,
+    "ip_iceriyor": 0,
+    "at_isareti": 0,
+    "tire_sayisi": 5,
+    "supheli_kelime": 0,
+    "alan_uzunluk": 29,
+    "alan_rakam": 3,
+    "alan_tire": 1,
+    "ucretsiz_host": 1,
+    "ucuz_uzanti": 0
+   },
+   "proba": 1.0,
+   "leaf": 20
+  },
+  {
+   "url": "https://sp30ct-kemix-biz-zadul-noval.pages.dev/",
+   "features": {
+    "url_uzunluk": 47,
+    "nokta_sayisi": 2,
+    "https_var": 1,
+    "ip_iceriyor": 0,
+    "at_isareti": 0,
+    "tire_sayisi": 4,
+    "supheli_kelime": 0,
+    "alan_uzunluk": 38,
+    "alan_rakam": 2,
+    "alan_tire": 4,
+    "ucretsiz_host": 1,
+    "ucuz_uzanti": 0
+   },
+   "proba": 1.0,
+   "leaf": 20
+  },
+  {
+   "url": "https://google.com@giris-yap.example/verify",
+   "features": {
+    "url_uzunluk": 43,
+    "nokta_sayisi": 2,
+    "https_var": 1,
+    "ip_iceriyor": 0,
+    "at_isareti": 1,
+    "tire_sayisi": 1,
+    "supheli_kelime": 1,
+    "alan_uzunluk": 28,
+    "alan_rakam": 0,
+    "alan_tire": 1,
+    "ucretsiz_host": 0,
+    "ucuz_uzanti": 0
+   },
+   "proba": 1.0,
+   "leaf": 20
+  },
+  {
+   "url": "http://user:pass@login-secure.example.xyz:8080/path",
+   "features": {
+    "url_uzunluk": 51,
+    "nokta_sayisi": 2,
+    "https_var": 0,
+    "ip_iceriyor": 0,
+    "at_isareti": 1,
+    "tire_sayisi": 1,
+    "supheli_kelime": 1,
+    "alan_uzunluk": 39,
+    "alan_rakam": 4,
+    "alan_tire": 1,
+    "ucretsiz_host": 0,
+    "ucuz_uzanti": 0
+   },
+   "proba": 1.0,
+   "leaf": 20
+  },
+  {
+   "url": "http://192.168.10.5/secure/account-update",
+   "features": {
+    "url_uzunluk": 41,
+    "nokta_sayisi": 3,
+    "https_var": 0,
+    "ip_iceriyor": 1,
+    "at_isareti": 0,
+    "tire_sayisi": 1,
+    "supheli_kelime": 1,
+    "alan_uzunluk": 12,
+    "alan_rakam": 9,
+    "alan_tire": 0,
+    "ucretsiz_host": 0,
+    "ucuz_uzanti": 0
+   },
+   "proba": 1.0,
+   "leaf": 3
+  },
+  {
+   "url": "https://xn--gogle-0nd.com/",
+   "features": {
+    "url_uzunluk": 26,
+    "nokta_sayisi": 1,
+    "https_var": 1,
+    "ip_iceriyor": 0,
+    "at_isareti": 0,
+    "tire_sayisi": 3,
+    "supheli_kelime": 0,
+    "alan_uzunluk": 17,
+    "alan_rakam": 1,
+    "alan_tire": 3,
+    "ucretsiz_host": 0,
+    "ucuz_uzanti": 0
+   },
+   "proba": 0.106557,
+   "leaf": 5
+  },
+  {
+   "url": "https://ŞİRKET.example/giriş",
+   "features": {
+    "url_uzunluk": 28,
+    "nokta_sayisi": 1,
+    "https_var": 1,
+    "ip_iceriyor": 0,
+    "at_isareti": 0,
+    "tire_sayisi": 0,
+    "supheli_kelime": 0,
+    "alan_uzunluk": 15,
+    "alan_rakam": 0,
+    "alan_tire": 0,
+    "ucretsiz_host": 0,
+    "ucuz_uzanti": 0
+   },
+   "proba": 0.106557,
+   "leaf": 5
+  },
+  {
+   "url": "https://docs.python.org/3/library/urllib.parse.html#module-urllib.parse",
+   "features": {
+    "url_uzunluk": 71,
+    "nokta_sayisi": 5,
+    "https_var": 1,
+    "ip_iceriyor": 0,
+    "at_isareti": 0,
+    "tire_sayisi": 1,
+    "supheli_kelime": 0,
+    "alan_uzunluk": 15,
+    "alan_rakam": 0,
+    "alan_tire": 0,
+    "ucretsiz_host": 0,
+    "ucuz_uzanti": 0
+   },
+   "proba": 0.3,
+   "leaf": 10
+  },
+  {
+   "url": "https://e-devlet-giris-dogrulama-merkezi.example/tr/index",
+   "features": {
+    "url_uzunluk": 57,
+    "nokta_sayisi": 1,
+    "https_var": 1,
+    "ip_iceriyor": 0,
+    "at_isareti": 0,
+    "tire_sayisi": 4,
+    "supheli_kelime": 0,
+    "alan_uzunluk": 40,
+    "alan_rakam": 0,
+    "alan_tire": 4,
+    "ucretsiz_host": 0,
+    "ucuz_uzanti": 0
+   },
+   "proba": 1.0,
+   "leaf": 20
+  },
+  {
+   "url": "https://web.dev/learn/",
+   "features": {
+    "url_uzunluk": 22,
+    "nokta_sayisi": 1,
+    "https_var": 1,
+    "ip_iceriyor": 0,
+    "at_isareti": 0,
+    "tire_sayisi": 0,
+    "supheli_kelime": 0,
+    "alan_uzunluk": 7,
+    "alan_rakam": 0,
+    "alan_tire": 0,
+    "ucretsiz_host": 0,
+    "ucuz_uzanti": 0
+   },
+   "proba": 0.106557,
+   "leaf": 5
+  },
+  {
+   "url": "https://karpathy.github.io/",
+   "features": {
+    "url_uzunluk": 27,
+    "nokta_sayisi": 2,
+    "https_var": 1,
+    "ip_iceriyor": 0,
+    "at_isareti": 0,
+    "tire_sayisi": 0,
+    "supheli_kelime": 0,
+    "alan_uzunluk": 18,
+    "alan_rakam": 0,
+    "alan_tire": 0,
+    "ucretsiz_host": 1,
+    "ucuz_uzanti": 0
+   },
+   "proba": 0.106557,
+   "leaf": 5
+  },
+  {
+   "url": "https://a.b.c.d.example.com/?q=1.2.3.4",
+   "features": {
+    "url_uzunluk": 38,
+    "nokta_sayisi": 8,
+    "https_var": 1,
+    "ip_iceriyor": 1,
+    "at_isareti": 0,
+    "tire_sayisi": 0,
+    "supheli_kelime": 0,
+    "alan_uzunluk": 19,
+    "alan_rakam": 0,
+    "alan_tire": 0,
+    "ucretsiz_host": 0,
+    "ucuz_uzanti": 0
+   },
+   "proba": 0.106557,
+   "leaf": 5
+  },
+  {
+   "url": "http://sub.domain.vip",
+   "features": {
+    "url_uzunluk": 21,
+    "nokta_sayisi": 2,
+    "https_var": 0,
+    "ip_iceriyor": 0,
+    "at_isareti": 0,
+    "tire_sayisi": 0,
+    "supheli_kelime": 0,
+    "alan_uzunluk": 14,
+    "alan_rakam": 0,
+    "alan_tire": 0,
+    "ucretsiz_host": 0,
+    "ucuz_uzanti": 1
+   },
+   "proba": 1.0,
+   "leaf": 3
+  },
+  {
+   "url": "https://ex.com?x=https://evil-login.top",
+   "features": {
+    "url_uzunluk": 39,
+    "nokta_sayisi": 2,
+    "https_var": 1,
+    "ip_iceriyor": 0,
+    "at_isareti": 0,
+    "tire_sayisi": 1,
+    "supheli_kelime": 1,
+    "alan_uzunluk": 6,
+    "alan_rakam": 0,
+    "alan_tire": 0,
+    "ucretsiz_host": 0,
+    "ucuz_uzanti": 0
+   },
+   "proba": 0.106557,
+   "leaf": 5
+  }
+ ],
+ "validation": [
+  {
+   "input": "123",
+   "url": null,
+   "error": "gecersiz"
+  },
+  {
+   "input": "merhaba",
+   "url": null,
+   "error": "gecersiz"
+  },
+  {
+   "input": "google.com",
+   "url": null,
+   "error": "sema_yok"
+  },
+  {
+   "input": "www.google.com",
+   "url": null,
+   "error": "sema_yok"
+  },
+  {
+   "input": "http://",
+   "url": null,
+   "error": "alan_adi_yok"
+  },
+  {
+   "input": "ftp://dosya.example/a",
+   "url": null,
+   "error": "sema_desteklenmiyor"
+  },
+  {
+   "input": "javascript:alert(1)",
+   "url": null,
+   "error": "gecersiz"
+  },
+  {
+   "input": "https://www.google com",
+   "url": null,
+   "error": "bosluk"
+  },
+  {
+   "input": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+   "url": null,
+   "error": "uzun"
+  },
+  {
+   "input": "HTTPS://WWW.GOOGLE.COM",
+   "url": "https://www.google.com",
+   "error": null
+  },
+  {
+   "input": "https://www.google.com",
+   "url": "https://www.google.com",
+   "error": null
+  },
+  {
+   "input": "  https://Example.COM/Yol  ",
+   "url": "https://example.com/Yol",
+   "error": null
+  },
+  {
+   "input": "",
+   "url": null,
+   "error": "bos"
+  },
+  {
+   "input": "https://localhost/",
+   "url": null,
+   "error": "alan_adi_yok"
+  },
+  {
+   "input": "https://.example.com",
+   "url": null,
+   "error": "alan_adi_yok"
+  },
+  {
+   "input": "HTTP://Ab-C.Example.Org:8080/X?Y=Z",
+   "url": "http://ab-c.example.org:8080/X?Y=Z",
+   "error": null
+  }
+ ]
+}
