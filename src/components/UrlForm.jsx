@@ -17,9 +17,10 @@ export default function UrlForm({ onAnalyze, error, onInputChange }) {
     onAnalyze(value)
   }
 
+  // Örnekler yalnızca denemek için: sonuç gösterilir ama geçmişe kaydedilmez
   const tryExample = (url) => {
     setValue(url)
-    onAnalyze(url)
+    onAnalyze(url, { example: true })
   }
 
   return (

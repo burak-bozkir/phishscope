@@ -17,8 +17,9 @@ export default function AnalizPage() {
   const { addResult } = useHistory()
   const [result, setResult] = useState(null)
   const [error, setError] = useState(null)
+  const [isExample, setIsExample] = useState(false)
 
-  const handleAnalyze = (input) => {
+  const handleAnalyze = (input, { example = false } = {}) => {
     const analysis = analyzeUrl(input)
     if (!analysis.ok) {
       setError(analysis.message)
@@ -26,7 +27,8 @@ export default function AnalizPage() {
     }
     setError(null)
     setResult(analysis)
-    addResult(analysis)
+    setIsExample(example)
+    if (!example) addResult(analysis)
   }
 
   return (
@@ -45,6 +47,7 @@ export default function AnalizPage() {
             <FindingsList findings={result.findings} url={result.maskedUrl} />
             <TreePath tree={result.tree} />
           </div>
+          {isExample && <p className="text-xs text-slate-400 md:col-span-2">Örnek analizler geçmişe kaydedilmez.</p>}
         </div>
       ) : (
         <div className="mt-6 grid gap-3 sm:grid-cols-3">
