@@ -121,7 +121,7 @@ def egit():
     print(f"Test doğruluğu: %{dogruluk * 100:.1f} (notebook'ta %90.2 idi)")
     if round(dogruluk * 100, 1) != 90.2:
         sys.exit("HATA: Doğruluk notebook ile aynı değil, model farklı eğitilmiş olabilir.")
-    return df, model, dogruluk
+    return df, model, dogruluk, set(X_test.index)
 
 
 def agaci_aktar(model, dogruluk):
@@ -176,13 +176,17 @@ GARIP_GIRDILER = [
 ]
 
 
-def uyum_dosyasi(df, model):
+def uyum_dosyasi(df, model, test_satirlari):
+    # split: modelin eğitimde görmediği satırlar "test", eğitimdekiler "egitim", ek URL'ler "ek".
+    # Doğrulama testi modelin gerçek başarısını yalnızca "test" satırlarında ölçer.
+    bolumler = ["test" if i in test_satirlari else "egitim" for i in df.index] + ["ek"] * len(EK_URLLER)
     satirlar = []
-    for url in list(df["url"]) + EK_URLLER:
+    for url, bolum in zip(list(df["url"]) + EK_URLLER, bolumler):
         oz = tum_ozellikler(url)
         X = pd.DataFrame([oz])[OZELLIKLER]
         satirlar.append({
             "url": url,
+            "split": bolum,
             "features": oz,
             "proba": round(float(model.predict_proba(X)[0, 1]), 6),
             "leaf": int(model.apply(X)[0]),
@@ -201,6 +205,6 @@ def yaz(yol, veri):
 
 
 if __name__ == "__main__":
-    df, model, dogruluk = egit()
+    df, model, dogruluk, test_satirlari = egit()
     yaz(KOK / "src" / "engine" / "model.json", agaci_aktar(model, dogruluk))
-    yaz(KOK / "tests" / "fixtures" / "parity.json", uyum_dosyasi(df, model))
+    yaz(KOK / "tests" / "fixtures" / "parity.json", uyum_dosyasi(df, model, test_satirlari))

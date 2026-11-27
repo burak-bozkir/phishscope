@@ -1,4 +1,4 @@
-import { WEIGHTS } from '../engine/analyze.js'
+import { SCORE_BASIS, THRESHOLDS, WEIGHTS } from '../engine/analyze.js'
 import { BLACKLIST_LABEL, formatNumber, VERDICT_META } from '../ui/labels.js'
 import { Badge, Card } from './ui.jsx'
 
@@ -22,6 +22,20 @@ function RiskGauge({ score, color }) {
       </text>
     </svg>
   )
+}
+
+// Skorun hangi yolla hesaplandığını tek cümleyle anlatır
+function basisText(result) {
+  switch (result.scoreBasis) {
+    case SCORE_BASIS.blacklist:
+      return 'Kara listedeki adresler doğrudan 100 alır'
+    case SCORE_BASIS.official:
+      return `${result.officialBrand} markasının resmi alan adı: yalnızca kural skoru kullanıldı`
+    case SCORE_BASIS.rules:
+      return `Bulgulardan biri nedeniyle skor kural skorunun ve ${THRESHOLDS.suspicious}'un altına inmez`
+    default:
+      return `Skor = kurallar × ${formatNumber(WEIGHTS.rules)} + model × ${formatNumber(WEIGHTS.model)}`
+  }
 }
 
 export default function ScoreCard({ result }) {
@@ -49,11 +63,7 @@ export default function ScoreCard({ result }) {
           <p className="text-lg font-semibold">{result.modelScore}</p>
         </div>
       </div>
-      <p className="mt-3 text-xs text-slate-400">
-        {result.blacklisted
-          ? 'Kara listedeki adresler doğrudan 100 alır'
-          : `Skor = kurallar × ${formatNumber(WEIGHTS.rules)} + model × ${formatNumber(WEIGHTS.model)}`}
-      </p>
+      <p className="mt-3 text-xs text-slate-400">{basisText(result)}</p>
     </Card>
   )
 }

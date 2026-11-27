@@ -48,7 +48,14 @@ export default function NasilCalisirPage() {
           <li>
             {THRESHOLDS.suspicious} altı güvenli, {THRESHOLDS.suspicious}–{THRESHOLDS.phishing - 1} arası şüpheli, {THRESHOLDS.phishing} ve üstü phishing
           </li>
-          <li>Yüksek önemli bir kural tetiklenirse sonuç en az şüpheli olur</li>
+          <li>
+            Yüksek önemli bir kural ya da kısaltılmış link varsa skor kural skorunun ve {THRESHOLDS.suspicious}'un altına inmez
+          </li>
+          <li>
+            Markanın kendi alan adında (accounts.google.com gibi) model hesaba katılmaz, yalnızca kural skoru kullanılır. Link
+            başka bir siteye yönlendiriyorsa ya da herkesin dosya yükleyebildiği bir adresse (docs.google.com, amazonaws.com) bu
+            uygulanmaz.
+          </li>
           <li>Kara listedeki adresler doğrudan 100 alır</li>
         </ul>
       </Card>
@@ -99,7 +106,9 @@ export default function NasilCalisirPage() {
           <h2 className="font-medium text-amber-900 dark:text-amber-200">Sınırlar</h2>
           <ul className="mt-2 list-disc space-y-1 pl-5 text-sm text-amber-800 dark:text-amber-300">
             <li>Kısa, tiresiz ve HTTPS kullanan phishing linkleri gözden kaçabilir.</li>
-            <li>Kısaltılmış linklerin (bit.ly) gerçek hedefi görülemez.</li>
+            <li>Kısaltılmış linklerin (bit.ly) gerçek hedefi görülemez, bu yüzden en az şüpheli sayılır.</li>
+            <li>Model uzun ve karmaşık adresleri phishing'e benzetebilir, bazı gerçek siteler şüpheli çıkabilir.</li>
+            <li>Google Docs gibi paylaşım servislerindeki phishing sayfaları adresten anlaşılamayabilir.</li>
             <li>Kara liste {formatDay(blacklistInfo.sourceDate)} tarihli, yeni phishing siteleri listede olmayabilir.</li>
             <li>Bu bir ön filtredir, tek başına güvenlik aracı değildir.</li>
           </ul>

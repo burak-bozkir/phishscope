@@ -64,7 +64,8 @@ export function toHistoryEntry(result) {
     modelScore: result.modelScore,
     verdict: result.verdict,
     blacklisted: result.blacklisted,
-    findingIds: result.findings.map((f) => f.id).filter((id) => id !== 'temiz'),
+    // Bilgi notları (temiz, resmi alan adı) risk bulgusu değildir, istatistiklere girmez
+    findingIds: result.findings.filter((f) => f.severity !== 'info').map((f) => f.id),
     analyzedAt: result.analyzedAt,
   }
 }

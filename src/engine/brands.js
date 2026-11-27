@@ -50,6 +50,12 @@ export const BRANDS = [
 ]
 
 // Kısaltma servisleri: gerçek hedef adres görünmez
+// Markaya ait olsa da herkesin dosya ya da sayfa yükleyebildiği adresler. Saldırganlar phishing
+// sayfalarını sık sık buralara koyar, bu yüzden "resmi alan adı" sayılmazlar.
+export const USER_CONTENT_HOSTS = ['googleusercontent.com', 'googleapis.com', 'sites.google.com',
+  'docs.google.com', 'drive.google.com', 'amazonaws.com', 'cloudfront.net', 'windows.net',
+  'sharepoint.com', 'dropbox.com', 'dropboxusercontent.com', 'onedrive.live.com', 'onedrive.com']
+
 export const SHORTENERS = ['bit.ly', 'bitly.com', 'tinyurl.com', 't.co', 'goo.gl', 'is.gd', 'v.gd', 'cutt.ly',
   's.id', 'rebrand.ly', 'ow.ly', 'buff.ly', 'shorturl.at', 'rb.gy', 't.ly', 'tiny.cc', 's4w.in', 'qrco.de', 'lnkd.in']
 

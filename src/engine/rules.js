@@ -1,5 +1,5 @@
 import { isBlacklistedHost } from './blacklist.js'
-import { PHISHING_WORDS, SHORTENERS } from './brands.js'
+import { BRANDS, PHISHING_WORDS, SHORTENERS, USER_CONTENT_HOSTS } from './brands.js'
 import { hostMatches, isIpAddress, parseHost, splitDomain } from './domain.js'
 import { CHEAP_TLDS, FREE_HOSTS } from './features.js'
 import { findBrandImpersonation } from './typosquat.js'
@@ -45,6 +45,22 @@ function safeDecode(text) {
   }
 }
 
+const isShortener = (hostname) => SHORTENERS.some((s) => hostMatches(hostname, s))
+
+// Adres bir markanın kendi alan adındaysa marka adını döndürür. Herkesin içerik yükleyebildiği
+// adresler (docs.google.com, amazonaws.com...) ve kısaltma servisleri (goo.gl) sayılmaz.
+export function officialBrandOf(hostname) {
+  if (USER_CONTENT_HOSTS.some((h) => hostMatches(hostname, h)) || isShortener(hostname)) return null
+  return BRANDS.find((b) => b.domains.some((d) => hostMatches(hostname, d)))?.name ?? null
+}
+
+// Yol ve parametrelerin içinde geçen başka URL'lerin alan adları ("?continue=https://mail.google.com")
+function redirectTargets(pathAndQuery) {
+  return [...safeDecode(pathAndQuery).matchAll(/https?:\/\/([^/?#&\s]+)/gi)].map((m) =>
+    m[1].split('@').at(-1).split(':')[0].toLowerCase(),
+  )
+}
+
 export function evaluateRules(url) {
   const { hostname, port, hasUserInfo, pathAndQuery } = parseHost(url)
   const domain = splitDomain(hostname)
@@ -71,7 +87,7 @@ export function evaluateRules(url) {
     findings.push(finding('punycode', `Tarayıcıdaki gerçek adı: ${hostname}`))
   }
 
-  if (SHORTENERS.some((s) => hostMatches(hostname, s))) findings.push(finding('kisaltilmis', `${hostname} bir kısaltma servisi`))
+  if (isShortener(hostname)) findings.push(finding('kisaltilmis', `${hostname} bir kısaltma servisi`))
   if (!isIp && CHEAP_TLDS.includes(domain.labels.at(-1))) findings.push(finding('ucuz_uzanti', `.${domain.labels.at(-1)} uzantısı`))
   if (!url.startsWith('https://')) findings.push(finding('https_yok', 'Bağlantı http:// ile başlıyor'))
 
@@ -88,7 +104,11 @@ export function evaluateRules(url) {
   const words = PHISHING_WORDS.filter((w) => searchable.includes(w))
   if (words.length) findings.push(finding('oltalama_kelimesi', [...new Set(words)].join(', ')))
 
-  if (/https?:\/\/|https?%3a%2f%2f/i.test(pathAndQuery)) findings.push(finding('yonlendirme', 'Yol veya parametrelerde başka bir URL geçiyor'))
+  const targets = redirectTargets(pathAndQuery)
+  const hasRedirect = /https?:\/\/|https?%3a%2f%2f/i.test(pathAndQuery)
+  if (hasRedirect) {
+    findings.push(finding('yonlendirme', targets.length ? `Linkin içindeki adres: ${[...new Set(targets)].join(', ')}` : 'Yol veya parametrelerde başka bir URL geçiyor'))
+  }
   if (port) findings.push(finding('standart_disi_port', `Port: ${port}`))
 
   const digits = (hostname.match(/\d/g) ?? []).length
@@ -104,5 +124,21 @@ export function evaluateRules(url) {
     findings.push({ id: 'temiz', title: 'Belirgin bir risk işareti yok', severity: SEVERITY.INFO, points: 0, detail: 'Hiçbir kural tetiklenmedi' })
   }
 
-  return { score, findings, hostname, registrable: domain.registrable }
+  // Markanın kendi alan adı mı? Link başka bir siteye yönlendiriyorsa (açık yönlendirme hilesi)
+  // ya da @ hilesi varsa, alan adı kara listedeyse bu indirim uygulanmaz.
+  const brand = officialBrandOf(hostname)
+  const redirectsElsewhere = hasRedirect && !(targets.length > 0 && targets.every((t) => officialBrandOf(t)))
+  const blacklistedHost = findings.some((f) => f.id === 'kara_liste_alan_adi')
+  const officialBrand = brand && !redirectsElsewhere && !hasUserInfo && !blacklistedHost ? brand : null
+  if (officialBrand) {
+    findings.push({
+      id: 'resmi_alan_adi',
+      title: 'Markanın resmi alan adı',
+      severity: SEVERITY.INFO,
+      points: 0,
+      detail: `${domain.registrable} ${officialBrand} markasına ait, model skoru hesaba katılmadı`,
+    })
+  }
+
+  return { score, findings, hostname, registrable: domain.registrable, officialBrand }
 }
