@@ -1,0 +1,11 @@
+# Netlify derleme ayarları
+# Güvenlik başlıkları public/_headers, sayfa yönlendirmesi public/_redirects dosyasındadır.
+
+[build]
+  # Testlerden biri bile başarısız olursa site yayınlanmaz
+  command = "npm test && npm run build"
+  publish = "dist"
+
+[build.environment]
+  # Yerelde kullanılan Node sürümüyle aynı
+  NODE_VERSION = "24"
