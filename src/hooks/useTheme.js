@@ -9,6 +9,12 @@ function initialTheme() {
   return window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light'
 }
 
+// React çizmeden önce main.jsx'te çağrılır. Böylece koyu tema kullananlar
+// sayfa açılırken bir anlığına açık temayı görmez.
+export function applyInitialTheme() {
+  document.documentElement.classList.toggle('dark', initialTheme() === 'dark')
+}
+
 export function useTheme() {
   const [theme, setTheme] = useState(initialTheme)
 

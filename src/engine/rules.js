@@ -52,7 +52,7 @@ export function evaluateRules(url) {
   const findings = []
 
   if (isBlacklistedHost(hostname)) {
-    findings.push(finding('kara_liste_alan_adi', `${hostname} OpenPhish listesinde başka bir adresle yer alıyor`))
+    findings.push(finding('kara_liste_alan_adi', `${hostname} alan adı OpenPhish listesinde yer alıyor`))
   }
 
   if (!isIp) {
@@ -60,7 +60,7 @@ export function evaluateRules(url) {
       findings.push(
         hit.kind === 'typo'
           ? finding('marka_taklidi', `"${hit.token}" → ${hit.brand} taklidi olabilir`)
-          : finding('marka_kotuye_kullanim', `"${hit.token}" geçiyor ama ${domain.registrable} ${hit.brand}'a ait değil`),
+          : finding('marka_kotuye_kullanim', `"${hit.token}" geçiyor ama ${domain.registrable} alan adı ${hit.brand} markasına ait değil`),
       )
     }
   }

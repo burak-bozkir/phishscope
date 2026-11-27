@@ -5,11 +5,17 @@ import '@fontsource-variable/inter'
 import '@fontsource-variable/jetbrains-mono'
 import './index.css'
 import App from './App.jsx'
+import { HistoryProvider } from './storage/HistoryContext.jsx'
+import { applyInitialTheme } from './hooks/useTheme.js'
+
+applyInitialTheme()
 
 createRoot(document.getElementById('root')).render(
   <StrictMode>
     <BrowserRouter>
-      <App />
+      <HistoryProvider>
+        <App />
+      </HistoryProvider>
     </BrowserRouter>
   </StrictMode>,
 )
