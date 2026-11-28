@@ -26,6 +26,13 @@ export const VERDICT_META = {
 
 export const BLACKLIST_LABEL = 'Bilinen phishing'
 
+// Analiz katmanları. Analiz sayfası kısa özeti, "Nasıl çalışır" sayfası ayrıntılı açıklamayı gösterir.
+export const LAYERS = [
+  { id: 'blacklist', title: 'Kara liste', summary: 'OpenPhish listesindeki bilinen phishing adresleri' },
+  { id: 'rules', title: 'Kurallar', summary: 'IP adresi, marka taklidi, şüpheli uzantı gibi işaretler' },
+  { id: 'model', title: 'Makine öğrenmesi', summary: 'Gerçek phishing ve güvenli linklerle eğitilmiş karar ağacı' },
+]
+
 export const SEVERITY_META = {
   high: { label: 'Yüksek', badge: 'bg-red-100 text-red-700 dark:bg-red-950 dark:text-red-300' },
   medium: { label: 'Orta', badge: 'bg-amber-100 text-amber-700 dark:bg-amber-950 dark:text-amber-300' },

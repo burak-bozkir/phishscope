@@ -6,12 +6,7 @@ import TreePath from '../components/TreePath.jsx'
 import UrlForm from '../components/UrlForm.jsx'
 import { analyzeUrl } from '../engine/analyze.js'
 import { useHistory } from '../storage/HistoryContext.jsx'
-
-const LAYERS = [
-  { title: 'Kara liste', text: 'OpenPhish listesindeki bilinen phishing adresleri' },
-  { title: 'Kurallar', text: 'IP adresi, marka taklidi, şüpheli uzantı gibi işaretler' },
-  { title: 'Makine öğrenmesi', text: 'Gerçek phishing ve güvenli linklerle eğitilmiş karar ağacı' },
-]
+import { LAYERS } from '../ui/labels.js'
 
 export default function AnalizPage() {
   const { addResult } = useHistory()
@@ -52,10 +47,10 @@ export default function AnalizPage() {
       ) : (
         <div className="mt-6 grid gap-3 sm:grid-cols-3">
           {LAYERS.map((layer, i) => (
-            <div key={layer.title} className="rounded-xl border border-slate-200 p-4 dark:border-slate-800">
+            <div key={layer.id} className="rounded-xl border border-slate-200 p-4 dark:border-slate-800">
               <p className="text-xs font-medium text-indigo-600 dark:text-indigo-400">{i + 1}. katman</p>
               <p className="mt-1 font-medium">{layer.title}</p>
-              <p className="mt-1 text-sm text-slate-500 dark:text-slate-400">{layer.text}</p>
+              <p className="mt-1 text-sm text-slate-500 dark:text-slate-400">{layer.summary}</p>
             </div>
           ))}
         </div>

@@ -4,6 +4,8 @@
 // Phishing linkleri saldırgan kontrolünde olduğu için bu karakterlerle başlayan hücrelerin
 // başına ' eklenir, böylece Excel onları düz metin olarak gösterir.
 
+import { VERDICT_META } from '../ui/labels.js'
+
 const FORMULA_START = /^[=+\-@\t\r]/
 
 export function csvCell(value) {
@@ -11,8 +13,6 @@ export function csvCell(value) {
   if (FORMULA_START.test(text)) text = "'" + text
   return /[",\r\n;]/.test(text) ? `"${text.replace(/"/g, '""')}"` : text
 }
-
-const VERDICT_LABELS = { safe: 'Güvenli', suspicious: 'Şüpheli', phishing: 'Phishing' }
 
 export function historyToCsv(entries) {
   const header = ['Tarih', 'URL (maskelenmiş)', 'Alan adı', 'Skor', 'Kural skoru', 'Model skoru', 'Sonuç', 'Kara liste', 'Tetiklenen kurallar']
@@ -23,7 +23,7 @@ export function historyToCsv(entries) {
     e.finalScore,
     e.ruleScore,
     e.modelScore,
-    VERDICT_LABELS[e.verdict],
+    VERDICT_META[e.verdict].label,
     e.blacklisted ? 'Evet' : 'Hayır',
     e.findingIds.join(' '),
   ])

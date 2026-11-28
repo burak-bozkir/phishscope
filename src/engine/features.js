@@ -4,7 +4,7 @@ import { charLength, countChar, splitUrl } from './urlParts.js'
 // Bu dosyada yapılan her değişiklik modelin sonucunu değiştirir.
 // tests/parity.test.js, buradaki sonuçların Python ile birebir aynı olduğunu kontrol eder.
 
-export const SUSPICIOUS_WORDS = ['login', 'verify', 'secure', 'account', 'update']
+const SUSPICIOUS_WORDS =['login', 'verify', 'secure', 'account', 'update']
 
 export const FREE_HOSTS = ['pages.dev', 'vercel.app', 'netlify.app', 'web.app', 'firebaseapp.com',
   'github.io', 'weebly.com', 'wixsite.com', 'blogspot.com', 'glitch.me',

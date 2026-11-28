@@ -1,7 +1,7 @@
 import { isBlacklistedUrl } from './blacklist.js'
 import { extractFeatures } from './features.js'
 import { maskUrl } from './mask.js'
-import { evaluateRules } from './rules.js'
+import { evaluateRules, SEVERITY } from './rules.js'
 import { predictTree } from './tree.js'
 import { validateUrl } from './validate.js'
 
@@ -15,7 +15,7 @@ export const THRESHOLDS = { suspicious: 30, phishing: 60 }
 
 // Bu bulgulardan biri varsa sonuç kural skorunun altına ve "şüpheli"nin altına inmez.
 // Kısaltılmış linkte gerçek hedef görülemediği için "güvenli" demek yanıltıcı olur.
-const escalates = (f) => f.severity === 'high' || f.id === 'kisaltilmis'
+const escalates = (f) => f.severity === SEVERITY.HIGH || f.id === 'kisaltilmis'
 
 // Skorun nasıl hesaplandığı. Arayüz bunu kullanıcıya açıklar.
 export const SCORE_BASIS = {

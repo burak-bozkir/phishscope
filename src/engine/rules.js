@@ -49,7 +49,7 @@ const isShortener = (hostname) => SHORTENERS.some((s) => hostMatches(hostname, s
 
 // Adres bir markanın kendi alan adındaysa marka adını döndürür. Herkesin içerik yükleyebildiği
 // adresler (docs.google.com, amazonaws.com...) ve kısaltma servisleri (goo.gl) sayılmaz.
-export function officialBrandOf(hostname) {
+function officialBrandOf(hostname) {
   if (USER_CONTENT_HOSTS.some((h) => hostMatches(hostname, h)) || isShortener(hostname)) return null
   return BRANDS.find((b) => b.domains.some((d) => hostMatches(hostname, d)))?.name ?? null
 }

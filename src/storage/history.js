@@ -5,6 +5,8 @@
 // - LocalStorage'daki veri kullanıcı veya bir eklenti tarafından değiştirilebilir. Bu yüzden
 //   okunan her kayıt doğrulanır, bozuk kayıtlar sessizce atlanır.
 
+import { SEVERITY } from '../engine/rules.js'
+
 const STORAGE_KEY = 'phishscope-gecmis'
 const VERSION = 1
 export const MAX_ENTRIES = 500
@@ -65,7 +67,7 @@ export function toHistoryEntry(result) {
     verdict: result.verdict,
     blacklisted: result.blacklisted,
     // Bilgi notları (temiz, resmi alan adı) risk bulgusu değildir, istatistiklere girmez
-    findingIds: result.findings.filter((f) => f.severity !== 'info').map((f) => f.id),
+    findingIds: result.findings.filter((f) => f.severity !== SEVERITY.INFO).map((f) => f.id),
     analyzedAt: result.analyzedAt,
   }
 }

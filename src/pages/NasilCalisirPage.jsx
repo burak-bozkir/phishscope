@@ -4,23 +4,16 @@ import { THRESHOLDS, WEIGHTS } from '../engine/analyze.js'
 import { blacklistInfo } from '../engine/blacklist.js'
 import { RULES } from '../engine/rules.js'
 import { modelInfo } from '../engine/tree.js'
-import { FEATURE_META, formatDay, formatNumber, SEVERITY_META } from '../ui/labels.js'
+import { FEATURE_META, formatDay, formatNumber, LAYERS, SEVERITY_META } from '../ui/labels.js'
+
+// Katman adları ui/labels.js'te, burada yalnızca ayrıntılı açıklamalar var
+const LAYER_DETAILS = {
+  blacklist: `Link, siteye gömülü OpenPhish listesindeki ${blacklistInfo.urlCount} adresle karşılaştırılır. Eşleşme varsa skor doğrudan 100 olur.`,
+  rules: `${RULES.length} kural IP adresi, punycode, marka taklidi gibi bilinen oltalama işaretlerini tek tek kontrol eder.`,
+  model: `Derinliği ${modelInfo.maxDepth} olan karar ağacı ${modelInfo.features.length} özelliğe bakar. 328 URL'lik veri setinin ${modelInfo.trainingRows} URL'si ile eğitildi, kalan URL'lerdeki doğruluğu %${formatNumber(modelInfo.testAccuracy * 100)}.`,
+}
 
 export default function NasilCalisirPage() {
-  const layers = [
-    {
-      title: 'Kara liste',
-      text: `Link, siteye gömülü OpenPhish listesindeki ${blacklistInfo.urlCount} adresle karşılaştırılır. Eşleşme varsa skor doğrudan 100 olur.`,
-    },
-    {
-      title: 'Kurallar',
-      text: `${RULES.length} kural IP adresi, punycode, marka taklidi gibi bilinen oltalama işaretlerini tek tek kontrol eder.`,
-    },
-    {
-      title: 'Makine öğrenmesi',
-      text: `Derinliği ${modelInfo.maxDepth} olan karar ağacı ${modelInfo.features.length} özelliğe bakar. 328 URL'lik veri setinin ${modelInfo.trainingRows} URL'si ile eğitildi, kalan URL'lerdeki doğruluğu %${formatNumber(modelInfo.testAccuracy * 100)}.`,
-    },
-  ]
 
   return (
     <>
@@ -30,11 +23,11 @@ export default function NasilCalisirPage() {
       />
 
       <div className="grid gap-4 md:grid-cols-3">
-        {layers.map((layer, i) => (
-          <Card key={layer.title}>
+        {LAYERS.map((layer, i) => (
+          <Card key={layer.id}>
             <span className="text-xs font-medium text-indigo-600 dark:text-indigo-400">{i + 1}. katman</span>
             <h2 className="mt-1 font-medium">{layer.title}</h2>
-            <p className="mt-2 text-sm text-slate-500 dark:text-slate-400">{layer.text}</p>
+            <p className="mt-2 text-sm text-slate-500 dark:text-slate-400">{LAYER_DETAILS[layer.id]}</p>
           </Card>
         ))}
       </div>
