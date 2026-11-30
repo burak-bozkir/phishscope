@@ -6,6 +6,9 @@ import { useHistory } from '../storage/HistoryContext.jsx'
 import { downloadCsv } from '../storage/csv.js'
 import { BLACKLIST_LABEL, formatDate, VERDICT_META } from '../ui/labels.js'
 
+// Telefonda hücre boşlukları daralır ki URL sütununa yer kalsın
+const CELL = 'px-2 py-3 sm:px-4'
+
 const FILTERS = [
   { id: 'all', label: 'Tümü' },
   { id: 'phishing', label: 'Phishing' },
@@ -70,16 +73,16 @@ export default function GecmisPage() {
               onChange={(e) => setQuery(e.target.value)}
               placeholder="Adreste ara"
               aria-label="Adreste ara"
-              className="w-64 rounded-lg border border-slate-300 bg-white px-3 py-2 text-sm dark:border-slate-700 dark:bg-slate-900"
+              className="w-full rounded-lg border border-slate-300 bg-white px-3 py-2 text-sm sm:w-64 dark:border-slate-700 dark:bg-slate-900"
             />
-            <div className="flex rounded-lg border border-slate-300 p-0.5 text-sm dark:border-slate-700" role="group" aria-label="Sonuca göre filtrele">
+            <div className="flex w-full rounded-lg border border-slate-300 p-0.5 text-sm sm:w-auto dark:border-slate-700" role="group" aria-label="Sonuca göre filtrele">
               {FILTERS.map((f) => (
                 <button
                   key={f.id}
                   type="button"
                   onClick={() => setFilter(f.id)}
                   aria-pressed={filter === f.id}
-                  className={`rounded-md px-3 py-1.5 ${
+                  className={`flex-1 rounded-md px-3 py-1.5 sm:flex-none ${
                     filter === f.id
                       ? 'bg-slate-900 text-white dark:bg-slate-100 dark:text-slate-900'
                       : 'text-slate-600 hover:bg-slate-100 dark:text-slate-400 dark:hover:bg-slate-800'
@@ -95,11 +98,11 @@ export default function GecmisPage() {
             <table className="w-full table-fixed text-sm">
               <thead className="bg-slate-50 text-left text-xs uppercase tracking-wide text-slate-500 dark:bg-slate-800/50 dark:text-slate-400">
                 <tr>
-                  <th className="px-4 py-3 font-medium">URL</th>
-                  <th className="w-16 px-4 py-3 font-medium">Skor</th>
-                  <th className="w-36 px-4 py-3 font-medium">Sonuç</th>
-                  <th className="w-36 px-4 py-3 font-medium">Tarih</th>
-                  <th className="w-14 px-4 py-3">
+                  <th className={`${CELL} font-medium`}>URL</th>
+                  <th className={`hidden w-16 ${CELL} font-medium sm:table-cell`}>Skor</th>
+                  <th className={`w-36 ${CELL} font-medium`}>Sonuç</th>
+                  <th className={`hidden w-36 ${CELL} font-medium sm:table-cell`}>Tarih</th>
+                  <th className={`w-12 ${CELL} sm:w-14`}>
                     <span className="sr-only">İşlem</span>
                   </th>
                 </tr>
@@ -108,17 +111,22 @@ export default function GecmisPage() {
                 {visible.map((e) => (
                   <tr key={e.id} className="hover:bg-slate-50 dark:hover:bg-slate-800/40">
                     {/* Geçmişteki adresler bilerek tıklanamaz: phishing sitesine yanlışlıkla gidilmesin */}
-                    <td className="truncate px-4 py-3 font-mono text-xs" title={e.maskedUrl}>
-                      {e.maskedUrl}
+                    <td className={CELL}>
+                      <div className="truncate font-mono text-xs" title={e.maskedUrl}>
+                        {e.maskedUrl}
+                      </div>
+                      {/* Telefonda tarih ve skor sütunları gizli: tarih adresin, skor sonucun altında gösterilir */}
+                      <div className="mt-0.5 text-xs text-slate-500 sm:hidden">{formatDate(e.analyzedAt)}</div>
                     </td>
-                    <td className="px-4 py-3 font-medium">{e.finalScore}</td>
-                    <td className="px-4 py-3">
+                    <td className={`hidden ${CELL} font-medium sm:table-cell`}>{e.finalScore}</td>
+                    <td className={CELL}>
                       <Badge className={VERDICT_META[e.verdict].badge}>
                         {e.blacklisted ? BLACKLIST_LABEL : VERDICT_META[e.verdict].label}
                       </Badge>
+                      <div className="mt-1 text-xs text-slate-500 sm:hidden">Skor {e.finalScore}</div>
                     </td>
-                    <td className="px-4 py-3 text-slate-500">{formatDate(e.analyzedAt)}</td>
-                    <td className="px-4 py-3 text-right">
+                    <td className={`hidden ${CELL} text-slate-500 sm:table-cell`}>{formatDate(e.analyzedAt)}</td>
+                    <td className={`${CELL} text-right`}>
                       <button
                         type="button"
                         onClick={() => removeEntry(e.id)}

@@ -59,8 +59,8 @@ export default function NasilCalisirPage() {
           {RULES.map((rule) => (
             <div key={rule.id} className="flex items-center justify-between gap-4 py-2.5">
               <div className="min-w-0">
-                <span className="font-medium">{rule.title}</span>
-                <span className="ml-2 text-slate-500 dark:text-slate-400">{rule.description}</span>
+                <span className="block font-medium sm:inline">{rule.title}</span>
+                <span className="block text-slate-500 sm:ml-2 sm:inline dark:text-slate-400">{rule.description}</span>
               </div>
               <div className="flex shrink-0 items-center gap-2">
                 <span className="text-xs text-slate-400">+{rule.points}</span>

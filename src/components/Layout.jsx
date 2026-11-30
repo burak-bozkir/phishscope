@@ -9,8 +9,9 @@ const NAV_ITEMS = [
 ]
 
 // NavLink aktif sayfadaysa isActive=true verir, menüde vurgulamak için kullanıyoruz.
+// Telefonda bağlantılar satırı eşit paylaşır, geniş ekranda yalnızca yazı kadar yer kaplar.
 function navClass({ isActive }) {
-  const base = 'rounded-md px-3 py-1.5 transition-colors'
+  const base = 'flex-1 whitespace-nowrap rounded-md px-1 py-1.5 text-center transition-colors sm:flex-none sm:px-3'
   return isActive
     ? `${base} bg-slate-100 text-slate-900 dark:bg-slate-800 dark:text-white`
     : `${base} text-slate-600 hover:bg-slate-100 dark:text-slate-400 dark:hover:bg-slate-800`
@@ -22,26 +23,27 @@ export default function Layout() {
   return (
     <div className="flex min-h-screen flex-col">
       <header className="sticky top-0 z-10 border-b border-slate-200 bg-white/80 backdrop-blur dark:border-slate-800 dark:bg-slate-900/80">
-        <div className="mx-auto flex max-w-5xl items-center justify-between px-4 py-3">
+        {/* Telefonda: üst satırda logo ve tema düğmesi, menü alt satırda. sm ve üstünde tek satır. */}
+        <div className="mx-auto flex max-w-5xl flex-wrap items-center justify-between gap-y-2 px-4 py-3">
           <Link to="/" className="flex items-center gap-2 font-semibold">
             <ShieldIcon />
             PhishScope
           </Link>
-          <nav className="flex items-center gap-1 text-sm">
+          <nav className="order-last flex w-full items-center gap-1 text-sm sm:order-none sm:ml-auto sm:w-auto">
             {NAV_ITEMS.map((item) => (
               <NavLink key={item.to} to={item.to} end={item.end} className={navClass}>
                 {item.label}
               </NavLink>
             ))}
-            <button
-              type="button"
-              onClick={toggleTheme}
-              className="ml-2 rounded-md border border-slate-200 px-2.5 py-1.5 text-slate-600 hover:bg-slate-100 dark:border-slate-700 dark:text-slate-300 dark:hover:bg-slate-800"
-              aria-label={theme === 'dark' ? 'Açık temaya geç' : 'Koyu temaya geç'}
-            >
-              {theme === 'dark' ? <SunIcon /> : <MoonIcon />}
-            </button>
           </nav>
+          <button
+            type="button"
+            onClick={toggleTheme}
+            className="rounded-md border border-slate-200 px-2.5 py-1.5 text-slate-600 hover:bg-slate-100 sm:ml-3 dark:border-slate-700 dark:text-slate-300 dark:hover:bg-slate-800"
+            aria-label={theme === 'dark' ? 'Açık temaya geç' : 'Koyu temaya geç'}
+          >
+            {theme === 'dark' ? <SunIcon /> : <MoonIcon />}
+          </button>
         </div>
       </header>
 
