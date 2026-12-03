@@ -1,31 +1,25 @@
 import { Fragment } from 'react'
 import { describeStep, formatNumber } from '../ui/labels.js'
-import { Card } from './ui.jsx'
 
 export default function TreePath({ tree }) {
   const percent = Math.round(tree.proba * 100)
-  const leafClass =
-    percent >= 50
-      ? 'bg-red-100 text-red-700 dark:bg-red-950 dark:text-red-300'
-      : 'bg-emerald-100 text-emerald-700 dark:bg-emerald-950 dark:text-emerald-300'
+  const leafClass = percent >= 50 ? 'border-danger text-danger' : 'border-ok text-ok'
 
   return (
-    <Card>
-      <h2 className="mb-1 font-medium">Modelin karar yolu</h2>
-      <p className="mb-4 text-sm text-slate-500 dark:text-slate-400">
-        Karar ağacının bu URL için izlediği adımlar. Eğitimde aynı yaprağa {formatNumber(tree.samples)} URL düştü.
-      </p>
-      <ol className="flex flex-wrap items-center gap-2 text-sm">
+    <section>
+      <h2 className="font-semibold">Modelin karar yolu</h2>
+      <ol className="mt-3 flex flex-wrap items-center gap-2.5 text-sm">
         {tree.path.map((step, i) => (
           <Fragment key={i}>
-            <li className="rounded-lg bg-slate-100 px-3 py-1.5 font-mono text-xs dark:bg-slate-800">{describeStep(step)}</li>
-            <li aria-hidden="true" className="text-slate-400">
+            <li className="rounded-md bg-soft px-2.5 py-1.5 font-mono text-xs">{describeStep(step)}</li>
+            <li aria-hidden="true" className="text-mute">
               →
             </li>
           </Fragment>
         ))}
-        <li className={`rounded-lg px-3 py-1.5 text-xs font-medium ${leafClass}`}>Phishing olasılığı %{percent}</li>
+        <li className={`rounded-md border px-2.5 py-1.5 text-xs font-semibold ${leafClass}`}>Phishing olasılığı %{percent}</li>
       </ol>
-    </Card>
+      <p className="mt-2.5 text-sm text-mute">Eğitimde aynı yaprağa {formatNumber(tree.samples)} URL düştü.</p>
+    </section>
   )
 }

@@ -1,27 +1,10 @@
 // Arayüzde kullanılan etiketler, renkler ve biçimlendirme yardımcıları
 
+// Renkler index.css'teki değişkenlerden gelir (danger, warn, ok), koyu temada kendiliğinden değişir
 export const VERDICT_META = {
-  phishing: {
-    label: 'Phishing',
-    badge: 'bg-red-100 text-red-700 dark:bg-red-950 dark:text-red-300',
-    text: 'text-red-600 dark:text-red-400',
-    bar: 'bg-red-500',
-    stroke: '#dc2626',
-  },
-  suspicious: {
-    label: 'Şüpheli',
-    badge: 'bg-amber-100 text-amber-700 dark:bg-amber-950 dark:text-amber-300',
-    text: 'text-amber-600 dark:text-amber-400',
-    bar: 'bg-amber-400',
-    stroke: '#d97706',
-  },
-  safe: {
-    label: 'Güvenli',
-    badge: 'bg-emerald-100 text-emerald-700 dark:bg-emerald-950 dark:text-emerald-300',
-    text: 'text-emerald-600 dark:text-emerald-400',
-    bar: 'bg-emerald-500',
-    stroke: '#059669',
-  },
+  phishing: { label: 'Phishing', text: 'text-danger', bar: 'bg-danger' },
+  suspicious: { label: 'Şüpheli', text: 'text-warn', bar: 'bg-warn' },
+  safe: { label: 'Güvenli', text: 'text-ok', bar: 'bg-ok' },
 }
 
 export const BLACKLIST_LABEL = 'Bilinen phishing'
@@ -34,10 +17,10 @@ export const LAYERS = [
 ]
 
 export const SEVERITY_META = {
-  high: { label: 'Yüksek', badge: 'bg-red-100 text-red-700 dark:bg-red-950 dark:text-red-300' },
-  medium: { label: 'Orta', badge: 'bg-amber-100 text-amber-700 dark:bg-amber-950 dark:text-amber-300' },
-  low: { label: 'Düşük', badge: 'bg-slate-100 text-slate-600 dark:bg-slate-800 dark:text-slate-300' },
-  info: { label: 'Bilgi', badge: 'bg-emerald-100 text-emerald-700 dark:bg-emerald-950 dark:text-emerald-300' },
+  high: { label: 'Yüksek', text: 'text-danger' },
+  medium: { label: 'Orta', text: 'text-warn' },
+  low: { label: 'Düşük', text: 'text-mute' },
+  info: { label: 'Bilgi', text: 'text-ok' },
 }
 
 // Model özelliklerinin okunur adları. binary: değeri 0/1 olan özellikler

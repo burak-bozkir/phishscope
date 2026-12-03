@@ -1,27 +1,25 @@
+import { SEVERITY } from '../engine/rules.js'
 import { SEVERITY_META } from '../ui/labels.js'
-import { Badge, Card } from './ui.jsx'
+import { Badge } from './ui.jsx'
 
-export default function FindingsList({ findings, url }) {
+export default function FindingsList({ findings }) {
+  const riskCount = findings.filter((f) => f.severity !== SEVERITY.INFO).length
+
   return (
-    <Card>
-      <div className="mb-3 flex items-center justify-between gap-4">
-        <h2 className="font-medium">Bulgular</h2>
-        {/* URL bilerek düz metin olarak gösteriliyor, tıklanabilir link YAPILMAMALI */}
-        <span className="min-w-0 truncate font-mono text-xs text-slate-500" title={url}>
-          {url}
-        </span>
-      </div>
-      <ul className="divide-y divide-slate-100 dark:divide-slate-800">
+    <section>
+      <h2 className="mb-3 font-semibold">{riskCount ? `${riskCount} bulgu` : 'Bulgular'}</h2>
+      <ul className="border-t border-ink">
         {findings.map((f) => (
-          <li key={f.id + f.detail} className="flex items-start justify-between gap-4 py-3">
+          <li key={f.id + f.detail} className="grid grid-cols-[minmax(0,1fr)_auto_2.5rem] items-baseline gap-x-4 border-b border-line py-3.5">
             <div className="min-w-0">
-              <p className="text-sm font-medium">{f.title}</p>
-              <p className="break-words text-sm text-slate-500 dark:text-slate-400">{f.detail}</p>
+              <p className="font-medium">{f.title}</p>
+              <p className="break-words text-sm text-mute">{f.detail}</p>
             </div>
-            <Badge className={SEVERITY_META[f.severity].badge}>{SEVERITY_META[f.severity].label}</Badge>
+            <Badge className={SEVERITY_META[f.severity].text}>{SEVERITY_META[f.severity].label}</Badge>
+            <span className="text-right text-sm text-mute tabular-nums">{f.points ? `+${f.points}` : ''}</span>
           </li>
         ))}
       </ul>
-    </Card>
+    </section>
   )
 }

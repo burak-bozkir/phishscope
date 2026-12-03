@@ -1,26 +1,41 @@
 import { SCORE_BASIS, THRESHOLDS, WEIGHTS } from '../engine/analyze.js'
 import { BLACKLIST_LABEL, formatNumber, VERDICT_META } from '../ui/labels.js'
-import { Badge, Card } from './ui.jsx'
 
-// Yarım daire risk göstergesi. pathLength="100" sayesinde skor doğrudan yay uzunluğu olur.
-function RiskGauge({ score, color }) {
+// 0–100 ölçeği: güvenli, şüpheli ve phishing bölgeleri gerçek genişliklerinde.
+// Sonucun düştüğü bölge renkli, çizgi skoru gösterir.
+const ZONES = [
+  { verdict: 'safe', from: 0, to: THRESHOLDS.suspicious },
+  { verdict: 'suspicious', from: THRESHOLDS.suspicious, to: THRESHOLDS.phishing },
+  { verdict: 'phishing', from: THRESHOLDS.phishing, to: 100 },
+]
+
+function RiskScale({ score, verdict }) {
   return (
-    <svg viewBox="0 0 120 72" className="mx-auto mt-2 w-48" role="img" aria-label={`Risk skoru ${score} / 100`}>
-      <path d="M10 64 A50 50 0 0 1 110 64" fill="none" className="stroke-slate-200 dark:stroke-slate-800" strokeWidth="10" strokeLinecap="round" />
-      <path
-        d="M10 64 A50 50 0 0 1 110 64"
-        fill="none"
-        stroke={color}
-        strokeWidth="10"
-        strokeLinecap="round"
-        pathLength="100"
-        strokeDasharray={`${score} 100`}
-        className="transition-[stroke-dasharray] duration-500"
-      />
-      <text x="60" y="60" textAnchor="middle" className="fill-current text-[24px] font-semibold">
-        {score}
-      </text>
-    </svg>
+    <div>
+      <div className="relative flex h-1.5 gap-[3px]" role="img" aria-label={`Risk skoru ${score} / 100`}>
+        {ZONES.map((z) => (
+          <span
+            key={z.verdict}
+            className={`rounded-sm ${z.verdict === verdict ? VERDICT_META[z.verdict].bar : 'bg-line'}`}
+            style={{ flexGrow: z.to - z.from }}
+          />
+        ))}
+        <span
+          className="absolute -top-[7px] h-5 w-0.5 -translate-x-1/2 bg-ink motion-safe:transition-[left] motion-safe:duration-500"
+          style={{ left: `${score}%` }}
+        />
+      </div>
+      <div className="relative mt-2 h-4 text-xs text-mute tabular-nums">
+        <span className="absolute left-0">0 güvenli</span>
+        <span className="absolute" style={{ left: `${THRESHOLDS.suspicious}%` }}>
+          {THRESHOLDS.suspicious} şüpheli
+        </span>
+        <span className="absolute" style={{ left: `${THRESHOLDS.phishing}%` }}>
+          {THRESHOLDS.phishing} phishing
+        </span>
+        <span className="absolute right-0">100</span>
+      </div>
+    </div>
   )
 }
 
@@ -42,28 +57,34 @@ export default function ScoreCard({ result }) {
   const meta = VERDICT_META[result.verdict]
 
   return (
-    <Card className="text-center">
-      <p className="text-sm text-slate-500 dark:text-slate-400">Risk skoru</p>
-      <RiskGauge score={result.finalScore} color={meta.stroke} />
-      <Badge className={`px-3 py-1 text-sm ${meta.badge}`}>{result.blacklisted ? BLACKLIST_LABEL : meta.label}</Badge>
+    <div>
+      <p className="text-sm text-mute">Risk skoru</p>
+      <p className="mt-1 text-[clamp(5.5rem,11vw,8rem)] font-semibold leading-[0.9] tracking-[-0.06em] tabular-nums">
+        {result.finalScore}
+        <span className="ml-2 text-xl font-medium tracking-normal text-mute">/ 100</span>
+      </p>
+      <p className={`mt-4 mb-7 flex items-center gap-2 font-semibold ${meta.text}`}>
+        <span className="h-2 w-2 rounded-full bg-current" aria-hidden="true" />
+        {result.blacklisted ? BLACKLIST_LABEL : meta.label}
+      </p>
 
       {result.blacklisted && (
-        <div className="mt-3 rounded-lg border border-red-200 bg-red-50 px-3 py-2 text-xs text-red-700 dark:border-red-900 dark:bg-red-950/50 dark:text-red-300">
-          Bu adres OpenPhish kara listesinde bulundu
-        </div>
+        <p className="-mt-4 mb-7 text-sm text-danger">Bu adres OpenPhish kara listesinde bulundu.</p>
       )}
 
-      <div className="mt-5 grid grid-cols-2 gap-2 text-left">
-        <div className="rounded-lg bg-slate-100 p-3 dark:bg-slate-800">
-          <p className="text-xs text-slate-500 dark:text-slate-400">Kurallar</p>
-          <p className="text-lg font-semibold">{result.ruleScore}</p>
+      <RiskScale score={result.finalScore} verdict={result.verdict} />
+
+      <dl className="mt-7 grid grid-cols-2 border-t border-line">
+        <div className="py-3.5">
+          <dt className="text-sm text-mute">Kurallar</dt>
+          <dd className="text-2xl font-semibold tracking-tight tabular-nums">{result.ruleScore}</dd>
         </div>
-        <div className="rounded-lg bg-slate-100 p-3 dark:bg-slate-800">
-          <p className="text-xs text-slate-500 dark:text-slate-400">Model</p>
-          <p className="text-lg font-semibold">{result.modelScore}</p>
+        <div className="border-l border-line py-3.5 pl-4">
+          <dt className="text-sm text-mute">Model</dt>
+          <dd className="text-2xl font-semibold tracking-tight tabular-nums">{result.modelScore}</dd>
         </div>
-      </div>
-      <p className="mt-3 text-xs text-slate-400">{basisText(result)}</p>
-    </Card>
+      </dl>
+      <p className="mt-3 text-sm text-mute">{basisText(result)}</p>
+    </div>
   )
 }

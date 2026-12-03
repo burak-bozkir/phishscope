@@ -32,9 +32,10 @@ export const RULES = [
 
 const RULE_BY_ID = Object.fromEntries(RULES.map((r) => [r.id, r]))
 
-function finding(id, detail) {
+// extra: arayüzün bulguyu URL'nin doğru parçasında göstermesi için ek bilgi (marka, kelimeler)
+function finding(id, detail, extra = {}) {
   const rule = RULE_BY_ID[id]
-  return { id, title: rule.title, severity: rule.severity, points: rule.points, detail }
+  return { id, title: rule.title, severity: rule.severity, points: rule.points, detail, ...extra }
 }
 
 function safeDecode(text) {
@@ -73,10 +74,11 @@ export function evaluateRules(url) {
 
   if (!isIp) {
     for (const hit of findBrandImpersonation(hostname, domain)) {
+      const where = { token: hit.token, brand: hit.brand }
       findings.push(
         hit.kind === 'typo'
-          ? finding('marka_taklidi', `"${hit.token}" → ${hit.brand} taklidi olabilir`)
-          : finding('marka_kotuye_kullanim', `"${hit.token}" geçiyor ama ${domain.registrable} alan adı ${hit.brand} markasına ait değil`),
+          ? finding('marka_taklidi', `"${hit.token}" → ${hit.brand} taklidi olabilir`, where)
+          : finding('marka_kotuye_kullanim', `"${hit.token}" geçiyor ama ${domain.registrable} alan adı ${hit.brand} markasına ait değil`, where),
       )
     }
   }
@@ -101,8 +103,8 @@ export function evaluateRules(url) {
   if (!isIp && subdomains.length >= 3) findings.push(finding('cok_alt_alan', `${subdomains.length} alt alan adı: ${subdomains.join('.')}`))
 
   const searchable = (hostname + safeDecode(pathAndQuery)).toLowerCase()
-  const words = PHISHING_WORDS.filter((w) => searchable.includes(w))
-  if (words.length) findings.push(finding('oltalama_kelimesi', [...new Set(words)].join(', ')))
+  const words = [...new Set(PHISHING_WORDS.filter((w) => searchable.includes(w)))]
+  if (words.length) findings.push(finding('oltalama_kelimesi', words.join(', '), { words }))
 
   const targets = redirectTargets(pathAndQuery)
   const hasRedirect = /https?:\/\/|https?%3a%2f%2f/i.test(pathAndQuery)

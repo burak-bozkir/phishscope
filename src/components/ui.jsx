@@ -1,32 +1,38 @@
-// Birçok sayfada kullanılan küçük yapı taşları
+// Birçok sayfada kullanılan küçük yapı taşları.
+// Tasarım dili: kutu ve gölge yerine ince çizgilerle ayrılan bölümler.
 
-export function Card({ className = '', children }) {
-  return (
-    <div className={`rounded-xl border border-slate-200 bg-white p-5 dark:border-slate-800 dark:bg-slate-900 ${className}`}>
-      {children}
-    </div>
-  )
+export function Section({ className = '', children }) {
+  return <section className={`border-t border-ink pt-5 ${className}`}>{children}</section>
 }
 
+// Önem veya sonuç etiketi: renkli nokta ve yazı. Renk className ile verilir (ör. text-danger).
 export function Badge({ className = '', children }) {
-  return <span className={`inline-block shrink-0 rounded-full px-2.5 py-0.5 text-xs font-medium ${className}`}>{children}</span>
+  return (
+    <span className={`inline-flex shrink-0 items-center gap-1.5 whitespace-nowrap text-xs font-semibold ${className}`}>
+      <span className="h-1.5 w-1.5 rounded-full bg-current" aria-hidden="true" />
+      {children}
+    </span>
+  )
 }
 
 export function StatCard({ label, value, valueClass = '' }) {
   return (
-    <div className="rounded-xl bg-white p-4 ring-1 ring-slate-200 dark:bg-slate-900 dark:ring-slate-800">
-      <p className="text-sm text-slate-500 dark:text-slate-400">{label}</p>
-      <p className={`mt-1 text-3xl font-semibold ${valueClass}`}>{value}</p>
+    <div className="border-t border-line py-4">
+      <p className="text-sm text-mute">{label}</p>
+      <p className={`mt-1 text-4xl font-semibold tracking-tight tabular-nums ${valueClass}`}>{value}</p>
     </div>
   )
 }
 
 export function EmptyState({ title, description, children }) {
   return (
-    <div className="rounded-xl border border-dashed border-slate-300 bg-white px-6 py-12 text-center dark:border-slate-700 dark:bg-slate-900">
+    <div className="border-y border-line py-14 text-center">
       <p className="font-medium">{title}</p>
-      <p className="mt-1 text-sm text-slate-500 dark:text-slate-400">{description}</p>
+      <p className="mt-1 text-sm text-mute">{description}</p>
       {children && <div className="mt-4">{children}</div>}
     </div>
   )
 }
+
+// Metin bağlantısı görünümü (alt çizgili). Hem <Link> hem <button> ile kullanılır.
+export const linkClass = 'font-medium text-ink underline decoration-mute/40 underline-offset-4 hover:decoration-ink'

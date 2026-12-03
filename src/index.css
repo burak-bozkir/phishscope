@@ -1,15 +1,61 @@
 @import 'tailwindcss';
 
-/* Koyu tema, <html> etiketindeki "dark" sınıfıyla açılır (bkz. Layout.jsx) */
+/* Koyu tema, <html> etiketindeki "dark" sınıfıyla açılır (bkz. hooks/useTheme.js) */
 @custom-variant dark (&:where(.dark, .dark *));
 
-@theme {
+/* Renkler tek yerde tanımlı. Koyu temada yalnızca değişkenler değişir, bileşenlerde
+   "dark:" yazmaya gerek kalmaz. Örnek: bg-paper, text-ink, text-mute, border-line, text-danger */
+:root {
+  --c-paper: #ffffff;
+  --c-ink: #0d0d0e;
+  --c-mute: #6b6b70;
+  --c-line: #e6e6e8;
+  --c-soft: #f5f5f6;
+  --c-danger: #d92d20;
+  --c-warn: #b45309;
+  --c-ok: #067647;
+}
+
+.dark {
+  --c-paper: #0b0b0c;
+  --c-ink: #f2f2f0;
+  --c-mute: #9a9aa0;
+  --c-line: #252528;
+  --c-soft: #161618;
+  --c-danger: #ff5a4a;
+  --c-warn: #f5a524;
+  --c-ok: #3ccf8e;
+}
+
+@theme inline {
   --font-sans: 'Inter Variable', system-ui, sans-serif;
   --font-mono: 'JetBrains Mono Variable', ui-monospace, monospace;
+
+  --color-paper: var(--c-paper);
+  --color-ink: var(--c-ink);
+  --color-mute: var(--c-mute);
+  --color-line: var(--c-line);
+  --color-soft: var(--c-soft);
+  --color-danger: var(--c-danger);
+  --color-warn: var(--c-warn);
+  --color-ok: var(--c-ok);
 }
 
 @layer base {
+  html {
+    color-scheme: light;
+  }
+  html.dark {
+    color-scheme: dark;
+  }
   body {
-    @apply bg-slate-50 font-sans text-slate-900 antialiased dark:bg-slate-950 dark:text-slate-100;
+    @apply bg-paper font-sans text-ink antialiased;
+  }
+  :focus-visible {
+    outline: 2px solid var(--c-ink);
+    outline-offset: 2px;
+  }
+  ::selection {
+    background: color-mix(in srgb, var(--c-ink) 14%, transparent);
   }
 }

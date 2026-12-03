@@ -1,6 +1,6 @@
 import { useState } from 'react'
 import { MAX_URL_LENGTH } from '../engine/validate.js'
-import { Card } from './ui.jsx'
+import { linkClass } from './ui.jsx'
 
 // Denemek için örnek linkler. Bunlar yalnızca metin olarak analiz edilir, hiçbiri açılmaz.
 const EXAMPLES = [
@@ -24,12 +24,16 @@ export default function UrlForm({ onAnalyze, error, onInputChange }) {
   }
 
   return (
-    <Card>
+    <div>
       <form onSubmit={submit} noValidate>
-        <label htmlFor="url-input" className="mb-2 block text-sm font-medium text-slate-600 dark:text-slate-400">
+        <label htmlFor="url-input" className="sr-only">
           URL
         </label>
-        <div className="flex flex-col gap-2 sm:flex-row">
+        <div
+          className={`flex overflow-hidden rounded-xl border bg-paper focus-within:ring-4 ${
+            error ? 'border-danger focus-within:ring-danger/15' : 'border-ink focus-within:ring-ink/10'
+          }`}
+        >
           <input
             id="url-input"
             type="text"
@@ -46,36 +50,27 @@ export default function UrlForm({ onAnalyze, error, onInputChange }) {
             placeholder="https://ornek.com/giris"
             aria-invalid={Boolean(error)}
             aria-describedby={error ? 'url-error' : undefined}
-            className={`flex-1 rounded-lg border bg-white px-3 py-2.5 font-mono text-sm outline-none focus:ring-2 dark:bg-slate-950 ${
-              error
-                ? 'border-red-500 focus:ring-red-500/20'
-                : 'border-slate-300 focus:border-indigo-500 focus:ring-indigo-500/20 dark:border-slate-700'
-            }`}
+            className="min-w-0 flex-1 bg-transparent px-4 py-4 font-mono text-base outline-none placeholder:text-mute/70 focus-visible:outline-none"
           />
-          <button type="submit" className="rounded-lg bg-indigo-600 px-5 py-2.5 text-sm font-medium text-white hover:bg-indigo-700">
+          <button type="submit" className="shrink-0 bg-ink px-4 text-[15px] font-semibold text-paper hover:opacity-90 sm:px-7">
             Analiz et
           </button>
         </div>
         {error && (
-          <p id="url-error" role="alert" className="mt-2 text-sm text-red-600 dark:text-red-400">
+          <p id="url-error" role="alert" className="mt-2 text-sm text-danger">
             {error}
           </p>
         )}
       </form>
 
-      <div className="mt-3 flex flex-wrap items-center gap-2 text-xs text-slate-500">
+      <div className="mt-3 flex flex-wrap items-center gap-x-4 gap-y-1 text-sm text-mute">
         <span>Örnek dene:</span>
         {EXAMPLES.map((ex) => (
-          <button
-            key={ex.label}
-            type="button"
-            onClick={() => tryExample(ex.url)}
-            className="rounded-full border border-slate-300 px-3 py-1 hover:bg-slate-100 dark:border-slate-700 dark:hover:bg-slate-800"
-          >
+          <button key={ex.label} type="button" onClick={() => tryExample(ex.url)} className={linkClass}>
             {ex.label}
           </button>
         ))}
       </div>
-    </Card>
+    </div>
   )
 }

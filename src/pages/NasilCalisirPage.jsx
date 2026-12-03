@@ -1,5 +1,5 @@
 import PageHeader from '../components/PageHeader.jsx'
-import { Badge, Card } from '../components/ui.jsx'
+import { Badge, Section } from '../components/ui.jsx'
 import { THRESHOLDS, WEIGHTS } from '../engine/analyze.js'
 import { blacklistInfo } from '../engine/blacklist.js'
 import { RULES } from '../engine/rules.js'
@@ -14,7 +14,6 @@ const LAYER_DETAILS = {
 }
 
 export default function NasilCalisirPage() {
-
   return (
     <>
       <PageHeader
@@ -22,19 +21,19 @@ export default function NasilCalisirPage() {
         description="PhishScope bir linki açmadan, yalnızca yazılışına bakarak üç katmanda değerlendirir."
       />
 
-      <div className="grid gap-4 md:grid-cols-3">
+      <div className="grid gap-8 border-t border-ink pt-6 md:grid-cols-3">
         {LAYERS.map((layer, i) => (
-          <Card key={layer.id}>
-            <span className="text-xs font-medium text-indigo-600 dark:text-indigo-400">{i + 1}. katman</span>
-            <h2 className="mt-1 font-medium">{layer.title}</h2>
-            <p className="mt-2 text-sm text-slate-500 dark:text-slate-400">{LAYER_DETAILS[layer.id]}</p>
-          </Card>
+          <div key={layer.id}>
+            <p className="text-sm text-mute">{i + 1}. katman</p>
+            <h2 className="mt-1 font-semibold">{layer.title}</h2>
+            <p className="mt-2 text-sm text-mute">{LAYER_DETAILS[layer.id]}</p>
+          </div>
         ))}
       </div>
 
-      <Card className="mt-4">
-        <h2 className="font-medium">Skor nasıl hesaplanır?</h2>
-        <ul className="mt-2 list-disc space-y-1 pl-5 text-sm text-slate-600 dark:text-slate-300">
+      <Section className="mt-14">
+        <h2 className="font-semibold">Skor nasıl hesaplanır?</h2>
+        <ul className="mt-3 max-w-3xl list-disc space-y-1.5 pl-5 text-sm marker:text-mute">
           <li>
             Skor = kural skoru × {formatNumber(WEIGHTS.rules)} + model skoru × {formatNumber(WEIGHTS.model)}
           </li>
@@ -51,53 +50,51 @@ export default function NasilCalisirPage() {
           </li>
           <li>Kara listedeki adresler doğrudan 100 alır</li>
         </ul>
-      </Card>
+      </Section>
 
-      <Card className="mt-4">
-        <h2 className="mb-3 font-medium">Kurallar</h2>
-        <div className="divide-y divide-slate-100 text-sm dark:divide-slate-800">
+      <Section className="mt-14">
+        <h2 className="mb-2 font-semibold">Kurallar</h2>
+        <div className="divide-y divide-line text-sm">
           {RULES.map((rule) => (
-            <div key={rule.id} className="flex items-center justify-between gap-4 py-2.5">
+            <div key={rule.id} className="grid grid-cols-[minmax(0,1fr)_auto_2.5rem] items-baseline gap-x-4 py-3">
               <div className="min-w-0">
                 <span className="block font-medium sm:inline">{rule.title}</span>
-                <span className="block text-slate-500 sm:ml-2 sm:inline dark:text-slate-400">{rule.description}</span>
+                <span className="block text-mute sm:ml-2 sm:inline">{rule.description}</span>
               </div>
-              <div className="flex shrink-0 items-center gap-2">
-                <span className="text-xs text-slate-400">+{rule.points}</span>
-                <Badge className={SEVERITY_META[rule.severity].badge}>{SEVERITY_META[rule.severity].label}</Badge>
-              </div>
+              <Badge className={SEVERITY_META[rule.severity].text}>{SEVERITY_META[rule.severity].label}</Badge>
+              <span className="text-right text-mute tabular-nums">+{rule.points}</span>
             </div>
           ))}
         </div>
-      </Card>
+      </Section>
 
-      <Card className="mt-4">
-        <h2 className="font-medium">Modelin baktığı özellikler</h2>
-        <p className="mt-1 text-sm text-slate-500 dark:text-slate-400">
+      <Section className="mt-14">
+        <h2 className="font-semibold">Modelin baktığı özellikler</h2>
+        <p className="mt-1 text-sm text-mute">
           Model 1. projede Python ve scikit-learn ile eğitildi, tarayıcıda çalışması için JSON'a aktarıldı.
         </p>
-        <div className="mt-3 flex flex-wrap gap-2">
+        <div className="mt-4 flex flex-wrap gap-2">
           {modelInfo.features.map((f) => (
-            <span key={f} className="rounded-lg bg-slate-100 px-2.5 py-1 text-xs dark:bg-slate-800">
+            <span key={f} className="rounded-md bg-soft px-2.5 py-1 font-mono text-xs">
               {FEATURE_META[f]?.label ?? f}
             </span>
           ))}
         </div>
-      </Card>
+      </Section>
 
-      <div className="mt-4 grid gap-4 md:grid-cols-2">
-        <div className="rounded-xl border border-emerald-200 bg-emerald-50 p-5 dark:border-emerald-900 dark:bg-emerald-950/40">
-          <h2 className="font-medium text-emerald-900 dark:text-emerald-200">Gizlilik</h2>
-          <ul className="mt-2 list-disc space-y-1 pl-5 text-sm text-emerald-800 dark:text-emerald-300">
+      <div className="mt-14 grid gap-12 md:grid-cols-2">
+        <section className="border-t-2 border-ok pt-5">
+          <h2 className="font-semibold">Gizlilik</h2>
+          <ul className="mt-3 list-disc space-y-1.5 pl-5 text-sm marker:text-ok">
             <li>Girdiğin linkler hiçbir sunucuya gönderilmez.</li>
             <li>Geçmiş yalnızca bu tarayıcıda tutulur.</li>
             <li>E-posta, token gibi parametre değerleri kaydedilmeden gizlenir.</li>
             <li>Analiz edilen linkler hiçbir yerde tıklanabilir değildir.</li>
           </ul>
-        </div>
-        <div className="rounded-xl border border-amber-200 bg-amber-50 p-5 dark:border-amber-900 dark:bg-amber-950/40">
-          <h2 className="font-medium text-amber-900 dark:text-amber-200">Sınırlar</h2>
-          <ul className="mt-2 list-disc space-y-1 pl-5 text-sm text-amber-800 dark:text-amber-300">
+        </section>
+        <section className="border-t-2 border-warn pt-5">
+          <h2 className="font-semibold">Sınırlar</h2>
+          <ul className="mt-3 list-disc space-y-1.5 pl-5 text-sm marker:text-warn">
             <li>Kısa, tiresiz ve HTTPS kullanan phishing linkleri gözden kaçabilir.</li>
             <li>Kısaltılmış linklerin (bit.ly) gerçek hedefi görülemez, bu yüzden en az şüpheli sayılır.</li>
             <li>Model uzun ve karmaşık adresleri phishing'e benzetebilir, bazı gerçek siteler şüpheli çıkabilir.</li>
@@ -105,7 +102,7 @@ export default function NasilCalisirPage() {
             <li>Kara liste {formatDay(blacklistInfo.sourceDate)} tarihli, yeni phishing siteleri listede olmayabilir.</li>
             <li>Bu bir ön filtredir, tek başına güvenlik aracı değildir.</li>
           </ul>
-        </div>
+        </section>
       </div>
     </>
   )

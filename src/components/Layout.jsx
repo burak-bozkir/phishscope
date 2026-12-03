@@ -12,21 +12,21 @@ const NAV_ITEMS = [
 // Telefonda bağlantılar satırı eşit paylaşır, geniş ekranda yalnızca yazı kadar yer kaplar.
 function navClass({ isActive }) {
   const base = 'flex-1 whitespace-nowrap rounded-md px-1 py-1.5 text-center transition-colors sm:flex-none sm:px-3'
-  return isActive
-    ? `${base} bg-slate-100 text-slate-900 dark:bg-slate-800 dark:text-white`
-    : `${base} text-slate-600 hover:bg-slate-100 dark:text-slate-400 dark:hover:bg-slate-800`
+  return isActive ? `${base} bg-soft font-medium text-ink` : `${base} text-mute hover:text-ink`
 }
+
+const CONTAINER = 'mx-auto w-full max-w-6xl px-5 sm:px-8'
 
 export default function Layout() {
   const { theme, toggleTheme } = useTheme()
 
   return (
     <div className="flex min-h-screen flex-col">
-      <header className="sticky top-0 z-10 border-b border-slate-200 bg-white/80 backdrop-blur dark:border-slate-800 dark:bg-slate-900/80">
+      <header className="sticky top-0 z-10 border-b border-line bg-paper/85 backdrop-blur">
         {/* Telefonda: üst satırda logo ve tema düğmesi, menü alt satırda. sm ve üstünde tek satır. */}
-        <div className="mx-auto flex max-w-5xl flex-wrap items-center justify-between gap-y-2 px-4 py-3">
-          <Link to="/" className="flex items-center gap-2 font-semibold">
-            <ShieldIcon />
+        <div className={`${CONTAINER} flex flex-wrap items-center justify-between gap-y-2 py-3`}>
+          <Link to="/" className="flex items-center gap-2.5 font-semibold tracking-tight">
+            <LogoIcon />
             PhishScope
           </Link>
           <nav className="order-last flex w-full items-center gap-1 text-sm sm:order-none sm:ml-auto sm:w-auto">
@@ -39,7 +39,7 @@ export default function Layout() {
           <button
             type="button"
             onClick={toggleTheme}
-            className="rounded-md border border-slate-200 px-2.5 py-1.5 text-slate-600 hover:bg-slate-100 sm:ml-3 dark:border-slate-700 dark:text-slate-300 dark:hover:bg-slate-800"
+            className="rounded-md border border-line p-2 text-mute hover:text-ink sm:ml-3"
             aria-label={theme === 'dark' ? 'Açık temaya geç' : 'Koyu temaya geç'}
           >
             {theme === 'dark' ? <SunIcon /> : <MoonIcon />}
@@ -47,26 +47,24 @@ export default function Layout() {
         </div>
       </header>
 
-      <main className="mx-auto w-full max-w-5xl flex-1 px-4 py-8">
+      <main className={`${CONTAINER} flex-1 py-12 sm:py-16`}>
         <Outlet />
       </main>
 
-      <footer className="mx-auto w-full max-w-5xl px-4 pb-8 text-xs text-slate-400">
-        PhishScope · Linkler tarayıcıda analiz edilir, hiçbir sunucuya gönderilmez.
+      <footer className="border-t border-line">
+        <p className={`${CONTAINER} py-6 text-sm text-mute`}>Linkler tarayıcıda analiz edilir, hiçbir sunucuya gönderilmez.</p>
       </footer>
     </div>
   )
 }
 
-function ShieldIcon() {
+// Büyüteç: favicon ile aynı çizim
+function LogoIcon() {
   return (
-    <span className="flex h-8 w-8 items-center justify-center rounded-lg bg-indigo-600 text-white">
-      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
-        <path d="M12 3l8 3v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6l8-3z" />
-        <circle cx="11" cy="11" r="3" />
-        <path d="M13.5 13.5L16 16" />
-      </svg>
-    </span>
+    <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.4" strokeLinecap="round" aria-hidden="true">
+      <circle cx="10.5" cy="10.5" r="6.5" />
+      <path d="M15.4 15.4L20.5 20.5" />
+    </svg>
   )
 }
 

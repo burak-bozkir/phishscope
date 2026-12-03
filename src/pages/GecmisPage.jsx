@@ -1,13 +1,13 @@
 import { useMemo, useState } from 'react'
 import { Link } from 'react-router'
 import PageHeader from '../components/PageHeader.jsx'
-import { Badge, EmptyState } from '../components/ui.jsx'
+import { Badge, EmptyState, linkClass } from '../components/ui.jsx'
 import { useHistory } from '../storage/HistoryContext.jsx'
 import { downloadCsv } from '../storage/csv.js'
 import { BLACKLIST_LABEL, formatDate, VERDICT_META } from '../ui/labels.js'
 
 // Telefonda hücre boşlukları daralır ki URL sütununa yer kalsın
-const CELL = 'px-2 py-3 sm:px-4'
+const CELL = 'px-2 py-3.5 first:pl-0 last:pr-0 sm:px-4'
 
 const FILTERS = [
   { id: 'all', label: 'Tümü' },
@@ -43,14 +43,14 @@ export default function GecmisPage() {
             <button
               type="button"
               onClick={() => downloadCsv(visible)}
-              className="rounded-lg border border-slate-300 px-3 py-2 text-sm hover:bg-slate-100 dark:border-slate-700 dark:hover:bg-slate-800"
+              className="rounded-lg border border-ink px-3.5 py-2 text-sm font-medium hover:bg-soft"
             >
               CSV indir
             </button>
             <button
               type="button"
               onClick={handleClear}
-              className="rounded-lg border border-red-300 px-3 py-2 text-sm text-red-600 hover:bg-red-50 dark:border-red-900 dark:text-red-400 dark:hover:bg-red-950"
+              className="rounded-lg border border-line px-3.5 py-2 text-sm font-medium text-danger hover:border-danger"
             >
               Geçmişi temizle
             </button>
@@ -60,22 +60,22 @@ export default function GecmisPage() {
 
       {entries.length === 0 ? (
         <EmptyState title="Henüz analiz yok" description="Analiz ettiğin linkler burada listelenir.">
-          <Link to="/" className="text-sm text-indigo-600 hover:underline dark:text-indigo-400">
+          <Link to="/" className={`text-sm ${linkClass}`}>
             İlk analizini yap
           </Link>
         </EmptyState>
       ) : (
         <>
-          <div className="mb-4 flex flex-wrap gap-2">
+          <div className="mb-5 flex flex-wrap gap-2">
             <input
               type="search"
               value={query}
               onChange={(e) => setQuery(e.target.value)}
               placeholder="Adreste ara"
               aria-label="Adreste ara"
-              className="w-full rounded-lg border border-slate-300 bg-white px-3 py-2 text-sm sm:w-64 dark:border-slate-700 dark:bg-slate-900"
+              className="w-full rounded-lg border border-line bg-paper px-3 py-2 text-base outline-none focus:border-ink sm:w-64 sm:text-sm"
             />
-            <div className="flex w-full rounded-lg border border-slate-300 p-0.5 text-sm sm:w-auto dark:border-slate-700" role="group" aria-label="Sonuca göre filtrele">
+            <div className="flex w-full rounded-lg bg-soft p-1 text-sm sm:w-auto" role="group" aria-label="Sonuca göre filtrele">
               {FILTERS.map((f) => (
                 <button
                   key={f.id}
@@ -84,8 +84,8 @@ export default function GecmisPage() {
                   aria-pressed={filter === f.id}
                   className={`flex-1 rounded-md px-3 py-1.5 sm:flex-none ${
                     filter === f.id
-                      ? 'bg-slate-900 text-white dark:bg-slate-100 dark:text-slate-900'
-                      : 'text-slate-600 hover:bg-slate-100 dark:text-slate-400 dark:hover:bg-slate-800'
+                      ? 'bg-paper font-medium text-ink shadow-sm'
+                      : 'text-mute hover:text-ink'
                   }`}
                 >
                   {f.label}
@@ -94,43 +94,43 @@ export default function GecmisPage() {
             </div>
           </div>
 
-          <div className="overflow-x-auto rounded-xl border border-slate-200 bg-white dark:border-slate-800 dark:bg-slate-900">
+          <div className="overflow-x-auto border-t border-ink">
             <table className="w-full table-fixed text-sm">
-              <thead className="bg-slate-50 text-left text-xs uppercase tracking-wide text-slate-500 dark:bg-slate-800/50 dark:text-slate-400">
+              <thead className="border-b border-line text-left text-sm text-mute">
                 <tr>
                   <th className={`${CELL} font-medium`}>URL</th>
                   <th className={`hidden w-16 ${CELL} font-medium sm:table-cell`}>Skor</th>
                   <th className={`w-36 ${CELL} font-medium`}>Sonuç</th>
-                  <th className={`hidden w-36 ${CELL} font-medium sm:table-cell`}>Tarih</th>
+                  <th className={`hidden w-40 ${CELL} font-medium sm:table-cell`}>Tarih</th>
                   <th className={`w-12 ${CELL} sm:w-14`}>
                     <span className="sr-only">İşlem</span>
                   </th>
                 </tr>
               </thead>
-              <tbody className="divide-y divide-slate-100 dark:divide-slate-800">
+              <tbody className="divide-y divide-line">
                 {visible.map((e) => (
-                  <tr key={e.id} className="hover:bg-slate-50 dark:hover:bg-slate-800/40">
+                  <tr key={e.id} className="hover:bg-soft">
                     {/* Geçmişteki adresler bilerek tıklanamaz: phishing sitesine yanlışlıkla gidilmesin */}
                     <td className={CELL}>
-                      <div className="truncate font-mono text-xs" title={e.maskedUrl}>
+                      <div className="truncate font-mono text-[13px]" title={e.maskedUrl}>
                         {e.maskedUrl}
                       </div>
                       {/* Telefonda tarih ve skor sütunları gizli: tarih adresin, skor sonucun altında gösterilir */}
-                      <div className="mt-0.5 text-xs text-slate-500 sm:hidden">{formatDate(e.analyzedAt)}</div>
+                      <div className="mt-0.5 text-xs text-mute sm:hidden">{formatDate(e.analyzedAt)}</div>
                     </td>
-                    <td className={`hidden ${CELL} font-medium sm:table-cell`}>{e.finalScore}</td>
+                    <td className={`hidden ${CELL} font-semibold tabular-nums sm:table-cell`}>{e.finalScore}</td>
                     <td className={CELL}>
-                      <Badge className={VERDICT_META[e.verdict].badge}>
+                      <Badge className={VERDICT_META[e.verdict].text}>
                         {e.blacklisted ? BLACKLIST_LABEL : VERDICT_META[e.verdict].label}
                       </Badge>
-                      <div className="mt-1 text-xs text-slate-500 sm:hidden">Skor {e.finalScore}</div>
+                      <div className="mt-1 text-xs text-mute sm:hidden">Skor {e.finalScore}</div>
                     </td>
-                    <td className={`hidden ${CELL} text-slate-500 sm:table-cell`}>{formatDate(e.analyzedAt)}</td>
+                    <td className={`hidden ${CELL} whitespace-nowrap text-mute tabular-nums sm:table-cell`}>{formatDate(e.analyzedAt)}</td>
                     <td className={`${CELL} text-right`}>
                       <button
                         type="button"
                         onClick={() => removeEntry(e.id)}
-                        className="text-xs text-slate-400 hover:text-red-600"
+                        className="text-xs text-mute hover:text-danger"
                         aria-label={`${e.hostname} kaydını sil`}
                       >
                         Sil
@@ -140,9 +140,9 @@ export default function GecmisPage() {
                 ))}
               </tbody>
             </table>
-            {visible.length === 0 && <p className="px-4 py-8 text-center text-sm text-slate-500">Bu filtreye uyan analiz yok.</p>}
+            {visible.length === 0 && <p className="py-10 text-center text-sm text-mute">Bu filtreye uyan analiz yok.</p>}
           </div>
-          <p className="mt-2 text-xs text-slate-400">
+          <p className="mt-3 border-t border-line pt-3 text-sm text-mute">
             {visible.length} / {entries.length} analiz gösteriliyor
           </p>
         </>
