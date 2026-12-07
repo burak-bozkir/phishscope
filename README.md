@@ -11,7 +11,7 @@ Staj 3. hafta web projesi. 1. haftadaki [Phishing URL Tespiti](https://github.co
 ## Özellikler
 
 - **Üç katmanlı analiz:** blacklist, 17 kurallık kural motoru ve makine öğrenmesi modeli (karar ağacı).
-- **Açıklanabilir sonuç:** Her bulgu ayrı ayrı listelenir. Modelin karar ağacında izlediği yol da adım adım gösterilir.
+- **Açıklanabilir sonuç:** URL parçalarına ayrılır ve bulgu olan parçanın altı çizilip sebebi yazılır (`paypa1` → PayPal taklidi, `.xyz` → ucuz uzantı). Her bulgu ayrı ayrı listelenir, modelin karar ağacında izlediği yol da adım adım gösterilir.
 - **Marka taklidi tespiti:** 39 marka için (PayPal, Google, Türk bankaları, e-Devlet, kargo firmaları…) `paypa1`, `g00gle` gibi 1–2 harf farkla yazılmış taklitler aranır.
 - **Geçmiş:** Analizler LocalStorage'da saklanır. Arama, filtreleme, silme ve CSV olarak indirme var.
 - **İstatistikler:** Son 7 günün dağılımı ve en sık tetiklenen kurallar.
@@ -57,7 +57,7 @@ Model JavaScript'e taşındıktan sonra Python ile aynı sonucu veriyor mu, skor
 
 **Bilerek düzeltmediğim şey:** Veri setindeki 168 güvenli siteden 9'u (turkishairlines.com, stackoverflow.com…) "şüpheli" çıkıyor. Hepsini model tetikliyor, kurallar bir şey bulmuyor. Bunları düzeltmenin tek yolu o siteleri koda yazmak olurdu; bu da sonucu veri setine göre ayarlamak demek.
 
-Toplam 795 test var. Netlify her yayından önce testleri çalıştırıyor, bir test kırılırsa site güncellenmiyor.
+Toplam 802 test var. Netlify her yayından önce testleri çalıştırıyor, bir test kırılırsa site güncellenmiyor.
 
 ## Güvenlik önlemleri
 
@@ -124,10 +124,10 @@ src/
   storage/       LocalStorage, geçmiş ve CSV
   pages/         4 sayfa: Analiz, Geçmiş, İstatistikler, Nasıl çalışır
   components/    Ortak arayüz parçaları
+  ui/            Etiketler, renkler ve URL'yi parçalarına ayıran urlAnatomy.js
 scripts/         Modeli ve blacklist'i üreten scriptler
 tests/           Vitest testleri
 public/          Netlify ayarları (_headers, _redirects)
-tasarim/         Kodlamadan önce hazırlanan HTML tasarım taslağı
 ```
 
 ## Yapay zekâ kullanımı
